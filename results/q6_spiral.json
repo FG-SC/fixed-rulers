@@ -1,0 +1,272 @@
+{
+  "months_Z12": {
+    "openai/text-embedding-3-small": {
+      "radius_slope_norm": -0.2649441598600673,
+      "radius_cv": 0.20286511997993034,
+      "radius_range_norm": 0.8596875668641308,
+      "closure_gap_over_step": 0.27517569122320984,
+      "shape": "circle"
+    },
+    "openai/text-embedding-3-large": {
+      "radius_slope_norm": -0.1572301499825878,
+      "radius_cv": 0.6071925161743462,
+      "radius_range_norm": 2.228957409879675,
+      "closure_gap_over_step": 0.5312677401326654,
+      "shape": "circle"
+    },
+    "qwen/qwen3-embedding-8b": {
+      "radius_slope_norm": 0.019791903531707553,
+      "radius_cv": 0.2432350920400085,
+      "radius_range_norm": 0.747979199624542,
+      "closure_gap_over_step": 0.3446474421287936,
+      "shape": "circle"
+    },
+    "baai/bge-m3": {
+      "radius_slope_norm": 0.49251943538043574,
+      "radius_cv": 0.23391324566349142,
+      "radius_range_norm": 0.7564528001049696,
+      "closure_gap_over_step": 2.0115113125669417,
+      "shape": "spiral"
+    }
+  },
+  "clock_Z12": {
+    "openai/text-embedding-3-small": {
+      "radius_slope_norm": -0.31486282986375796,
+      "radius_cv": 0.30322645463284476,
+      "radius_range_norm": 0.9166515556065399,
+      "closure_gap_over_step": 1.3685927037890284,
+      "shape": "circle"
+    },
+    "openai/text-embedding-3-large": {
+      "radius_slope_norm": -0.10195134692118081,
+      "radius_cv": 0.11888424084916543,
+      "radius_range_norm": 0.36044230637244057,
+      "closure_gap_over_step": 1.0757497468231414,
+      "shape": "circle"
+    },
+    "qwen/qwen3-embedding-8b": {
+      "radius_slope_norm": 0.097963819460002,
+      "radius_cv": 0.2647605572890737,
+      "radius_range_norm": 1.0292609030159487,
+      "closure_gap_over_step": 0.6853766720139286,
+      "shape": "circle"
+    },
+    "baai/bge-m3": {
+      "radius_slope_norm": 0.5884020779385265,
+      "radius_cv": 0.3652372837688288,
+      "radius_range_norm": 1.2695045514683578,
+      "closure_gap_over_step": 3.059237579412462,
+      "shape": "spiral"
+    }
+  },
+  "weekdays_Z7": {
+    "openai/text-embedding-3-small": {
+      "radius_slope_norm": 0.016378407512944705,
+      "radius_cv": 0.12213523388283051,
+      "radius_range_norm": 0.3439694741387687,
+      "closure_gap_over_step": 1.162257362988825,
+      "shape": "circle"
+    },
+    "openai/text-embedding-3-large": {
+      "radius_slope_norm": 0.45004959201387174,
+      "radius_cv": 0.31972512814628573,
+      "radius_range_norm": 0.8677003335126211,
+      "closure_gap_over_step": 1.6107579727452828,
+      "shape": "spiral"
+    },
+    "qwen/qwen3-embedding-8b": {
+      "radius_slope_norm": 0.023963903818206178,
+      "radius_cv": 0.13412885084099327,
+      "radius_range_norm": 0.3674976352048276,
+      "closure_gap_over_step": 2.070452437955259,
+      "shape": "ambiguous"
+    },
+    "baai/bge-m3": {
+      "radius_slope_norm": 0.16112140860780333,
+      "radius_cv": 0.30454719997924384,
+      "radius_range_norm": 0.9502675071828317,
+      "closure_gap_over_step": 2.1988871831031505,
+      "shape": "ambiguous"
+    }
+  },
+  "compass_Z8": {
+    "openai/text-embedding-3-small": {
+      "radius_slope_norm": -0.16122900185628647,
+      "radius_cv": 0.17888209980749567,
+      "radius_range_norm": 0.5234668320031975,
+      "closure_gap_over_step": 0.8127831889991234,
+      "shape": "circle"
+    },
+    "openai/text-embedding-3-large": {
+      "radius_slope_norm": -0.19540495881959136,
+      "radius_cv": 0.17969212304434007,
+      "radius_range_norm": 0.5576165430468426,
+      "closure_gap_over_step": 0.7681208320297674,
+      "shape": "circle"
+    },
+    "qwen/qwen3-embedding-8b": {
+      "radius_slope_norm": 0.14214111285792602,
+      "radius_cv": 0.2236085636440421,
+      "radius_range_norm": 0.7264723655325724,
+      "closure_gap_over_step": 0.81771264176696,
+      "shape": "circle"
+    },
+    "baai/bge-m3": {
+      "radius_slope_norm": 0.23150658663463142,
+      "radius_cv": 0.18096060026644692,
+      "radius_range_norm": 0.6402488075733921,
+      "closure_gap_over_step": 1.191727131522639,
+      "shape": "circle"
+    }
+  },
+  "zodiac_Z12": {
+    "openai/text-embedding-3-small": {
+      "radius_slope_norm": -1.0343478065825156,
+      "radius_cv": 0.7144155532584668,
+      "radius_range_norm": 2.334769101243717,
+      "closure_gap_over_step": 1.253616761348366,
+      "shape": "ambiguous"
+    },
+    "openai/text-embedding-3-large": {
+      "radius_slope_norm": -0.5339401243099561,
+      "radius_cv": 0.7102512072990479,
+      "radius_range_norm": 2.4076115975608703,
+      "closure_gap_over_step": 1.2606556403050053,
+      "shape": "ambiguous"
+    },
+    "qwen/qwen3-embedding-8b": {
+      "radius_slope_norm": -1.4194189147030518,
+      "radius_cv": 0.9254567421297697,
+      "radius_range_norm": 2.9585399480288617,
+      "closure_gap_over_step": 2.530260277733481,
+      "shape": "spiral"
+    },
+    "baai/bge-m3": {
+      "radius_slope_norm": -0.3490090737368773,
+      "radius_cv": 0.5004804759804273,
+      "radius_range_norm": 1.7118189290231567,
+      "closure_gap_over_step": 0.18247693405737395,
+      "shape": "circle"
+    }
+  },
+  "moon_Z8": {
+    "openai/text-embedding-3-small": {
+      "radius_slope_norm": -0.31384083346675146,
+      "radius_cv": 0.3067737912295442,
+      "radius_range_norm": 0.8581724249436757,
+      "closure_gap_over_step": 0.8712820451569618,
+      "shape": "circle"
+    },
+    "openai/text-embedding-3-large": {
+      "radius_slope_norm": -0.31792205550349734,
+      "radius_cv": 0.284374254478363,
+      "radius_range_norm": 0.8998972558214717,
+      "closure_gap_over_step": 0.8931283262563577,
+      "shape": "circle"
+    },
+    "qwen/qwen3-embedding-8b": {
+      "radius_slope_norm": -0.2970286096848054,
+      "radius_cv": 0.3624018194607161,
+      "radius_range_norm": 0.9511159808537721,
+      "closure_gap_over_step": 1.1219584053661855,
+      "shape": "circle"
+    },
+    "baai/bge-m3": {
+      "radius_slope_norm": -0.21933296428320162,
+      "radius_cv": 0.25636129924388923,
+      "radius_range_norm": 0.8070511512950439,
+      "closure_gap_over_step": 0.6877577460461866,
+      "shape": "circle"
+    }
+  },
+  "alphabet_AtoL": {
+    "openai/text-embedding-3-small": {
+      "radius_slope_norm": -0.34928914856571774,
+      "radius_cv": 0.37365256045455203,
+      "radius_range_norm": 1.3115526905424264,
+      "closure_gap_over_step": 2.4204613724415696,
+      "shape": "ambiguous"
+    },
+    "openai/text-embedding-3-large": {
+      "radius_slope_norm": -0.20154751270236967,
+      "radius_cv": 0.2981546986010486,
+      "radius_range_norm": 1.2110855610243458,
+      "closure_gap_over_step": 2.386295474863004,
+      "shape": "ambiguous"
+    },
+    "qwen/qwen3-embedding-8b": {
+      "radius_slope_norm": -0.05040484551596571,
+      "radius_cv": 0.778427689081235,
+      "radius_range_norm": 2.927646187053779,
+      "closure_gap_over_step": 0.13909428036406643,
+      "shape": "circle"
+    },
+    "baai/bge-m3": {
+      "radius_slope_norm": -0.026812180041671102,
+      "radius_cv": 0.3593498301594608,
+      "radius_range_norm": 1.2917018979010468,
+      "closure_gap_over_step": 1.4479668250368662,
+      "shape": "circle"
+    }
+  },
+  "polygons_chain7": {
+    "openai/text-embedding-3-small": {
+      "radius_slope_norm": -0.3278179533687134,
+      "radius_cv": 0.35907443994533383,
+      "radius_range_norm": 0.9390428574644464,
+      "closure_gap_over_step": 2.2258198274162395,
+      "shape": "ambiguous"
+    },
+    "openai/text-embedding-3-large": {
+      "radius_slope_norm": -0.8574983932743926,
+      "radius_cv": 0.4749167092679654,
+      "radius_range_norm": 1.5002692995913312,
+      "closure_gap_over_step": 1.8600940729414417,
+      "shape": "spiral"
+    },
+    "qwen/qwen3-embedding-8b": {
+      "radius_slope_norm": -1.033326833580421,
+      "radius_cv": 0.5942671416621366,
+      "radius_range_norm": 1.6886821569972046,
+      "closure_gap_over_step": 2.1812191986395337,
+      "shape": "spiral"
+    },
+    "baai/bge-m3": {
+      "radius_slope_norm": -0.06042216398830571,
+      "radius_cv": 0.4157372825755906,
+      "radius_range_norm": 1.1138991157368219,
+      "closure_gap_over_step": 2.5683853354785318,
+      "shape": "ambiguous"
+    }
+  },
+  "sizes_chain6": {
+    "openai/text-embedding-3-small": {
+      "radius_slope_norm": -0.07333994608144877,
+      "radius_cv": 0.42273146304101666,
+      "radius_range_norm": 1.3934154442845772,
+      "closure_gap_over_step": 2.1001892914925917,
+      "shape": "ambiguous"
+    },
+    "openai/text-embedding-3-large": {
+      "radius_slope_norm": -0.10385627455824949,
+      "radius_cv": 0.32480133110013054,
+      "radius_range_norm": 1.0087260944823015,
+      "closure_gap_over_step": 2.217035599831409,
+      "shape": "ambiguous"
+    },
+    "qwen/qwen3-embedding-8b": {
+      "radius_slope_norm": -0.23890573764857123,
+      "radius_cv": 0.2943310613713701,
+      "radius_range_norm": 0.9611947919945121,
+      "closure_gap_over_step": 2.1986876331196714,
+      "shape": "ambiguous"
+    },
+    "baai/bge-m3": {
+      "radius_slope_norm": -0.26658060666001393,
+      "radius_cv": 0.2778541506365856,
+      "radius_range_norm": 0.9194616162552715,
+      "closure_gap_over_step": 2.37368680321392,
+      "shape": "ambiguous"
+    }
+  }
+}

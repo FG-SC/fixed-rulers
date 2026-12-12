@@ -1,0 +1,122 @@
+{
+  "openai/text-embedding-3-small": {
+    "dim": 1536,
+    "cos_opposite": 0.5854378960240193,
+    "norm_ratio": 1.779821535465801,
+    "sum_cos": 0.7314533206519644,
+    "parent_cos": 0.6503424145630935,
+    "compose_gain": 0.08111090608887095,
+    "months_closure_gain": 0.07259307393189329,
+    "compass_closure_gain": 0.06196586012913108
+  },
+  "openai/text-embedding-3-large": {
+    "dim": 3072,
+    "cos_opposite": 0.6662338194107704,
+    "norm_ratio": 1.8251396498310146,
+    "sum_cos": 0.7134952570336928,
+    "parent_cos": 0.6502693455546942,
+    "compose_gain": 0.06322591147899859,
+    "months_closure_gain": 0.03531759616701913,
+    "compass_closure_gain": 0.05339304707115322
+  },
+  "openai/text-embedding-ada-002": {
+    "dim": 1536,
+    "cos_opposite": 0.9076492789958712,
+    "norm_ratio": 1.9532595629140443,
+    "sum_cos": 0.9325700273479881,
+    "parent_cos": 0.910681647297211,
+    "compose_gain": 0.02188838005077709,
+    "months_closure_gain": 0.005916098172925821,
+    "compass_closure_gain": 0.0031173037114434754
+  },
+  "qwen/qwen3-embedding-8b": {
+    "dim": 4096,
+    "cos_opposite": 0.846222157784927,
+    "norm_ratio": 1.9214795352260297,
+    "sum_cos": 0.9031562301658658,
+    "parent_cos": 0.8675063632120188,
+    "compose_gain": 0.035649866953846976,
+    "months_closure_gain": 0.015944646587148892,
+    "compass_closure_gain": 0.033831704353747605
+  },
+  "baai/bge-m3": {
+    "dim": 1024,
+    "cos_opposite": 0.6774447371777644,
+    "norm_ratio": 1.8315183008184581,
+    "sum_cos": 0.8062085881311101,
+    "parent_cos": 0.7373279942883899,
+    "compose_gain": 0.06888059384272016,
+    "months_closure_gain": 0.012545772595463744,
+    "compass_closure_gain": 0.030809119817241104
+  },
+  "cohere/embed-english-v3.0": {
+    "dim": 1024,
+    "cos_opposite": 0.7525809457260295,
+    "norm_ratio": 1.8720365075068277,
+    "sum_cos": 0.8226366342065485,
+    "parent_cos": 0.76957366566156,
+    "compose_gain": 0.05306296854498849,
+    "months_closure_gain": 0.021287103306893096,
+    "compass_closure_gain": 0.00629663929220825
+  },
+  "cohere/embed-multilingual-v3.0": {
+    "dim": 1024,
+    "cos_opposite": 0.8579150768841165,
+    "norm_ratio": 1.9275548883985298,
+    "sum_cos": 0.9192591850909411,
+    "parent_cos": 0.885674675281681,
+    "compose_gain": 0.03358450980926009,
+    "months_closure_gain": 0.010798601153017229,
+    "compass_closure_gain": 0.011947099118542526
+  },
+  "cohere/embed-v4.0": {
+    "dim": 1536,
+    "cos_opposite": 0.7086475868158488,
+    "norm_ratio": 1.8484027673644625,
+    "sum_cos": 0.7904883493583308,
+    "parent_cos": 0.7298401481654999,
+    "compose_gain": 0.060648201192830875,
+    "months_closure_gain": 0.003729577399765205,
+    "compass_closure_gain": -0.0012663159049585149
+  },
+  "google/gemini-embedding-001": {
+    "dim": 3072,
+    "cos_opposite": 0.7541715183288207,
+    "norm_ratio": 1.8729598548734803,
+    "sum_cos": 0.8029245374461749,
+    "parent_cos": 0.7517842819539795,
+    "compose_gain": 0.05114025549219536,
+    "months_closure_gain": 0.03672421417469507,
+    "compass_closure_gain": -0.010843948641759527
+  },
+  "intfloat/multilingual-e5-large": {
+    "dim": 1024,
+    "cos_opposite": 0.8948048292128891,
+    "norm_ratio": 1.9466680417593376,
+    "sum_cos": 0.9401890761913836,
+    "parent_cos": 0.9150114356081867,
+    "compose_gain": 0.025177640583196936,
+    "months_closure_gain": -0.015375541028258333,
+    "compass_closure_gain": -0.018012299191955128
+  },
+  "thenlper/gte-large": {
+    "dim": 1024,
+    "cos_opposite": 0.8334661261535281,
+    "norm_ratio": 1.9149011856214897,
+    "sum_cos": 0.8881664287013845,
+    "parent_cos": 0.8503065361141048,
+    "compose_gain": 0.03785989258727973,
+    "months_closure_gain": -0.01854781975227382,
+    "compass_closure_gain": 0.01905058416506078
+  },
+  "perplexity/pplx-embed-v1-0.6b": {
+    "dim": 1024,
+    "cos_opposite": 0.40418796280275815,
+    "norm_ratio": 1.713694106278289,
+    "sum_cos": 0.5187487606669998,
+    "parent_cos": 0.4357214431382577,
+    "compose_gain": 0.0830273175287421,
+    "months_closure_gain": -0.015408775460177104,
+    "compass_closure_gain": 0.1954294309906841
+  }
+}

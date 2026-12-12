@@ -1,0 +1,120 @@
+{
+  "rsa": {
+    "openai/text-embedding-3-small||openai/text-embedding-3-large": 0.6348941644219123,
+    "openai/text-embedding-3-small||openai/text-embedding-ada-002": 0.5768914856939351,
+    "openai/text-embedding-3-small||qwen/qwen3-embedding-8b": 0.47055730240980925,
+    "openai/text-embedding-3-small||baai/bge-m3": 0.35426193331289996,
+    "openai/text-embedding-3-small||cohere/embed-english-v3.0": 0.3460571427055987,
+    "openai/text-embedding-3-small||cohere/embed-multilingual-v3.0": 0.27189902536841837,
+    "openai/text-embedding-3-small||cohere/embed-v4.0": 0.3538268536041612,
+    "openai/text-embedding-3-small||google/gemini-embedding-001": 0.45739834876938607,
+    "openai/text-embedding-3-small||intfloat/multilingual-e5-large": 0.30176692831735324,
+    "openai/text-embedding-3-small||thenlper/gte-large": 0.44289537280361047,
+    "openai/text-embedding-3-small||perplexity/pplx-embed-v1-0.6b": 0.29454405365385883,
+    "openai/text-embedding-3-large||openai/text-embedding-ada-002": 0.6140811737364211,
+    "openai/text-embedding-3-large||qwen/qwen3-embedding-8b": 0.5345059319237873,
+    "openai/text-embedding-3-large||baai/bge-m3": 0.3739161746148578,
+    "openai/text-embedding-3-large||cohere/embed-english-v3.0": 0.40296568066173816,
+    "openai/text-embedding-3-large||cohere/embed-multilingual-v3.0": 0.33504130952841965,
+    "openai/text-embedding-3-large||cohere/embed-v4.0": 0.38680062458258235,
+    "openai/text-embedding-3-large||google/gemini-embedding-001": 0.5581704270102261,
+    "openai/text-embedding-3-large||intfloat/multilingual-e5-large": 0.30346771381188387,
+    "openai/text-embedding-3-large||thenlper/gte-large": 0.44581338032875756,
+    "openai/text-embedding-3-large||perplexity/pplx-embed-v1-0.6b": 0.342630784523683,
+    "openai/text-embedding-ada-002||qwen/qwen3-embedding-8b": 0.47607356719951066,
+    "openai/text-embedding-ada-002||baai/bge-m3": 0.4113627031951514,
+    "openai/text-embedding-ada-002||cohere/embed-english-v3.0": 0.3213508150773257,
+    "openai/text-embedding-ada-002||cohere/embed-multilingual-v3.0": 0.2224178945394427,
+    "openai/text-embedding-ada-002||cohere/embed-v4.0": 0.3833098703717944,
+    "openai/text-embedding-ada-002||google/gemini-embedding-001": 0.4950135142248417,
+    "openai/text-embedding-ada-002||intfloat/multilingual-e5-large": 0.2567475225309521,
+    "openai/text-embedding-ada-002||thenlper/gte-large": 0.43039069653805845,
+    "openai/text-embedding-ada-002||perplexity/pplx-embed-v1-0.6b": 0.3595983969850512,
+    "qwen/qwen3-embedding-8b||baai/bge-m3": 0.2556929517744181,
+    "qwen/qwen3-embedding-8b||cohere/embed-english-v3.0": 0.3423248161646549,
+    "qwen/qwen3-embedding-8b||cohere/embed-multilingual-v3.0": 0.2485673511373405,
+    "qwen/qwen3-embedding-8b||cohere/embed-v4.0": 0.2665049968610792,
+    "qwen/qwen3-embedding-8b||google/gemini-embedding-001": 0.5242487575025773,
+    "qwen/qwen3-embedding-8b||intfloat/multilingual-e5-large": 0.17266333169459214,
+    "qwen/qwen3-embedding-8b||thenlper/gte-large": 0.41108914356665793,
+    "qwen/qwen3-embedding-8b||perplexity/pplx-embed-v1-0.6b": 0.22674004504777817,
+    "baai/bge-m3||cohere/embed-english-v3.0": 0.11248628342356044,
+    "baai/bge-m3||cohere/embed-multilingual-v3.0": 0.07978885145923806,
+    "baai/bge-m3||cohere/embed-v4.0": 0.47419117645164266,
+    "baai/bge-m3||google/gemini-embedding-001": 0.41921490520414634,
+    "baai/bge-m3||intfloat/multilingual-e5-large": 0.3932148627450079,
+    "baai/bge-m3||thenlper/gte-large": 0.40302038303389215,
+    "baai/bge-m3||perplexity/pplx-embed-v1-0.6b": 0.33519832121410087,
+    "cohere/embed-english-v3.0||cohere/embed-multilingual-v3.0": 0.5457909666737831,
+    "cohere/embed-english-v3.0||cohere/embed-v4.0": 0.1764473465457954,
+    "cohere/embed-english-v3.0||google/gemini-embedding-001": 0.31066604446474305,
+    "cohere/embed-english-v3.0||intfloat/multilingual-e5-large": 0.34933966884170403,
+    "cohere/embed-english-v3.0||thenlper/gte-large": 0.2673375808557987,
+    "cohere/embed-english-v3.0||perplexity/pplx-embed-v1-0.6b": 0.1853543010092512,
+    "cohere/embed-multilingual-v3.0||cohere/embed-v4.0": 0.08780266415230129,
+    "cohere/embed-multilingual-v3.0||google/gemini-embedding-001": 0.19967638641168414,
+    "cohere/embed-multilingual-v3.0||intfloat/multilingual-e5-large": 0.6053656170273021,
+    "cohere/embed-multilingual-v3.0||thenlper/gte-large": 0.130714429731213,
+    "cohere/embed-multilingual-v3.0||perplexity/pplx-embed-v1-0.6b": 0.18088782214113716,
+    "cohere/embed-v4.0||google/gemini-embedding-001": 0.43386417995208426,
+    "cohere/embed-v4.0||intfloat/multilingual-e5-large": 0.29921147084286015,
+    "cohere/embed-v4.0||thenlper/gte-large": 0.4123444819795248,
+    "cohere/embed-v4.0||perplexity/pplx-embed-v1-0.6b": 0.22220732160465403,
+    "google/gemini-embedding-001||intfloat/multilingual-e5-large": 0.2631472509133063,
+    "google/gemini-embedding-001||thenlper/gte-large": 0.46469460250338385,
+    "google/gemini-embedding-001||perplexity/pplx-embed-v1-0.6b": 0.26448883009295204,
+    "intfloat/multilingual-e5-large||thenlper/gte-large": 0.24802426311731152,
+    "intfloat/multilingual-e5-large||perplexity/pplx-embed-v1-0.6b": 0.22608969097731063,
+    "thenlper/gte-large||perplexity/pplx-embed-v1-0.6b": 0.19184897818851337
+  },
+  "rulers": {
+    "openai/text-embedding-3-small": {
+      "concentration": 0.9106442822085998,
+      "ratio": -1.0364503373617986
+    },
+    "openai/text-embedding-3-large": {
+      "concentration": 0.8121345537903993,
+      "ratio": 1.2090356837867242
+    },
+    "openai/text-embedding-ada-002": {
+      "concentration": 0.92915557371934,
+      "ratio": 0.9925747117757537
+    },
+    "qwen/qwen3-embedding-8b": {
+      "concentration": 0.9232730506711094,
+      "ratio": 1.0252970732142057
+    },
+    "baai/bge-m3": {
+      "concentration": 0.9593258578785921,
+      "ratio": 0.9185212064001717
+    },
+    "cohere/embed-english-v3.0": {
+      "concentration": 0.9874812248095249,
+      "ratio": -1.0157531609726658
+    },
+    "cohere/embed-multilingual-v3.0": {
+      "concentration": 0.933603271453743,
+      "ratio": 0.9162079384056239
+    },
+    "cohere/embed-v4.0": {
+      "concentration": 0.6900642128704912,
+      "ratio": 1.098933864005783
+    },
+    "google/gemini-embedding-001": {
+      "concentration": 0.8470470017422457,
+      "ratio": 1.0585624391619022
+    },
+    "intfloat/multilingual-e5-large": {
+      "concentration": 0.9184970230267095,
+      "ratio": 0.8975734987073132
+    },
+    "thenlper/gte-large": {
+      "concentration": 0.748001584073357,
+      "ratio": -0.9538135358243783
+    },
+    "perplexity/pplx-embed-v1-0.6b": {
+      "concentration": 0.513595024757172,
+      "ratio": -0.7427933079400901
+    }
+  }
+}

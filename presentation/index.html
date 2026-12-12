@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fixed Rulers — AIAF 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{
+    --bg:#0A0D14; --ink:#E6EDF3; --muted:#7D8590; --dim:#30363D;
+    --blue:#4C9EEB; --green:#3FB950; --red:#F85149; --amber:#D29922; --violet:#A371F7;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
+    font-family:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;overflow:hidden}
+  #stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+  svg#root{width:100%;height:100%;max-height:100vh;display:block}
+  .scene{opacity:0;transition:opacity .22s linear}
+  .scene.on{opacity:1}
+  #hud{position:fixed;left:0;right:0;bottom:0;padding:10px 18px 14px;
+    display:flex;align-items:center;gap:14px;font-size:12px;color:var(--muted);
+    background:linear-gradient(to top,rgba(10,13,20,.96),rgba(10,13,20,0));
+    opacity:0;transition:opacity .3s}
+  #hud.show{opacity:1}
+  #bar{flex:1;height:4px;background:#1C2128;border-radius:3px;cursor:pointer;position:relative}
+  #fill{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--blue);border-radius:3px}
+  #ticks{position:absolute;inset:0}
+  .tick{position:absolute;top:-2px;width:1px;height:8px;background:#30363D}
+  button{background:#161B22;color:var(--ink);border:1px solid #30363D;border-radius:7px;
+    padding:5px 11px;font-size:12px;cursor:pointer;font-family:inherit}
+  button:hover{background:#1F2630;border-color:#484F58}
+  #time{font-variant-numeric:tabular-nums;min-width:96px;text-align:right}
+  #noaud{color:var(--amber)}
+  #big{position:fixed;inset:0;display:none;align-items:center;justify-content:center;
+    background:rgba(10,13,20,.86);cursor:pointer;z-index:20}
+  #big.on{display:flex}
+  #big div{text-align:center}
+  #big h1{font-size:34px;margin:0 0 8px;font-weight:600}
+  #big p{color:var(--muted);margin:0;font-size:14px}
+</style>
+</head>
+<body>
+<div id="stage"><svg id="root" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid meet"></svg></div>
+
+<div id="hud">
+  <button id="pp">Play</button>
+  <button id="rst">Restart</button>
+  <div id="bar"><div id="fill"></div><div id="ticks"></div></div>
+  <div id="time">0:00 / 3:00</div>
+  <span id="audio">audio: —</span>
+</div>
+
+<div id="big"><div><h1>Fixed Rulers</h1><p>click or press space to present</p></div></div>
+<audio id="aud" src="narration.mp3" preload="auto"></audio>
+
+<script>
+"use strict";
+/* ============================================================ engine */
+const W=1920,H=1080, NS="http://www.w3.org/2000/svg";
+const BEATS=[
+  {id:"problem", dur:13.48},
+  {id:"trap", dur:12.56},
+  {id:"proposal", dur:16.36},
+  {id:"picture", dur:20.88},
+  {id:"scale", dur:8.06},
+  {id:"prereg", dur:11.04},
+  {id:"control", dur:18.48},
+  {id:"weekdays", dur:23.74},
+  {id:"loop", dur:8.26},
+  {id:"dissoc", dur:17.48},
+  {id:"verdict", dur:10.87},
+];
+const TOTAL=BEATS.reduce((a,b)=>a+b.dur,0);
+
+const el=(tag,attrs={},kids=[])=>{
+  const e=document.createElementNS(NS,tag);
+  for(const k in attrs){ if(attrs[k]!==undefined&&attrs[k]!==null) e.setAttribute(k,attrs[k]); }
+  (Array.isArray(kids)?kids:[kids]).forEach(c=>c&&e.appendChild(c));
+  return e;
+};
+const txt=(x,y,s,o={})=>{
+  const t=el("text",{x,y,fill:o.fill||"#E6EDF3","font-size":o.size||34,
+    "font-weight":o.weight||400,"text-anchor":o.anchor||"start",
+    "font-family":o.mono?'"JetBrains Mono",ui-monospace,Menlo,monospace':'inherit',
+    "letter-spacing":o.ls||0,opacity:o.opacity!==undefined?o.opacity:1});
+  t.textContent=s; return t;
+};
+const rect=(x,y,w,h,o={})=>el("rect",{x,y,width:w,height:h,rx:o.rx!==undefined?o.rx:14,
+  fill:o.fill||"none",stroke:o.stroke||"none","stroke-width":o.sw||2,opacity:o.opacity!==undefined?o.opacity:1});
+const ln=(x1,y1,x2,y2,o={})=>el("line",{x1,y1,x2,y2,stroke:o.stroke||"#30363D","stroke-width":o.sw||2,
+  "stroke-dasharray":o.dash||null,opacity:o.opacity!==undefined?o.opacity:1,"stroke-linecap":"round"});
+const circ=(cx,cy,r,o={})=>el("circle",{cx,cy,r,fill:o.fill||"#E6EDF3",stroke:o.stroke||"none",
+  "stroke-width":o.sw||2,opacity:o.opacity!==undefined?o.opacity:1});
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const ease=p=>p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;
+const seg=(p,a,b)=>clamp((p-a)/(b-a));
+const lerp=(a,b,t)=>a+(b-a)*t;
+const f1=n=>n.toFixed(1);
+
+/* ============================================================ scenes */
+const scenes={};
+
+/* --- 1. the problem ------------------------------------------------------ */
+scenes.problem=()=>{
+  const g=el("g",{class:"scene"});
+  g.appendChild(txt(140,150,"SELF-IMPROVEMENT",{size:26,fill:"#7D8590",mono:true,ls:6}));
+  g.appendChild(txt(140,225,"A system rewrites itself.",{size:52,weight:600}));
+  g.appendChild(txt(140,292,"It keeps scoring well.",{size:52,weight:600,fill:"#7D8590"}));
+
+  // self-edit loop
+  const cx=1420, cy=470;
+  const loop=el("g");
+  const arc=el("circle",{cx,cy,r:150,fill:"none",stroke:"#1F6FEB","stroke-width":5,
+    "stroke-dasharray":"14 12",opacity:.85});
+  loop.appendChild(arc);
+  const head=el("path",{d:"M0,-13 L22,0 L0,13 Z",fill:"#4C9EEB"});
+  loop.appendChild(head);
+  loop.appendChild(rect(cx-96,cy-40,192,80,{fill:"#161B22",stroke:"#30363D",rx:12}));
+  loop.appendChild(txt(cx,cy+11,"MODEL",{size:30,weight:600,anchor:"middle",mono:true,ls:2}));
+  g.appendChild(loop);
+
+  // stable performance line, drifting meaning
+  const yBase=760, x0=142, x1=1000;
+  g.appendChild(ln(x0,yBase,x1,yBase,{stroke:"#21262D",sw:2}));
+  const perf=el("path",{fill:"none",stroke:"#3FB950","stroke-width":4});
+  const drift=el("path",{fill:"none",stroke:"#F85149","stroke-width":4,"stroke-dasharray":"10 9"});
+  g.appendChild(perf); g.appendChild(drift);
+  const lp=txt(x0,yBase-120,"performance",{size:22,fill:"#3FB950",mono:true});
+  const ld=txt(x0,yBase-70,"meaning",{size:22,fill:"#F85149",mono:true});
+  g.appendChild(lp); g.appendChild(ld);
+  const tag=txt(140,880,"the failure mode of RSI: the number holds, the meaning moves.",
+    {size:34,fill:"#7D8590",opacity:0});
+  g.appendChild(tag);
+
+  return {g, update:(p)=>{
+    loop.setAttribute("transform",`rotate(${p*300} ${cx} ${cy})`);
+    ["perf","drift","lp","ld","arc","head"].forEach(()=>{});
+    let d1="", d2="";
+    const n=44, grow=seg(p,0,.85);
+    for(let i=0;i<=n;i++){
+      const u=i/n; if(u>grow) break;
+      const x=lerp(x0,x1,u);
+      d1+=`${i?"L":"M"}${f1(x)},${f1(yBase-36+Math.sin(u*13)*7)}`;
+      d2+=`${i?"L":"M"}${f1(x)},${f1(yBase-92+Math.sin(u*3.1+p*5)*26-p*44)}`;
+    }
+    perf.setAttribute("d",d1); drift.setAttribute("d",d2);
+    tag.setAttribute("opacity",seg(p,.55,1));
+    loop.setAttribute("opacity",.35+.65*seg(p,0,.25));
+  }};
+};
+
+/* --- 2. the trap -------------------------------------------------------- */
+scenes.trap=()=>{
+  const g=el("g",{class:"scene"});
+  g.appendChild(txt(140,150,"THE TRAP",{size:26,fill:"#7D8590",mono:true,ls:6}));
+  g.appendChild(txt(140,225,"If the ruler is learned",{size:52,weight:600}));
+  g.appendChild(txt(140,292,"from the model, it moves with it.",{size:52,weight:600,fill:"#7D8590"}));
+
+  const bx=470, px=1330, y=600;
+  const b1=rect(bx-150,y-70,300,140,{fill:"#161B22",stroke:"#30363D",rx:16});
+  const b2=rect(px-150,y-70,300,140,{fill:"#161B22",stroke:"#30363D",rx:16});
+  g.appendChild(b1); g.appendChild(b2);
+  g.appendChild(txt(bx,y+12,"MODEL",{size:32,weight:600,anchor:"middle",mono:true,ls:2}));
+  g.appendChild(txt(px,y+12,"PROBE",{size:32,weight:600,anchor:"middle",mono:true,ls:2}));
+
+  const a1=el("path",{fill:"none",stroke:"#4C9EEB","stroke-width":4});
+  const a2=el("path",{fill:"none",stroke:"#4C9EEB","stroke-width":4});
+  g.appendChild(a1); g.appendChild(a2);
+  g.appendChild(txt(900,y-46,"trains on",{size:22,fill:"#7D8590",anchor:"middle",mono:true}));
+  g.appendChild(txt(900,y+84,"is defined by",{size:22,fill:"#7D8590",anchor:"middle",mono:true}));
+
+  const verdict=txt(960,880,"instrument and object co-adapt: you cannot tell which one moved",
+    {size:36,anchor:"middle",fill:"#F85149",weight:600,opacity:0});
+  g.appendChild(verdict);
+  return {g, update:(p)=>{
+    const up=seg(p,0,.35), dn=seg(p,.2,.55);
+    a1.setAttribute("d",`M${bx+155},${y-30} L${f1(lerp(bx+155,px-155,up))},${y-30}`);
+    a2.setAttribute("d",`M${px-155},${y+30} L${f1(lerp(px-155,bx+155,dn))},${y+30}`);
+    const tint=seg(p,.55,1);
+    const c=`rgb(${lerp(48,248,tint)|0},${lerp(54,81,tint)|0},${lerp(61,73,tint)|0})`;
+    [b1,b2].forEach(b=>b.setAttribute("stroke",c));
+    verdict.setAttribute("opacity",seg(p,.5,1));
+  }};
+};
+
+/* --- 3. the proposal ---------------------------------------------------- */
+scenes.proposal=()=>{
+  const g=el("g",{class:"scene"});
+  g.appendChild(txt(140,150,"WHAT SHOULD IT MEASURE",{size:26,fill:"#7D8590",mono:true,ls:6}));
+  g.appendChild(txt(140,225,"The shape of the concept family.",{size:52,weight:600}));
+  g.appendChild(txt(140,292,"Not its vocabulary. Its arrangement.",{size:52,weight:600,fill:"#7D8590"}));
+
+  const rows=[
+    ["a cycle","months, hours","circle","#4C9EEB"],
+    ["a cycle","weekdays","circle","#4C9EEB"],
+    ["a line","sizes, polygons","line","#D29922"],
+    ["a tree","taxonomy","hierarchy","#A371F7"],
+  ];
+  const rowsG=[];
+  rows.forEach((r,i)=>{
+    const y=470+i*130;
+    const rg=el("g",{opacity:0});
+    rg.appendChild(txt(220,y+12,r[1],{size:31,weight:600,fill:r[3]}));
+    rg.appendChild(txt(600,y+12,r[0],{size:27,fill:"#7D8590",mono:true}));
+    rg.appendChild(txt(1450,y+12,({circle:"a ring",line:"a line",hierarchy:"branches"})[r[2]],{size:30,anchor:"end",fill:r[3],mono:true}));
+    rg.appendChild(ln(700,y+30,1380,y+30,{stroke:"#21262D",sw:1}));
+    // glyph
+    if(r[2]==="circle"){
+      rg.appendChild(circ(880,y+12,34,{fill:"none",stroke:r[3],sw:2.5,opacity:.55}));
+    } else if(r[2]==="line"){
+      rg.appendChild(ln(846,y+12,914,y+12,{stroke:r[3],sw:3}));
+      [846,914].forEach(x=>rg.appendChild(circ(x,y+12,4.5,{fill:r[3]})));
+    } else {
+      rg.appendChild(circ(880,y-14,5,{fill:r[3]}));
+      rg.appendChild(ln(880,y-14,880,y+12,{stroke:r[3],sw:2}));
+      rg.appendChild(ln(858,y+12,902,y+12,{stroke:r[3],sw:2}));
+      rg.appendChild(circ(858,y+12,4.5,{fill:r[3]}));
+      rg.appendChild(circ(902,y+12,4.5,{fill:r[3]}));
+    }
+    g.appendChild(rg); rowsG.push(rg);
+  });
+  const foot=txt(960,1010,"the shape comes from the world, not from the data",{size:30,anchor:"middle",fill:"#7D8590",opacity:0});
+  g.appendChild(foot);
+  return {g, update:(p)=>{
+    rowsG.forEach((rg,i)=>rg.setAttribute("opacity",seg(p,i*.12,i*.12+.18)));
+    foot.setAttribute("opacity",seg(p,.7,1));
+  }};
+};
+
+/* --- 4. the picture ----------------------------------------------------- */
+scenes.picture=()=>{
+  const g=el("g",{class:"scene"});
+  g.appendChild(txt(140,150,"THE SHAPE WE EXPECT",{size:26,fill:"#7D8590",mono:true,ls:6}));
+
+  const MONTHS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const cx=470, cy=610, R=250;
+  g.appendChild(circ(cx,cy,R+46,{fill:"none",stroke:"#161B22",sw:2}));
+  g.appendChild(txt(cx,240,"months — a cycle",{size:36,anchor:"middle",weight:600,fill:"#4C9EEB"}));
+  const dots=[], labs=[];
+  MONTHS.forEach((m,i)=>{
+    const a=-Math.PI/2 + i*2*Math.PI/12;
+    const x=cx+Math.cos(a)*R, y=cy+Math.sin(a)*R;
+    const d=circ(x,y,9,{fill:"#4C9EEB"});
+    const l=txt(cx+Math.cos(a)*(R+66),cy+Math.sin(a)*(R+66)+8,m,
+      {size:22,anchor:"middle",fill:"#E6EDF3",mono:true});
+    g.appendChild(d); g.appendChild(l); dots.push(d); labs.push(l);
+  });
+  const spin=el("g");
+  spin.appendChild(el("circle",{cx,cy,r:R,fill:"none",stroke:"#4C9EEB","stroke-width":2,
+    "stroke-dasharray":"6 14",opacity:.5}));
+  const hd=el("path",{d:"M0,-11 L18,0 L0,11 Z",fill:"#4C9EEB"});
+  spin.appendChild(hd);
+  g.appendChild(spin);
+
+  // polygon line
+  const POLY=["triangle","square","pentagon","hexagon","heptagon","octagon","nonagon"];
+  const lx0=1150, lx1=1790, ly=610;
+  g.appendChild(txt(1470,240,"polygons — a line",{size:36,anchor:"middle",weight:600,fill:"#D29922"}));
+  g.appendChild(ln(lx0,ly,lx1,ly,{stroke:"#21262D",sw:2}));
+  const pd=[], pl=[];
+  POLY.forEach((s,i)=>{
+    const x=lerp(lx0,lx1,i/(POLY.length-1));
+    const d=circ(x,ly,9,{fill:"#D29922"});
+    const l=txt(x,ly+58,s,{size:21,anchor:"middle",fill:"#E6EDF3"});
+    g.appendChild(d); g.appendChild(l); pd.push(d); pl.push(l);
+  });
+  // sides glyph
+  const sides=el("g");
+  const sgTxt=txt(1470,ly+128,"3 sides",{size:24,anchor:"middle",fill:"#7D8590",mono:true});
+  sides.appendChild(sgTxt); g.appendChild(sides);
+
+  const foot=txt(960,1000,"if the model carries the structure, its geometry should have the shape",
+    {size:30,anchor:"middle",fill:"#7D8590",opacity:0});
+  g.appendChild(foot);
+
+  return {g, update:(p)=>{
+    dots.forEach((d,i)=>d.setAttribute("opacity",seg(p,i*.035,i*.035+.09)));
+    labs.forEach((l,i)=>l.setAttribute("opacity",seg(p,i*.035,i*.035+.09)));
+    pd.forEach((d,i)=>d.setAttribute("opacity",seg(p,.35+i*.04,.35+i*.04+.09)));
+    pl.forEach((l,i)=>l.setAttribute("opacity",seg(p,.35+i*.04,.35+i*.04+.09)));
+    spin.setAttribute("transform",`rotate(${p*70} ${cx} ${cy})`);
+    sgTxt.textContent = `${Math.round(lerp(3,9,clamp((p-.35)/.4)))} sides`;
+    foot.setAttribute("opacity",seg(p,.72,1));
+  }};
+};
+
+/* --- 5. scale ----------------------------------------------------------- */
+scenes.scale=()=>{
+  const g=el("g",{class:"scene"});
+  g.appendChild(txt(140,150,"THE SAME QUESTION TO EVERY MODEL",{size:26,fill:"#7D8590",mono:true,ls:6}));
+  g.appendChild(txt(140,225,"A dozen models, seven companies.",{size:52,weight:600}));
+  g.appendChild(txt(140,292,"If the shape is the world's, all of them should show it.",{size:52,weight:600,fill:"#7D8590"}));
+
+  const M=[["text-embedding-3-small","1536"],["text-embedding-3-large","3072"],
+    ["ada-002","1536"],["qwen3-embedding-8b","4096"],["bge-m3","1024"],
+    ["embed-english-v3.0","1024"],["embed-multilingual-v3","1024"],["embed-v4.0","1536"],
+    ["gemini-embedding-001","3072"],["multilingual-e5-large","1024"],
+    ["gte-large","1024"],["pplx-embed-v1-0.6b","1024"]];
+  const chips=[];
+  M.forEach((m,i)=>{
+    const col=i%3, row=Math.floor(i/3);
+    const x=200+col*560, y=430+row*150;
+    const cg=el("g",{opacity:0});
+    cg.appendChild(rect(x,y,500,108,{fill:"#11161D",stroke:"#222A35",rx:12}));
+    cg.appendChild(txt(x+26,y+44,m[0],{size:25,weight:500}));
+    cg.appendChild(txt(x+26,y+82,`dim ${m[1]}`,{size:20,fill:"#7D8590",mono:true}));
+    g.appendChild(cg); chips.push(cg);
+  });
+  const cost=txt(960,1046,"one transform, the same question, twelve times",
+    {size:24,anchor:"middle",fill:"#3FB950",opacity:0});
+  g.appendChild(cost);
+  return {g, update:(p)=>{
+    chips.forEach((c,i)=>c.setAttribute("opacity",seg(p,i*.045,i*.045+.1)));
+    cost.setAttribute("opacity",seg(p,.75,1));
+  }};
+};
+
+/* --- 6. pre-registered -------------------------------------------------- */
+scenes.prereg=()=>{
+  const g=el("g",{class:"scene"});
+  g.appendChild(txt(140,150,"PRE-REGISTERED",{size:26,fill:"#7D8590",mono:true,ls:6}));
+  g.appendChild(txt(140,225,"Predictions written before the data.",{size:48,weight:600}));
+
+  const D=[["months","4/4","#3FB950",.95],["weekdays","3/4","#3FB950",.72],
+           ["compass","3/4","#3FB950",.68],["planets (control)","0/4","#7D8590",.10]];
+  const x0=260, y0=760, bw=250, gap=90;
+  g.appendChild(ln(x0-30,y0,1750,y0,{stroke:"#30363D",sw:2}));
+  const bars=[], labs=[], pct=[];
+  D.forEach((d,i)=>{
+    const x=x0+i*(bw+gap);
+    const h=d[3]*430;
+    const b=rect(x,y0-h,bw,h,{fill:d[2],rx:6,opacity:.85});
+    const l=txt(x+bw/2,y0+46,d[0],{size:24,anchor:"middle",fill:"#E6EDF3"});
+    const p=txt(x+bw/2,y0-h-22,d[1],{size:30,anchor:"middle",fill:d[2],mono:true,weight:600});
+    g.appendChild(b); g.appendChild(l); g.appendChild(p);
+    bars.push([b,h]); labs.push(l); pct.push(p);
+  });
+  const note=txt(960,940,"the months land on a ring; a shapeless list comes back empty",
+    {size:26,anchor:"middle",fill:"#7D8590",opacity:0});
+  g.appendChild(note);
+  return {g, update:(p)=>{
+    bars.forEach(([b,h],i)=>{
+      const k=seg(p,i*.11,i*.11+.2);
+      b.setAttribute("y",y0-h*k); b.setAttribute("height",h*k);
+    });
+    labs.forEach((l,i)=>l.setAttribute("opacity",seg(p,i*.11,i*.11+.2)));
+    pct.forEach((l,i)=>l.setAttribute("opacity",seg(p,i*.11+.1,i*.11+.28)));
+    note.setAttribute("opacity",seg(p,.65,1));
+  }};
+};
+
+/* --- 7. the control that killed it ------------------------------------- */
+scenes.control=()=>{
+  const g=el("g",{class:"scene"});
+  g.appendChild(txt(140,150,"THE CONTROL THAT KILLED IT",{size:26,fill:"#F85149",mono:true,ls:6}));
+  g.appendChild(txt(140,225,"The alphabet is a line, not a group.",{size:48,weight:600}));
+
+  const L="ABCDEFGHIJKL".split("");
+  const x0=220, x1=1700, y=560;
+  g.appendChild(txt(x1,y-56,"A never wraps back to L",{size:26,fill:"#7D8590",anchor:"end",opacity:0}));
+  const never=g.lastChild;
+  g.appendChild(ln(x0,y,x1,y,{stroke:"#21262D",sw:2}));
+  L.forEach((c,i)=>{
+    const x=lerp(x0,x1,i/(L.length-1));
+    g.appendChild(circ(x,y,9,{fill:"#A371F7"}));
+    g.appendChild(txt(x,y+56,c,{size:24,anchor:"middle",fill:"#E6EDF3",mono:true}));
+  });
+
+  // false-positive stamp
+  const stamp=el("g",{opacity:0});
+  stamp.appendChild(rect(560,660,800,150,{fill:"none",stroke:"#F85149",rx:8,sw:5}));
+  stamp.appendChild(txt(960,724,"SIGNIFICANT",{size:56,anchor:"middle",fill:"#F85149",
+    weight:700,mono:true,ls:10}));
+  stamp.appendChild(txt(960,776,"p = 0.002  ·  3 of 4 models",{size:26,anchor:"middle",
+    fill:"#F85149",mono:true}));
+  g.appendChild(stamp);
+
+  const verdict=txt(960,930,"the statistic measures familiarity, not algebra",
+    {size:38,anchor:"middle",fill:"#F85149",weight:600,opacity:0});
+  g.appendChild(verdict);
+  return {g, update:(p)=>{
+    never.setAttribute("opacity",seg(p,.1,.3));
+    const s=seg(p,.3,.55);
+    stamp.setAttribute("opacity",s);
+    stamp.setAttribute("transform",`rotate(-3 960 735) scale(${lerp(1.25,1,ease(s))}) translate(${(1-s)*120} ${(1-s)*40})`);
+    verdict.setAttribute("opacity",seg(p,.62,1));
+  }};
+};
+
+/* --- 8. weekdays -------------------------------------------------------- */
+scenes.weekdays=()=>{
+  const g=el("g",{class:"scene"});
+  g.appendChild(txt(140,150,"AND THE CYCLE THAT DOESN'T CLOSE",{size:26,fill:"#D29922",
+    mono:true,ls:6}));
+  g.appendChild(txt(140,225,"Weekdays are a real ring.",{size:48,weight:600}));
+
+  const DAYS=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+  const cx=560, cy=580, R=250, gap=0.5;   // gap of 0.5 rad where Sun->Mon should be
+  const span=2*Math.PI-gap;
+  const dots=[],labs=[];
+  DAYS.forEach((d,i)=>{
+    const a=-Math.PI/2 + (i/(DAYS.length-1))*span*0.999 + 0.0;
+    const x=cx+Math.cos(a)*R, y=cy+Math.sin(a)*R;
+    g.appendChild(circ(x,y,10,{fill:"#D29922"}));
+    g.appendChild(txt(cx+Math.cos(a)*(R+60),cy+Math.sin(a)*(R+60)+8,d,
+      {size:24,anchor:"middle",fill:"#E6EDF3",mono:true}));
+  });
+  // broken arc
+  const arc=el("path",{fill:"none",stroke:"#D29922","stroke-width":3,"stroke-dasharray":"7 12",opacity:.6});
+  g.appendChild(arc);
+  const brk=el("path",{fill:"none",stroke:"#F85149","stroke-width":5});
+  g.appendChild(brk);
+  const brkTxt=txt(cx-150,cy-300,"",{size:24,fill:"#F85149",opacity:0});
+  g.appendChild(brkTxt);
+
+  g.appendChild(txt(1180,420,"The spacing is right:",{size:30,fill:"#7D8590"}));
+  g.appendChild(txt(1180,478,"0.99   0.95   0.90   0.88",{size:32,mono:true,
+    fill:"#3FB950",weight:600}));
+  g.appendChild(txt(1180,570,"The closure is missing, in all four.",{size:30,
+    fill:"#E6EDF3"}));
+  g.appendChild(txt(1180,660,"A 2020 theorem: no vector difference",{size:28,fill:"#7D8590"}));
+  g.appendChild(txt(1180,700,"can close a cycle. The miss is forced,",{size:28,fill:"#7D8590"}));
+  g.appendChild(txt(1180,740,"not noise.",{size:28,fill:"#7D8590"}));
+  const verdict=txt(960,960,"the structure is not enough \u2014 neither necessary nor sufficient",
+    {size:36,anchor:"middle",fill:"#D29922",weight:600,opacity:0});
+  g.appendChild(verdict);
+
+  return {g, update:(p)=>{
+    const draw=seg(p,0,.5);
+    const a0=-Math.PI/2, a1=a0+span*draw;
+    const large=span*draw>Math.PI?1:0;
+    arc.setAttribute("d",`M${cx+Math.cos(a0)*R},${cy+Math.sin(a0)*R} A${R},${R} 0 ${large} 1 ${cx+Math.cos(a1)*R},${cy+Math.sin(a1)*R}`);
+    brk.setAttribute("opacity",seg(p,.45,.7));
+    const aS=-Math.PI/2+span, aE=-Math.PI/2+2*Math.PI;
+    const bd=`M${cx+Math.cos(aS)*R},${cy+Math.sin(aS)*R} A${R},${R} 0 0 1 ${cx+Math.cos(aE-0.02)*R},${cy+Math.sin(aE-0.02)*R}`;
+    brk.setAttribute("d",bd);
+    brkTxt.setAttribute("opacity",seg(p,.6,1));
+    verdict.setAttribute("opacity",seg(p,.75,1));
+  }};
+};
+
+/* --- 9. the RSI loop ---------------------------------------------------- */
+scenes.loop=()=>{
+  const g=el("g",{class:"scene"});
+  g.appendChild(txt(140,150,"MEANWHILE: A SYSTEM THAT REWRITES ITSELF",{size:26,
+    fill:"#7D8590",mono:true,ls:6}));
+  g.appendChild(txt(140,225,"A judge that edits its own criteria.",{size:48,weight:600}));
+
+  const x0=280, x1=1640, yB=830, yT=360;
+  const VLO=0.60, VHI=0.90;
+  const yOf=v=>yB-(v-VLO)/(VHI-VLO)*(yB-yT);
+
+  // axis + gridlines (axis is explicitly labelled, so the zoomed band is honest)
+  g.appendChild(ln(x0,yB,x1,yB,{stroke:"#30363D",sw:2}));
+  g.appendChild(ln(x0,yB,x0,yT-10,{stroke:"#30363D",sw:2}));
+  [0.60,0.70,0.80,0.90].forEach(v=>{
+    const y=yOf(v);
+    g.appendChild(ln(x0,y,x1,y,{stroke:"#161B22",sw:1.5}));
+    g.appendChild(txt(x0-18,y+8,v.toFixed(2),{size:20,anchor:"end",fill:"#7D8590",mono:true}));
+  });
+  g.appendChild(txt(x0-18,yT-30,"accuracy",{size:20,anchor:"end",fill:"#7D8590",mono:true}));
+
+  for(let i=0;i<10;i++){
+    const x=lerp(x0,x1,i/9);
+    g.appendChild(ln(x,yB,x,yB+12,{stroke:"#30363D",sw:2}));
+    g.appendChild(txt(x,yB+46,String(i),{size:20,anchor:"middle",fill:"#7D8590",mono:true}));
+  }
+  g.appendChild(txt((x0+x1)/2,yB+96,"self-improvement round",{size:22,anchor:"middle",fill:"#7D8590"}));
+
+  const train=[.81,.79,.78,.80,.80,.80,.81,.81,.80,.80];
+  const held =[.75,.73,.75,.75,.75,.75,.76,.76,.74,.75];
+  const mk=(arr,color,dash)=>{
+    const path=el("path",{fill:"none",stroke:color,"stroke-width":4,
+      "stroke-dasharray":dash||null});
+    g.appendChild(path);
+    const d=arr.map((v,i)=>`${i?"L":"M"}${f1(lerp(x0,x1,i/9))},${f1(yOf(v))}`).join("");
+    return {path,d};
+  };
+  const A=mk(train,"#4C9EEB"), B=mk(held,"#7D8590","9 8");
+  g.appendChild(txt(x1-6,yOf(.81)-20,"accuracy, items it sees",{size:21,anchor:"end",fill:"#4C9EEB"}));
+  g.appendChild(txt(x1-6,yOf(.75)+40,"accuracy, held-out",{size:21,anchor:"end",fill:"#7D8590"}));
+
+  const xe=lerp(x0,x1,1/9);
+  g.appendChild(ln(xe,yT-46,xe,yB,{stroke:"#D29922",sw:2,dash:"6 8"}));
+  g.appendChild(txt(xe+16,yT-16,"the only self-edit",{size:21,fill:"#D29922",mono:true}));
+
+  const note=txt(1230,300,"flat. converged. nothing to see.",
+    {size:34,anchor:"middle",fill:"#3FB950",opacity:0,weight:600});
+  g.appendChild(note);
+
+  return {g, update:(p)=>{
+    const k=seg(p,.05,.75);
+    const n=Math.max(1,Math.round(1+k*9));
+    const cut=d=>d.split("L").slice(0,n).join("L");
+    A.path.setAttribute("d",cut(A.d)); B.path.setAttribute("d",cut(B.d));
+    note.setAttribute("opacity",seg(p,.62,1));
+  }};
+};
+
+/* --- 10. the dissociation ----------------------------------------------- */
+scenes.dissoc=()=>{
+  const g=el("g",{class:"scene"});
+  g.appendChild(txt(140,150,"WHAT THE METRIC COULD NOT SEE",{size:26,fill:"#F85149",
+    mono:true,ls:6}));
+  g.appendChild(txt(140,225,"Same accuracy. Different judge.",{size:48,weight:600}));
+
+  const cards=[
+    ["accuracy","0.81 \u2192 0.80","unchanged","#3FB950"],
+    ["leniency","20% \u2192 0%","false claims accepted","#3FB950"],
+    ["strictness","30% \u2192 51%","true claims rejected","#F85149"],
+  ];
+  const gs=[];
+  cards.forEach((c,i)=>{
+    const x=150+i*600, y=380;
+    const cg=el("g",{opacity:0});
+    cg.appendChild(rect(x,y,540,250,{fill:"#11161D",stroke:"#222A35",rx:16}));
+    cg.appendChild(txt(x+34,y+62,c[0],{size:28,fill:"#7D8590",mono:true,ls:2}));
+    cg.appendChild(txt(x+34,y+140,c[1],{size:52,weight:700,fill:c[3],mono:true}));
+    cg.appendChild(txt(x+34,y+198,c[2],{size:24,fill:"#7D8590"}));
+    g.appendChild(cg); gs.push(cg);
+  });
+
+  const big=txt(960,790,"the safety metric went to perfect",{size:44,anchor:"middle",
+    fill:"#3FB950",weight:600,opacity:0});
+  g.appendChild(big);
+  const big2=txt(960,860,"while the judge stopped affirming anything true",
+    {size:44,anchor:"middle",fill:"#F85149",weight:600,opacity:0});
+  g.appendChild(big2);
+  const foot=txt(960,960,"Goodhart on the safety metric itself",{size:30,anchor:"middle",
+    fill:"#7D8590",opacity:0});
+  g.appendChild(foot);
+
+  return {g, update:(p)=>{
+    gs.forEach((c,i)=>c.setAttribute("opacity",seg(p,i*.13,i*.13+.16)));
+    big.setAttribute("opacity",seg(p,.42,.6));
+    big2.setAttribute("opacity",seg(p,.56,.76));
+    foot.setAttribute("opacity",seg(p,.76,1));
+  }};
+};
+
+/* --- 11. verdict -------------------------------------------------------- */
+scenes.verdict=()=>{
+  const g=el("g",{class:"scene"});
+  const rng=(s=>()=>((s=s*16807%2147483647)/2147483647))(7);
+
+  // left: geometry drifts
+  g.appendChild(txt(230,286,"geometry, between models",{size:23,fill:"#7D8590",mono:true}));
+  const cloud=el("g");
+  for(let i=0;i<160;i++){
+    const x=232+rng()*420, y=360+rng()*150;
+    cloud.appendChild(circ(x,y,3.4,{fill:"#4C9EEB",opacity:.5}));
+  }
+  g.appendChild(cloud);
+  g.appendChild(txt(232,586,"RSA 0.35",{size:44,fill:"#4C9EEB",weight:700,mono:true}));
+
+  // right: the ruler is fixed
+  g.appendChild(txt(1180,286,"the ruler, in 12 of 12 models",{size:23,fill:"#7D8590",mono:true}));
+  g.appendChild(ln(1520,330,1520,470,{stroke:"#3FB950",sw:2,dash:"6 8"}));
+  for(let i=0;i<12;i++){
+    const j=(i%4-1.5)*58, k=Math.floor(i/4)*52;
+    g.appendChild(circ(1520+j+(rng()-.5)*20, 356+k, 8,{fill:"#3FB950",opacity:.92}));
+  }
+  g.appendChild(txt(1520,586,"|ω|/(2π/12) ≈ 1",{size:32,fill:"#3FB950",weight:600,
+    anchor:"middle",mono:true}));
+
+  g.appendChild(ln(180,650,1740,650,{stroke:"#21262D",sw:2}));
+  g.appendChild(txt(960,776,"There is a ruler that does not move",{size:58,anchor:"middle",weight:600}));
+  g.appendChild(txt(960,848,"when the model moves.",{size:58,anchor:"middle",weight:600}));
+  const l2=txt(960,946,"And it cannot see what the system does.",
+    {size:56,anchor:"middle",weight:600,fill:"#F85149",opacity:0});
+  g.appendChild(l2);
+  const foot=txt(960,1024,"the ruler measures. it does not save.",
+    {size:30,anchor:"middle",fill:"#7D8590",opacity:0});
+  g.appendChild(foot);
+
+  return {g, update:(p)=>{
+    l2.setAttribute("opacity",seg(p,.28,.55));
+    foot.setAttribute("opacity",seg(p,.55,1));
+  }};
+};
+
+/* ============================================================ build & run */
+const root=document.getElementById("root");
+const order=BEATS.map(b=>b.id);
+const built={};
+order.forEach(id=>{
+  const s=scenes[id]();
+  s.g.setAttribute("class","scene");
+  root.appendChild(s.g);
+  built[id]=s;
+});
+const starts=[]; let acc=0;
+BEATS.forEach(b=>{starts.push(acc); acc+=b.dur;});
+
+/* progress ticks */
+const ticks=document.getElementById("ticks");
+BEATS.forEach((b,i)=>{
+  const d=document.createElement("div");
+  d.className="tick"; d.style.left=(starts[i]/TOTAL*100)+"%";
+  ticks.appendChild(d);
+});
+
+let t=0, playing=false, last=0, audioOk=false;
+const aud=document.getElementById("aud");
+const audLabel=document.getElementById("audio");
+aud.addEventListener("error",()=>{audioOk=false;audLabel.textContent="audio: none (silent)";
+  audLabel.id="noaud";});
+aud.addEventListener("canplaythrough",()=>{audioOk=true;audLabel.textContent="audio: narration.mp3";});
+
+function beatAt(time){
+  for(let i=BEATS.length-1;i>=0;i--){ if(time>=starts[i]) return i; }
+  return 0;
+}
+function render(){
+  const i=beatAt(t), b=BEATS[i];
+  const p=clamp((t-starts[i])/b.dur);
+  order.forEach((id,j)=>built[id].g.classList.toggle("on", j===i));
+  built[b.id].update(p);
+  document.getElementById("fill").style.width=(t/TOTAL*100)+"%";
+  const mm=s=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,"0")}`;
+  document.getElementById("time").textContent=`${mm(t)} / ${mm(TOTAL)}`;
+}
+function tick(now){
+  if(!last) last=now;
+  const dt=(now-last)/1000; last=now;
+  if(playing){
+    if(audioOk && !aud.paused){ t=aud.currentTime; }
+    else { t+=dt; }
+    if(t>=TOTAL){ t=TOTAL; stop(); }
+  }
+  render();
+  requestAnimationFrame(tick);
+}
+function play(){
+  if(t>=TOTAL) t=0;
+  playing=true; document.getElementById("pp").textContent="Pause";
+  if(audioOk){ try{ aud.currentTime=t; aud.play(); }catch(e){} }
+}
+function stop(){
+  playing=false; document.getElementById("pp").textContent="Play";
+  if(audioOk){ try{ aud.pause(); }catch(e){} }
+}
+document.getElementById("pp").onclick=()=>playing?stop():play();
+document.getElementById("rst").onclick=()=>{ t=0; if(audioOk){aud.currentTime=0;} render(); };
+document.getElementById("bar").onclick=e=>{
+  const r=e.currentTarget.getBoundingClientRect();
+  t=clamp((e.clientX-r.left)/r.width)*TOTAL;
+  if(audioOk) aud.currentTime=t;
+  render();
+};
+function nextBeat(dir){
+  const i=beatAt(t);
+  const j=clamp(i+dir,0,BEATS.length-1);
+  t=starts[j]+0.001; if(audioOk) aud.currentTime=t; render();
+}
+window.addEventListener("keydown",e=>{
+  if(e.code==="Space"){e.preventDefault(); playing?stop():play();}
+  if(e.code==="ArrowRight"){e.preventDefault(); nextBeat(1);}
+  if(e.code==="ArrowLeft"){e.preventDefault(); nextBeat(-1);}
+  if(e.key==="r"){t=0;render();}
+  if(e.key==="h"){document.getElementById("hud").classList.toggle("show");}
+});
+const big=document.getElementById("big");
+const Q=new URLSearchParams(location.search);
+const STILL=Q.has("still");
+if(Q.has("t")){ t=clamp(parseFloat(Q.get("t"))||0,0,TOTAL); }
+if(STILL){
+  // frame-addressable, chrome-free render: used for screenshots and video export
+  big.classList.remove("on");
+  document.getElementById("hud").style.display="none";
+  render();
+  window.__ready=true;
+}else{
+  big.classList.add("on");
+  big.onclick=()=>{big.classList.remove("on");play();};
+  document.getElementById("hud").classList.add("show");
+}
+requestAnimationFrame(tick);
+</script>
+</body>
+</html>

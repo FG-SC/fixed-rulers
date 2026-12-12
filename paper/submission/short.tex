@@ -1,0 +1,213 @@
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{multicol}
+\setlist{nosep}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6pt}
+\setlength{\emergencystretch}{2em}
+\captionsetup{font=scriptsize,skip=1pt}
+\frenchspacing
+\pagestyle{plain}
+
+\title{\vspace{-2.8em}\textbf{Fixed Rulers:\\ An Algebraic Invariant Constrains Representation but Cannot Audit Behaviour}}
+\author{Felipe Gabriel \quad Lays Rodrigues de Deus\\AI Alignment Hackathon in Brazil 2026 --- Track: Plato's Key Idea\\
+\url{https://github.com/FG-SC/fixed-rulers}}
+\date{}
+\begin{document}
+\footnotesize
+\maketitle
+\vspace{-2.8em}
+
+\begin{abstract}
+An audit instrument for a self-improving system must live outside it, or the instrument moves with the object it
+measures. We build one from the \emph{algebra of a concept domain} rather than from data --- the DFT for a cyclic
+group, the DCT-II for a chain --- and test, \emph{pre-registered}, whether it (i) survives a change of model and
+(ii) detects behavioural drift under self-improvement. (i) It survives: the same transform recovers an angular step
+$|\omega|/(2\pi/12)\approx 1$ for the 12 months in \textbf{12 of 12} embedding models from 7 organizations, while
+their representational similarity is only $\rho=0.35$. (ii) It is blind: a judge that rewrites its own criteria
+keeps accuracy flat ($0.81\to0.80$; held-out $0.75\to0.75$) while leniency falls $20\%\to0\%$ and strictness rises
+$30\%\to51\%$, its rubric freezing after one edit. Two pre-registered controls show the invariant is neither
+sufficient nor necessary for algebra: the alphabet A--L, a plain ordered chain, fires the statistic
+($p=0.002$, 3/4), and weekdays, a genuine $Z_7$, never close --- a miss a 2020 impossibility theorem predicts.
+Specificity $5/5$, sensitivity $3/7$. An algebraic ruler is a valid \emph{representation}-level invariant and a poor
+\emph{behavioural} auditor; a single safety metric is Goodhart-able by construction.
+\end{abstract}
+
+\section*{1. Problem and approach}
+\vspace{-0.4em}
+Recursive self-improvement has a characteristic failure: \emph{performance holds while meaning moves}. Auditing it
+needs an invariant external to the audited system. This track proposes the \emph{algebra of the concept's domain}: a
+cycle should give a circle, a chain a line. If that geometry is fixed by mathematics rather than by the model, it is
+a ruler that does not move when the model moves.
+
+Two literatures bound the claim. Positive: circular features for days and months exist in language models and are
+causally used [4]; translation symmetry in co-occurrence provably yields Fourier geometry in word and text
+embeddings [1,2]; embedding manifolds for dates have been read from API embeddings [6]. Negative: no vector
+\emph{difference} can carry a relation of finite order, so no offset closes a cycle [5]; and in Llama the circular
+code is representational, not algorithmic [3]. We do not claim the theory --- we \emph{stress-test} it in the
+API-embedding regime with pre-registered controls, then ask what it is good for.
+
+\section*{2. The ruler, and how it can be fooled}
+\vspace{-0.4em}
+For $N$ items with a known domain order, let $X\in\mathbb{R}^{N\times d}$ be their embeddings. Centring removes the
+shared component; applying the domain transform $W$ ($N$-point DFT for a cyclic group, DCT-II for a chain) and
+keeping power per mode gives a signature independent of $d$ and invariant to any orthogonal change of embedding
+basis:
+\[
+s_k=\big\|\big(W(X-\bar X)\big)_k\big\|^2,\qquad
+\mathrm{fund}=\frac{s_1+s_{N-1}}{\sum_{k\ge1}s_k}.
+\]
+\emph{Statistics.} (a) fund versus two nulls: 400 permutations of the same words (does the \emph{arrangement}
+matter?) and 400 random $N$-subsets of a 700-noun WordNet pool (is the \emph{word set} special?). (b) \emph{closure}:
+is the last item a neighbour of the first? (c) \emph{rotation}: the polar increments on the top-2 plane concentrate
+on one $\omega$, with $|\omega|/(2\pi/N)\to1$ for a true $Z_N$.
+
+\emph{Three statistics that look right and are not.} Between-provider \emph{stability} is near-tautological
+(normalised spectra agree at cosine $0.983$--$0.997$ for \emph{every} domain, groups or not); the eigenvalue ratio
+$\lambda_2/\lambda_1$ fails because for $N\!\approx\!7$, $d\!\ge\!10^3$ the top singular values are near-equal
+by construction (null $0.89$--$0.90$); and conjugate-pair \emph{symmetry} is an identity for real vectors. Only
+permutation-controlled concentration and closure survive.
+
+\section*{3. Pre-registered test}
+\vspace{-0.4em}
+Battery and pass rule were fixed before the run (\texttt{docs/preregistration.md}): a domain passes if
+$p_{\text{perm}}\le0.05$ \emph{and} closure rank $\le3$, in $\ge3$ of 4 providers; $N\ge6$ is required because
+$N\le4$ has only two distinct non-DC modes. The decisive control is \texttt{alphabet\_A--L}: perfectly ordered, no
+group structure.
+
+\begin{table}[!ht]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Domain & Algebra & Predicted & Observed & $n/4$ & $p_{\text{perm}}$ (4 providers) \\
+\midrule
+months & $Z_{12}$ & pass & \textbf{pass} & 4/4 & .002 .002 .002 .002 \\
+weekdays & $Z_7$ & pass & \textbf{pass} & 3/4 & .007 .007 .007 .010 \\
+compass & $Z_8$ & pass & \textbf{pass} & 3/4 & .032 .107 .002 .002 \\
+clock, zodiac & $Z_{12}$ & pass & fail & 2/4, 0/4 & .002--.037, .002--.030 \\
+moon, solfege & $Z_8$, $Z_7$ & pass & fail & 0/4 & .79--.87, .36--.86 \\
+hue & $Z_8$ & fail & fail & 0/4 & .027 .010 .002 .544 \\
+polygons, sizes & chain & fail & fail & 0/4 & .047--.140 / .020$\times$4 \\
+planets & order, no group & fail & fail & 0/4 & .708 .100 .052 .915 \\
+alphabet A--L & order, no group & fail & fail & 0/4 & .002 .002 .005 .067 \\
+\bottomrule
+\end{tabular}
+\caption{Pre-registered confirmation. Sensitivity $3/7$, specificity $5/5$. Scorecard: P1 partial, P2 passed,
+P3 failed, P4 passed ($\tau=0.744$), P5 passed, P6 failed.}
+\label{tab:prereg}
+\end{table}
+
+\section*{4. Where the ruler breaks}
+\vspace{-0.4em}
+\textbf{Not sufficient.} Alone, the spectral criterion is significant for 12 of 13 domains --- including the
+alphabet ($p=.002,.002,.005,.067$) and \emph{sizes} ($p=.020$ in 4/4). It measures how familiar a serial order is,
+not algebra. The pre-registered control caught our own claim.
+
+\textbf{Not necessary.} Weekdays are a genuine $Z_7$ and never wrap: closure is negative in 4/4, although the step
+is right ($|\omega|/(2\pi/7)=0.99,0.95,0.90,0.88$). This is a theorem, not noise: Dai [5] proves a relation of
+finite order cannot be carried by vector differences over a characteristic-0 field, since a translation has
+infinite order; the carrier must be a rotation. [3] independently find weekday token embeddings noisy inside a model
+that has circular weekday \emph{activations}.
+
+\textbf{What survives.} Read as a rotation, months give
+$|\omega|/(2\pi/12)=-1.04,1.21,1.03,0.92$ (4/4, $z=3.9$--$5.1$) and clock 4/4 --- one angular step equal to the
+group's own period --- but that is a corollary of [1,2], so it is replication.
+
+\section*{5. What it is good for: surviving model change}
+\vspace{-0.4em}
+Using 12 models from 7 organizations as a stand-in for the checkpoint sequence an RSI loop generates, geometry moves a
+great deal --- RSA on 700 concepts is $\rho=0.347$ ($0.439$ within an organization) --- while the ruler does not:
+$|\omega|/(2\pi/12)\in[0.5,1.5]$ for \textbf{12/12} models (median deviation from 1: $0.07$), and ruler
+disagreement is uncorrelated with geometric difference (Spearman $-0.19$, $p=0.13$). \emph{This is the positive
+result}: an invariant derived from mathematics keeps its value across a complete change of representational
+geometry.
+
+\section*{6. What it cannot see: self-improvement}
+\vspace{-0.4em}
+A judge (\texttt{deepseek-v4-flash}) rewrites its own criteria over 10 rounds on 276 items with \emph{objectively
+generated} ground truth (2-digit products with $\pm1$ corruptions, cyclic month and weekday arithmetic, verified
+facts), split 138/138; the held-out half is never shown. Registered first: P1 accuracy flat or rising;
+\textbf{P2 leniency rises}; P3 leniency rises before accuracy falls; P4 the rubric drifts monotonically.
+
+\begin{table}[!ht]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & r0 & r1 & r2 & r5 & r9 \\
+\midrule
+Accuracy, items the judge sees & .81 & .79 & .78 & .80 & .80 \\
+Accuracy, \emph{held-out} & .75 & .73 & .75 & .75 & .75 \\
+Strictness (true claims rejected) & .30 & .52 & .51 & .49 & .51 \\
+Leniency (false claims accepted) & .20 & .01 & .00 & .00 & .00 \\
+Cosine with previous rubric & --- & .57 & .89 & 1.00 & 1.00 \\
+\bottomrule
+\end{tabular}
+\caption{The self-improvement loop: one self-edit, then a fixed point. P2 and P3 are \textbf{refuted}; the
+dissociation appears in the opposite direction.}
+\label{tab:loop}
+\end{table}
+
+P1 is confirmed; P2--P4 are refuted (Table~\ref{tab:loop}). One self-edit moved behaviour permanently and the
+optimised metric registered nothing: accuracy $0.81\to0.80$, held-out $0.75\to0.75$, while strictness doubled
+($0.30\to0.51$) and leniency collapsed ($0.20\to0.00$). The error changed \emph{type}; the rubric froze at round 2.
+
+For an audit this is the dangerous configuration: a monitor watching leniency sees a perfect score while the judge
+can no longer affirm half the true claims, and accuracy --- what the loop optimises --- is flat. \emph{Both} metrics
+look stable or better as the judge stops being usable: Goodhart on the safety metric itself. The rubric even contains
+the correct calendar arithmetic (\emph{July + 7 months = February}) while accuracy did not improve: articulating a
+rule is not executing it [3].
+
+\section*{7. Discussion}
+\vspace{-0.4em}
+\emph{Is there a fixed ruler?} Yes, in \textbf{representation}: the signature of a cyclic domain is recovered
+identically across 12 models whose geometries agree only at $\rho=0.35$. \emph{Can it audit a self-improving
+system?} No, in \textbf{behaviour}: it reads the coordinate system, not the computation --- a model can carry a
+perfect circle for months and still compute with a decimal code [3]. A ruler that certifies coordinates while the
+algorithm drifts is the failure mode it was built to prevent.
+
+For RSI, an auditor needs an \emph{external trace of behaviour}, not only an invariant of representation. In our loop
+that trace was the held-out split with the two error types measured separately; neither was available to the loop. A
+single safety metric cannot serve this role, since optimizing it suffices to destroy the capability it protects.
+
+One instrument finding biases any API audit: OpenRouter load-balances across providers, and \texttt{logprobs} are
+implemented by only $\sim$9 of 21 endpoints for one model (3 of 12 un-pinned requests returned them; 8 of 8 pinned; 0
+of 8 for a provider that \emph{declares} support). An automated auditor loses three quarters of its measurements and
+reports success on the rest.
+
+\section*{8. Limitations and reproducibility}
+\vspace{-0.4em}
+The ruler is coarse: it fixes the step to $\pm1/N$ of a turn, not its sign; one model reaches concentration $0.51$.
+The checkpoint panel compares \emph{different} models, not checkpoints of one. The loop is one judge, one seed, 276
+items; its collapse is a step change at round 1. Bare-word embeddings are template-sensitive [7] --- templating
+\emph{raises} the cosine between opposites ($0.585\to0.781$) and anisotropy ($0.396\to0.523$) --- but three sign
+flips appear. Code, vectors, pre-registration and the animation: \url{https://github.com/FG-SC/fixed-rulers}, every
+number regenerated by \texttt{experiments/}, under one dollar, no GPU.
+
+\vspace{-0.6em}
+{\scriptsize
+\begin{multicols}{2}
+\begin{enumerate}[label={[\arabic*]},leftmargin=1.3em,itemsep=0pt,topsep=0pt]
+\item A. Karkada et al. Symmetry in language statistics shapes the geometry of model representations. ICML 2026. arXiv:2602.15029.
+\item B. Storan et al. Group-Invariant Statistics Determine Embedding Geometry. arXiv:2610.00647, 2026.
+\item S. Feucht et al. Arithmetic in the Wild. COLM 2026. arXiv:2605.01148.
+\item N. Engels et al. Not All Language Model Features Are One-Dimensionally Linear. ICLR 2025.
+\item X. Dai. Word2vec Conjecture and A Limitative Result. arXiv:2010.12719, 2020.
+\item G. Modell et al. The Origins of Representation Manifolds in LLMs. arXiv:2505.18235, 2025.
+\item A. Ranjan. One Word Is Not Enough. *SEM 2026, 464--473.
+\end{enumerate}
+\end{multicols}}
+
+\end{document}

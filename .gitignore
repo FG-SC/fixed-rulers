@@ -1,0 +1,38 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# secrets
+.env
+.env.*
+
+# large / generated
+results/vectors/*.npy
+presentation/_frames/
+*.mp4
+*.gif
+
+# latex
+paper/submission/*.aux
+paper/submission/*.log
+paper/submission/*.out
+paper/submission/*.toc
+paper/submission/*.fls
+paper/submission/*.fdb_latexmk
+paper/submission/*.synctex.gz
+
+# scratch
+_probe/
+*.tmp
+tmp*
+
+# prior-art downloads (PDFs, ~50 MB)
+.priorart/
+
+# local-only: virtualenv, model cache, raw/intermediate audio
+tts-env/
+_hfcache/
+*.wav

@@ -1,0 +1,182 @@
+{
+  "openai/text-embedding-3-small": {
+    "bare": {
+      "cos_opposite": 0.5854378960240193,
+      "months_cyc": 0.07410865810028988,
+      "compass_cyc": 0.06196586012913108,
+      "anisotropy": 0.39580353101554117,
+      "spread": 0.6041964689844588
+    },
+    "concept_of": {
+      "cos_opposite": 0.724893746184262,
+      "months_cyc": 0.029101513094503373,
+      "compass_cyc": 0.0012075516212470827,
+      "anisotropy": 0.5231539291502963,
+      "spread": 0.47684607084970365
+    },
+    "meaning": {
+      "cos_opposite": 0.7580931904144076,
+      "months_cyc": 0.03217317291513766,
+      "compass_cyc": 0.014548183871198384,
+      "anisotropy": 0.5486018439658343,
+      "spread": 0.45139815603416567
+    },
+    "repsem": {
+      "cos_opposite": 0.8593365136882155,
+      "months_cyc": 0.06861631717181937,
+      "compass_cyc": 0.003562082480676354,
+      "anisotropy": 0.6818537703206835,
+      "spread": 0.3181462296793165
+    }
+  },
+  "openai/text-embedding-3-large": {
+    "bare": {
+      "cos_opposite": 0.6662528726041723,
+      "months_cyc": 0.03532186483266775,
+      "compass_cyc": 0.053476176165207945,
+      "anisotropy": 0.40616249811238425,
+      "spread": 0.5938375018876157
+    },
+    "concept_of": {
+      "cos_opposite": 0.6659083863721706,
+      "months_cyc": 0.02781880943788928,
+      "compass_cyc": 0.06319401352130904,
+      "anisotropy": 0.49409972765674864,
+      "spread": 0.5059002723432513
+    },
+    "meaning": {
+      "cos_opposite": 0.7672629646328545,
+      "months_cyc": 0.005316084724953374,
+      "compass_cyc": 0.046950811457117325,
+      "anisotropy": 0.5729451331803981,
+      "spread": 0.4270548668196019
+    },
+    "repsem": {
+      "cos_opposite": 0.8349261780444996,
+      "months_cyc": 0.04823986350588583,
+      "compass_cyc": 0.0226363697423817,
+      "anisotropy": 0.6204684607606454,
+      "spread": 0.37953153923935457
+    }
+  },
+  "qwen/qwen3-embedding-8b": {
+    "bare": {
+      "cos_opposite": 0.8455862609768974,
+      "months_cyc": 0.013093222265170734,
+      "compass_cyc": 0.03448541143346728,
+      "anisotropy": 0.7218616665759269,
+      "spread": 0.2781383334240731
+    },
+    "concept_of": {
+      "cos_opposite": 0.7789334050748533,
+      "months_cyc": 0.019547546085326717,
+      "compass_cyc": 0.02799186410876997,
+      "anisotropy": 0.6930832410193936,
+      "spread": 0.30691675898060644
+    },
+    "meaning": {
+      "cos_opposite": 0.828613324961337,
+      "months_cyc": 0.01237745537816548,
+      "compass_cyc": 0.036429635402741245,
+      "anisotropy": 0.7320734589941836,
+      "spread": 0.26792654100581637
+    },
+    "repsem": {
+      "cos_opposite": 0.7699237684340576,
+      "months_cyc": 0.022898416056630455,
+      "compass_cyc": 0.03521285078908554,
+      "anisotropy": 0.6634549406414996,
+      "spread": 0.33654505935850043
+    }
+  },
+  "baai/bge-m3": {
+    "bare": {
+      "cos_opposite": 0.6774032608089413,
+      "months_cyc": 0.012673732584186803,
+      "compass_cyc": 0.03072384560690422,
+      "anisotropy": 0.5338476550383563,
+      "spread": 0.4661523449616437
+    },
+    "concept_of": {
+      "cos_opposite": 0.7817415246111676,
+      "months_cyc": 0.0585436620762938,
+      "compass_cyc": -0.03754660528415277,
+      "anisotropy": 0.62585923655005,
+      "spread": 0.37414076344994995
+    },
+    "meaning": {
+      "cos_opposite": 0.7754800612304099,
+      "months_cyc": 0.028752450614309533,
+      "compass_cyc": -0.03152221607222905,
+      "anisotropy": 0.6182988554337532,
+      "spread": 0.3817011445662468
+    },
+    "repsem": {
+      "cos_opposite": 0.8557022005386675,
+      "months_cyc": 0.019505904230902593,
+      "compass_cyc": -0.02207122704719533,
+      "anisotropy": 0.732809111345855,
+      "spread": 0.267190888654145
+    }
+  },
+  "cohere/embed-v4.0": {
+    "bare": {
+      "cos_opposite": 0.7086475868158488,
+      "months_cyc": 0.003729577399765205,
+      "compass_cyc": -0.0012663159049585149,
+      "anisotropy": 0.6329529661405289,
+      "spread": 0.36704703385947113
+    },
+    "concept_of": {
+      "cos_opposite": 0.799754493750821,
+      "months_cyc": 0.01575214864904484,
+      "compass_cyc": 0.0024332503084196766,
+      "anisotropy": 0.7204678044528521,
+      "spread": 0.2795321955471479
+    },
+    "meaning": {
+      "cos_opposite": 0.7701994933948435,
+      "months_cyc": 0.016716549984037377,
+      "compass_cyc": 0.01766656541142997,
+      "anisotropy": 0.6954356942532381,
+      "spread": 0.30456430574676185
+    },
+    "repsem": {
+      "cos_opposite": 0.8804522455220731,
+      "months_cyc": 0.052986615360136935,
+      "compass_cyc": 0.017094211886047095,
+      "anisotropy": 0.7492997018061098,
+      "spread": 0.25070029819389017
+    }
+  },
+  "google/gemini-embedding-001": {
+    "bare": {
+      "cos_opposite": 0.7538427028118758,
+      "months_cyc": 0.036300334168075654,
+      "compass_cyc": -0.01099797911216005,
+      "anisotropy": 0.6607368920304247,
+      "spread": 0.33926310796957526
+    },
+    "concept_of": {
+      "cos_opposite": 0.8123910948025507,
+      "months_cyc": 0.030245912894073745,
+      "compass_cyc": 0.007420885697733803,
+      "anisotropy": 0.7367700093726751,
+      "spread": 0.2632299906273249
+    },
+    "meaning": {
+      "cos_opposite": 0.8009898384354843,
+      "months_cyc": 0.02505946931040015,
+      "compass_cyc": -0.007525281490285418,
+      "anisotropy": 0.7279339989606761,
+      "spread": 0.2720660010393239
+    },
+    "repsem": {
+      "cos_opposite": 0.9295148370800382,
+      "months_cyc": 0.020338583360393403,
+      "compass_cyc": 0.002128147485132792,
+      "anisotropy": 0.8606946329583112,
+      "spread": 0.13930536704168883
+    }
+  }
+}

@@ -1,0 +1,1249 @@
+{
+  "pool_size": 700,
+  "providers": {
+    "openai/text-embedding-3-small": {
+      "dim": 1536,
+      "domains": {
+        "months_Z12": {
+          "items": [
+            "january",
+            "february",
+            "march",
+            "april",
+            "may",
+            "june",
+            "july",
+            "august",
+            "september",
+            "october",
+            "november",
+            "december"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "months of the year",
+          "fund_share": 0.314,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.157,
+            0.1059,
+            0.0705,
+            0.0708,
+            0.0653,
+            0.0611,
+            0.0653,
+            0.0708,
+            0.0705,
+            0.1059,
+            0.157
+          ],
+          "null_fund_mean": 0.1814,
+          "perm_fund_mean": 0.1805,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.0024937655860349127
+        },
+        "weekdays_Z7": {
+          "items": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "days of the week",
+          "fund_share": 0.4764,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.2382,
+            0.1516,
+            0.1102,
+            0.1102,
+            0.1516,
+            0.2382
+          ],
+          "null_fund_mean": 0.3348,
+          "perm_fund_mean": 0.3335,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.007481296758104738
+        },
+        "compass_Z8": {
+          "items": [
+            "north",
+            "northeast",
+            "east",
+            "southeast",
+            "south",
+            "southwest",
+            "west",
+            "northwest"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "8 compass points",
+          "fund_share": 0.3988,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.1994,
+            0.0953,
+            0.0766,
+            0.2573,
+            0.0766,
+            0.0953,
+            0.1994
+          ],
+          "null_fund_mean": 0.2847,
+          "perm_fund_mean": 0.2878,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.032418952618453865
+        },
+        "hue_Z8": {
+          "items": [
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "cyan",
+            "blue",
+            "purple",
+            "magenta"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "colour wheel (lexical, not perceptual)",
+          "fund_share": 0.3286,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.1643,
+            0.1378,
+            0.1427,
+            0.1105,
+            0.1427,
+            0.1378,
+            0.1643
+          ],
+          "null_fund_mean": 0.2847,
+          "perm_fund_mean": 0.2844,
+          "p_vs_wordset": 0.004987531172069825,
+          "p_vs_perm": 0.02743142144638404
+        },
+        "arrows_Z4": {
+          "items": [
+            "arrow pointing up",
+            "arrow pointing right",
+            "arrow pointing down",
+            "arrow pointing left"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "4 arrow directions",
+          "fund_share": 0.5189,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.2594,
+            0.4811,
+            0.2594
+          ],
+          "null_fund_mean": 0.663,
+          "perm_fund_mean": 0.6565,
+          "p_vs_wordset": 1.0,
+          "p_vs_perm": 1.0
+        },
+        "polygons_chain6": {
+          "items": [
+            "triangle",
+            "square",
+            "pentagon",
+            "hexagon",
+            "heptagon",
+            "octagon"
+          ],
+          "kind": "chain",
+          "expect": "line",
+          "note": "triangle -> octagon: more sides",
+          "fund_share": 0.0,
+          "symmetry": 0.0,
+          "spectrum": [
+            0.3243,
+            0.1671,
+            0.191,
+            0.1257,
+            0.1919
+          ],
+          "null_fund_mean": 0.0,
+          "perm_fund_mean": 0.0,
+          "p_vs_wordset": 1.0,
+          "p_vs_perm": 1.0
+        },
+        "sizes_chain5": {
+          "items": [
+            "tiny",
+            "small",
+            "medium",
+            "large",
+            "huge"
+          ],
+          "kind": "chain",
+          "expect": "line",
+          "note": "tiny -> huge",
+          "fund_share": 0.0,
+          "symmetry": 0.0,
+          "spectrum": [
+            0.3486,
+            0.3106,
+            0.0963,
+            0.2445
+          ],
+          "null_fund_mean": 0.0,
+          "perm_fund_mean": 0.0,
+          "p_vs_wordset": 1.0,
+          "p_vs_perm": 1.0
+        },
+        "intensity_chain5": {
+          "items": [
+            "none",
+            "slight",
+            "moderate",
+            "strong",
+            "extreme"
+          ],
+          "kind": "chain",
+          "expect": "line",
+          "note": "0..4 intensity",
+          "fund_share": 0.0,
+          "symmetry": 0.0,
+          "spectrum": [
+            0.2658,
+            0.2765,
+            0.2552,
+            0.2025
+          ],
+          "null_fund_mean": 0.0,
+          "perm_fund_mean": 0.0,
+          "p_vs_wordset": 1.0,
+          "p_vs_perm": 1.0
+        },
+        "digits_Z10": {
+          "items": [
+            "zero",
+            "one",
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine"
+          ],
+          "kind": "cyclic",
+          "expect": "control",
+          "note": "mod-10 is a group, usage is a ramp",
+          "fund_share": 0.3638,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.1819,
+            0.0989,
+            0.0869,
+            0.0794,
+            0.1058,
+            0.0794,
+            0.0869,
+            0.0989,
+            0.1819
+          ],
+          "null_fund_mean": 0.2226,
+          "perm_fund_mean": 0.2219,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.0024937655860349127
+        },
+        "planets_ord7": {
+          "items": [
+            "mercury",
+            "venus",
+            "earth",
+            "mars",
+            "jupiter",
+            "saturn",
+            "uranus"
+          ],
+          "kind": "cyclic",
+          "expect": "control",
+          "note": "ordered but NOT cyclic",
+          "fund_share": 0.3158,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.1579,
+            0.1841,
+            0.158,
+            0.158,
+            0.1841,
+            0.1579
+          ],
+          "null_fund_mean": 0.3348,
+          "perm_fund_mean": 0.3325,
+          "p_vs_wordset": 0.827930174563591,
+          "p_vs_perm": 0.7082294264339152
+        },
+        "seasons_Z4": {
+          "items": [
+            "spring",
+            "summer",
+            "autumn",
+            "winter"
+          ],
+          "kind": "cyclic",
+          "expect": "control",
+          "note": "N=4: only 3 modes, low power",
+          "fund_share": 0.7105,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.3553,
+            0.2895,
+            0.3553
+          ],
+          "null_fund_mean": 0.663,
+          "perm_fund_mean": 0.6699,
+          "p_vs_wordset": 0.032418952618453865,
+          "p_vs_perm": 0.371571072319202
+        }
+      }
+    },
+    "openai/text-embedding-3-large": {
+      "dim": 3072,
+      "domains": {
+        "months_Z12": {
+          "items": [
+            "january",
+            "february",
+            "march",
+            "april",
+            "may",
+            "june",
+            "july",
+            "august",
+            "september",
+            "october",
+            "november",
+            "december"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "months of the year",
+          "fund_share": 0.2719,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.136,
+            0.107,
+            0.0751,
+            0.0738,
+            0.0733,
+            0.0698,
+            0.0733,
+            0.0738,
+            0.0751,
+            0.107,
+            0.136
+          ],
+          "null_fund_mean": 0.1819,
+          "perm_fund_mean": 0.1811,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.0024937655860349127
+        },
+        "weekdays_Z7": {
+          "items": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "days of the week",
+          "fund_share": 0.4015,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.2008,
+            0.1546,
+            0.1447,
+            0.1447,
+            0.1546,
+            0.2008
+          ],
+          "null_fund_mean": 0.3342,
+          "perm_fund_mean": 0.3325,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.007481296758104738
+        },
+        "compass_Z8": {
+          "items": [
+            "north",
+            "northeast",
+            "east",
+            "southeast",
+            "south",
+            "southwest",
+            "west",
+            "northwest"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "8 compass points",
+          "fund_share": 0.3423,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.1712,
+            0.1301,
+            0.0664,
+            0.2646,
+            0.0664,
+            0.1301,
+            0.1712
+          ],
+          "null_fund_mean": 0.2849,
+          "perm_fund_mean": 0.2869,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.10723192019950124
+        },
+        "hue_Z8": {
+          "items": [
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "cyan",
+            "blue",
+            "purple",
+            "magenta"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "colour wheel (lexical, not perceptual)",
+          "fund_share": 0.3326,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.1663,
+            0.1301,
+            0.15,
+            0.1072,
+            0.15,
+            0.1301,
+            0.1663
+          ],
+          "null_fund_mean": 0.2849,
+          "perm_fund_mean": 0.2843,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.00997506234413965
+        },
+        "arrows_Z4": {
+          "items": [
+            "arrow pointing up",
+            "arrow pointing right",
+            "arrow pointing down",
+            "arrow pointing left"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "4 arrow directions",
+          "fund_share": 0.6453,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.3226,
+            0.3547,
+            0.3226
+          ],
+          "null_fund_mean": 0.6641,
+          "perm_fund_mean": 0.6608,
+          "p_vs_wordset": 0.8154613466334164,
+          "p_vs_perm": 0.6583541147132169
+        },
+        "polygons_chain6": {
+          "items": [
+            "triangle",
+            "square",
+            "pentagon",
+            "hexagon",
+            "heptagon",
+            "octagon"
+          ],
+          "kind": "chain",
+          "expect": "line",
+          "note": "triangle -> octagon: more sides",
+          "fund_share": 0.0,
+          "symmetry": 0.0,
+          "spectrum": [
+            0.2936,
+            0.1733,
+            0.1727,
+            0.1554,
+            0.2051
+          ],
+          "null_fund_mean": 0.0,
+          "perm_fund_mean": 0.0,
+          "p_vs_wordset": 1.0,
+          "p_vs_perm": 1.0
+        },
+        "sizes_chain5": {
+          "items": [
+            "tiny",
+            "small",
+            "medium",
+            "large",
+            "huge"
+          ],
+          "kind": "chain",
+          "expect": "line",
+          "note": "tiny -> huge",
+          "fund_share": 0.0,
+          "symmetry": 0.0,
+          "spectrum": [
+            0.3682,
+            0.2997,
+            0.1099,
+            0.2222
+          ],
+          "null_fund_mean": 0.0,
+          "perm_fund_mean": 0.0,
+          "p_vs_wordset": 1.0,
+          "p_vs_perm": 1.0
+        },
+        "intensity_chain5": {
+          "items": [
+            "none",
+            "slight",
+            "moderate",
+            "strong",
+            "extreme"
+          ],
+          "kind": "chain",
+          "expect": "line",
+          "note": "0..4 intensity",
+          "fund_share": 0.0,
+          "symmetry": 0.0,
+          "spectrum": [
+            0.2634,
+            0.2394,
+            0.2753,
+            0.2219
+          ],
+          "null_fund_mean": 0.0,
+          "perm_fund_mean": 0.0,
+          "p_vs_wordset": 1.0,
+          "p_vs_perm": 1.0
+        },
+        "digits_Z10": {
+          "items": [
+            "zero",
+            "one",
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine"
+          ],
+          "kind": "cyclic",
+          "expect": "control",
+          "note": "mod-10 is a group, usage is a ramp",
+          "fund_share": 0.4166,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.2083,
+            0.1002,
+            0.0821,
+            0.0718,
+            0.0752,
+            0.0718,
+            0.0821,
+            0.1002,
+            0.2083
+          ],
+          "null_fund_mean": 0.2223,
+          "perm_fund_mean": 0.22,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.0024937655860349127
+        },
+        "planets_ord7": {
+          "items": [
+            "mercury",
+            "venus",
+            "earth",
+            "mars",
+            "jupiter",
+            "saturn",
+            "uranus"
+          ],
+          "kind": "cyclic",
+          "expect": "control",
+          "note": "ordered but NOT cyclic",
+          "fund_share": 0.3654,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.1827,
+            0.1701,
+            0.1472,
+            0.1472,
+            0.1701,
+            0.1827
+          ],
+          "null_fund_mean": 0.3342,
+          "perm_fund_mean": 0.3331,
+          "p_vs_wordset": 0.0399002493765586,
+          "p_vs_perm": 0.09975062344139651
+        },
+        "seasons_Z4": {
+          "items": [
+            "spring",
+            "summer",
+            "autumn",
+            "winter"
+          ],
+          "kind": "cyclic",
+          "expect": "control",
+          "note": "N=4: only 3 modes, low power",
+          "fund_share": 0.6662,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.3331,
+            0.3338,
+            0.3331
+          ],
+          "null_fund_mean": 0.6641,
+          "perm_fund_mean": 0.6655,
+          "p_vs_wordset": 0.5012468827930174,
+          "p_vs_perm": 0.6583541147132169
+        }
+      }
+    },
+    "qwen/qwen3-embedding-8b": {
+      "dim": 4096,
+      "domains": {
+        "months_Z12": {
+          "items": [
+            "january",
+            "february",
+            "march",
+            "april",
+            "may",
+            "june",
+            "july",
+            "august",
+            "september",
+            "october",
+            "november",
+            "december"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "months of the year",
+          "fund_share": 0.3381,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.1691,
+            0.1197,
+            0.0631,
+            0.0649,
+            0.0538,
+            0.0588,
+            0.0538,
+            0.0649,
+            0.0631,
+            0.1197,
+            0.1691
+          ],
+          "null_fund_mean": 0.1831,
+          "perm_fund_mean": 0.1807,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.0024937655860349127
+        },
+        "weekdays_Z7": {
+          "items": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "days of the week",
+          "fund_share": 0.5613,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.2806,
+            0.1154,
+            0.104,
+            0.104,
+            0.1154,
+            0.2806
+          ],
+          "null_fund_mean": 0.3338,
+          "perm_fund_mean": 0.3359,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.007481296758104738
+        },
+        "compass_Z8": {
+          "items": [
+            "north",
+            "northeast",
+            "east",
+            "southeast",
+            "south",
+            "southwest",
+            "west",
+            "northwest"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "8 compass points",
+          "fund_share": 0.5141,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.2571,
+            0.1126,
+            0.0539,
+            0.1528,
+            0.0539,
+            0.1126,
+            0.2571
+          ],
+          "null_fund_mean": 0.2843,
+          "perm_fund_mean": 0.2901,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.0024937655860349127
+        },
+        "hue_Z8": {
+          "items": [
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "cyan",
+            "blue",
+            "purple",
+            "magenta"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "colour wheel (lexical, not perceptual)",
+          "fund_share": 0.4309,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.2154,
+            0.1157,
+            0.1222,
+            0.0932,
+            0.1222,
+            0.1157,
+            0.2154
+          ],
+          "null_fund_mean": 0.2843,
+          "perm_fund_mean": 0.2854,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.0024937655860349127
+        },
+        "arrows_Z4": {
+          "items": [
+            "arrow pointing up",
+            "arrow pointing right",
+            "arrow pointing down",
+            "arrow pointing left"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "4 arrow directions",
+          "fund_share": 0.7151,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.3575,
+            0.2849,
+            0.3575
+          ],
+          "null_fund_mean": 0.6645,
+          "perm_fund_mean": 0.6673,
+          "p_vs_wordset": 0.034912718204488775,
+          "p_vs_perm": 0.371571072319202
+        },
+        "polygons_chain6": {
+          "items": [
+            "triangle",
+            "square",
+            "pentagon",
+            "hexagon",
+            "heptagon",
+            "octagon"
+          ],
+          "kind": "chain",
+          "expect": "line",
+          "note": "triangle -> octagon: more sides",
+          "fund_share": 0.0,
+          "symmetry": 0.0,
+          "spectrum": [
+            0.3433,
+            0.1744,
+            0.1858,
+            0.1311,
+            0.1654
+          ],
+          "null_fund_mean": 0.0,
+          "perm_fund_mean": 0.0,
+          "p_vs_wordset": 1.0,
+          "p_vs_perm": 1.0
+        },
+        "sizes_chain5": {
+          "items": [
+            "tiny",
+            "small",
+            "medium",
+            "large",
+            "huge"
+          ],
+          "kind": "chain",
+          "expect": "line",
+          "note": "tiny -> huge",
+          "fund_share": 0.0,
+          "symmetry": 0.0,
+          "spectrum": [
+            0.432,
+            0.3268,
+            0.0607,
+            0.1805
+          ],
+          "null_fund_mean": 0.0,
+          "perm_fund_mean": 0.0,
+          "p_vs_wordset": 1.0,
+          "p_vs_perm": 1.0
+        },
+        "intensity_chain5": {
+          "items": [
+            "none",
+            "slight",
+            "moderate",
+            "strong",
+            "extreme"
+          ],
+          "kind": "chain",
+          "expect": "line",
+          "note": "0..4 intensity",
+          "fund_share": 0.0,
+          "symmetry": 0.0,
+          "spectrum": [
+            0.2992,
+            0.3006,
+            0.209,
+            0.1912
+          ],
+          "null_fund_mean": 0.0,
+          "perm_fund_mean": 0.0,
+          "p_vs_wordset": 1.0,
+          "p_vs_perm": 1.0
+        },
+        "digits_Z10": {
+          "items": [
+            "zero",
+            "one",
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine"
+          ],
+          "kind": "cyclic",
+          "expect": "control",
+          "note": "mod-10 is a group, usage is a ramp",
+          "fund_share": 0.3321,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.166,
+            0.1172,
+            0.0931,
+            0.0825,
+            0.0822,
+            0.0825,
+            0.0931,
+            0.1172,
+            0.166
+          ],
+          "null_fund_mean": 0.2226,
+          "perm_fund_mean": 0.2209,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.0024937655860349127
+        },
+        "planets_ord7": {
+          "items": [
+            "mercury",
+            "venus",
+            "earth",
+            "mars",
+            "jupiter",
+            "saturn",
+            "uranus"
+          ],
+          "kind": "cyclic",
+          "expect": "control",
+          "note": "ordered but NOT cyclic",
+          "fund_share": 0.4136,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.2068,
+            0.1543,
+            0.1389,
+            0.1389,
+            0.1543,
+            0.2068
+          ],
+          "null_fund_mean": 0.3338,
+          "perm_fund_mean": 0.3348,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.05236907730673317
+        },
+        "seasons_Z4": {
+          "items": [
+            "spring",
+            "summer",
+            "autumn",
+            "winter"
+          ],
+          "kind": "cyclic",
+          "expect": "control",
+          "note": "N=4: only 3 modes, low power",
+          "fund_share": 0.6575,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.3287,
+            0.3425,
+            0.3287
+          ],
+          "null_fund_mean": 0.6645,
+          "perm_fund_mean": 0.666,
+          "p_vs_wordset": 0.6309226932668329,
+          "p_vs_perm": 1.0
+        }
+      }
+    },
+    "baai/bge-m3": {
+      "dim": 1024,
+      "domains": {
+        "months_Z12": {
+          "items": [
+            "january",
+            "february",
+            "march",
+            "april",
+            "may",
+            "june",
+            "july",
+            "august",
+            "september",
+            "october",
+            "november",
+            "december"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "months of the year",
+          "fund_share": 0.3226,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.1613,
+            0.1188,
+            0.0655,
+            0.0632,
+            0.063,
+            0.0563,
+            0.063,
+            0.0632,
+            0.0655,
+            0.1188,
+            0.1613
+          ],
+          "null_fund_mean": 0.1824,
+          "perm_fund_mean": 0.1809,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.0024937655860349127
+        },
+        "weekdays_Z7": {
+          "items": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "days of the week",
+          "fund_share": 0.4829,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.2414,
+            0.1357,
+            0.1229,
+            0.1229,
+            0.1357,
+            0.2414
+          ],
+          "null_fund_mean": 0.3345,
+          "perm_fund_mean": 0.3336,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.00997506234413965
+        },
+        "compass_Z8": {
+          "items": [
+            "north",
+            "northeast",
+            "east",
+            "southeast",
+            "south",
+            "southwest",
+            "west",
+            "northwest"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "8 compass points",
+          "fund_share": 0.5703,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.2852,
+            0.1022,
+            0.04,
+            0.1454,
+            0.04,
+            0.1022,
+            0.2852
+          ],
+          "null_fund_mean": 0.2858,
+          "perm_fund_mean": 0.2894,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.0024937655860349127
+        },
+        "hue_Z8": {
+          "items": [
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "cyan",
+            "blue",
+            "purple",
+            "magenta"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "colour wheel (lexical, not perceptual)",
+          "fund_share": 0.2831,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.1415,
+            0.1436,
+            0.1478,
+            0.134,
+            0.1478,
+            0.1436,
+            0.1415
+          ],
+          "null_fund_mean": 0.2858,
+          "perm_fund_mean": 0.2872,
+          "p_vs_wordset": 0.5561097256857855,
+          "p_vs_perm": 0.543640897755611
+        },
+        "arrows_Z4": {
+          "items": [
+            "arrow pointing up",
+            "arrow pointing right",
+            "arrow pointing down",
+            "arrow pointing left"
+          ],
+          "kind": "cyclic",
+          "expect": "circle",
+          "note": "4 arrow directions",
+          "fund_share": 0.4938,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.2469,
+            0.5062,
+            0.2469
+          ],
+          "null_fund_mean": 0.6634,
+          "perm_fund_mean": 0.6536,
+          "p_vs_wordset": 1.0,
+          "p_vs_perm": 1.0
+        },
+        "polygons_chain6": {
+          "items": [
+            "triangle",
+            "square",
+            "pentagon",
+            "hexagon",
+            "heptagon",
+            "octagon"
+          ],
+          "kind": "chain",
+          "expect": "line",
+          "note": "triangle -> octagon: more sides",
+          "fund_share": 0.0,
+          "symmetry": 0.0,
+          "spectrum": [
+            0.325,
+            0.1749,
+            0.1808,
+            0.1397,
+            0.1797
+          ],
+          "null_fund_mean": 0.0,
+          "perm_fund_mean": 0.0,
+          "p_vs_wordset": 1.0,
+          "p_vs_perm": 1.0
+        },
+        "sizes_chain5": {
+          "items": [
+            "tiny",
+            "small",
+            "medium",
+            "large",
+            "huge"
+          ],
+          "kind": "chain",
+          "expect": "line",
+          "note": "tiny -> huge",
+          "fund_share": 0.0,
+          "symmetry": 0.0,
+          "spectrum": [
+            0.4414,
+            0.2704,
+            0.0884,
+            0.1998
+          ],
+          "null_fund_mean": 0.0,
+          "perm_fund_mean": 0.0,
+          "p_vs_wordset": 1.0,
+          "p_vs_perm": 1.0
+        },
+        "intensity_chain5": {
+          "items": [
+            "none",
+            "slight",
+            "moderate",
+            "strong",
+            "extreme"
+          ],
+          "kind": "chain",
+          "expect": "line",
+          "note": "0..4 intensity",
+          "fund_share": 0.0,
+          "symmetry": 0.0,
+          "spectrum": [
+            0.3148,
+            0.2479,
+            0.2288,
+            0.2085
+          ],
+          "null_fund_mean": 0.0,
+          "perm_fund_mean": 0.0,
+          "p_vs_wordset": 1.0,
+          "p_vs_perm": 1.0
+        },
+        "digits_Z10": {
+          "items": [
+            "zero",
+            "one",
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine"
+          ],
+          "kind": "cyclic",
+          "expect": "control",
+          "note": "mod-10 is a group, usage is a ramp",
+          "fund_share": 0.3225,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.1613,
+            0.1208,
+            0.1,
+            0.0815,
+            0.073,
+            0.0815,
+            0.1,
+            0.1208,
+            0.1613
+          ],
+          "null_fund_mean": 0.2222,
+          "perm_fund_mean": 0.2217,
+          "p_vs_wordset": 0.0024937655860349127,
+          "p_vs_perm": 0.0024937655860349127
+        },
+        "planets_ord7": {
+          "items": [
+            "mercury",
+            "venus",
+            "earth",
+            "mars",
+            "jupiter",
+            "saturn",
+            "uranus"
+          ],
+          "kind": "cyclic",
+          "expect": "control",
+          "note": "ordered but NOT cyclic",
+          "fund_share": 0.2923,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.1461,
+            0.1795,
+            0.1744,
+            0.1744,
+            0.1795,
+            0.1461
+          ],
+          "null_fund_mean": 0.3345,
+          "perm_fund_mean": 0.3307,
+          "p_vs_wordset": 0.9850374064837906,
+          "p_vs_perm": 0.9102244389027432
+        },
+        "seasons_Z4": {
+          "items": [
+            "spring",
+            "summer",
+            "autumn",
+            "winter"
+          ],
+          "kind": "cyclic",
+          "expect": "control",
+          "note": "N=4: only 3 modes, low power",
+          "fund_share": 0.7106,
+          "symmetry": 1.0,
+          "spectrum": [
+            0.3553,
+            0.2894,
+            0.3553
+          ],
+          "null_fund_mean": 0.6634,
+          "perm_fund_mean": 0.6692,
+          "p_vs_wordset": 0.0399002493765586,
+          "p_vs_perm": 0.371571072319202
+        }
+      }
+    }
+  }
+}

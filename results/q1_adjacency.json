@@ -1,0 +1,4240 @@
+{
+  "providers": {
+    "openai/text-embedding-3-small": {
+      "domains": {
+        "months_Z12": {
+          "cyclic_nn_share": 0.6667,
+          "closure_rank": 2,
+          "closure_sim": 0.6843,
+          "adjacent_sim_mean": 0.6116,
+          "mean_sim": 0.519,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                11
+              ],
+              [
+                1,
+                11
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                11
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                6,
+                7
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                5,
+                7
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                6,
+                8
+              ],
+              [
+                6,
+                8
+              ]
+            ],
+            [
+              8,
+              [
+                7,
+                9
+              ],
+              [
+                7,
+                9
+              ]
+            ],
+            [
+              9,
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                10
+              ]
+            ],
+            [
+              10,
+              [
+                9,
+                11
+              ],
+              [
+                9,
+                11
+              ]
+            ],
+            [
+              11,
+              [
+                0,
+                10
+              ],
+              [
+                0,
+                10
+              ]
+            ]
+          ],
+          "items": [
+            "january",
+            "february",
+            "march",
+            "april",
+            "may",
+            "june",
+            "july",
+            "august",
+            "september",
+            "october",
+            "november",
+            "december"
+          ],
+          "expect": "circle",
+          "note": "months of the year"
+        },
+        "weekdays_Z7": {
+          "cyclic_nn_share": 0.7143,
+          "closure_rank": 2,
+          "closure_sim": 0.6251,
+          "adjacent_sim_mean": 0.677,
+          "mean_sim": 0.6021,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            [
+              1,
+              [
+                2,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ]
+          ],
+          "items": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+          ],
+          "expect": "circle",
+          "note": "days of the week"
+        },
+        "compass_Z8": {
+          "cyclic_nn_share": 0.0,
+          "closure_rank": 2,
+          "closure_sim": 0.6476,
+          "adjacent_sim_mean": 0.5857,
+          "mean_sim": 0.5714,
+          "nn_detail": [
+            [
+              0,
+              [
+                4,
+                7
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            [
+              1,
+              [
+                3,
+                7
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                0,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                1,
+                5
+              ],
+              [
+                0,
+                6
+              ]
+            ]
+          ],
+          "items": [
+            "north",
+            "northeast",
+            "east",
+            "southeast",
+            "south",
+            "southwest",
+            "west",
+            "northwest"
+          ],
+          "expect": "circle",
+          "note": "8 compass points"
+        },
+        "hue_Z8": {
+          "cyclic_nn_share": 0.0,
+          "closure_rank": 5,
+          "closure_sim": 0.4779,
+          "adjacent_sim_mean": 0.5712,
+          "mean_sim": 0.5339,
+          "nn_detail": [
+            [
+              0,
+              [
+                5,
+                6
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            [
+              1,
+              [
+                5,
+                6
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                5,
+                6
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                0,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                1,
+                5
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                4,
+                6
+              ],
+              [
+                0,
+                6
+              ]
+            ]
+          ],
+          "items": [
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "cyan",
+            "blue",
+            "purple",
+            "magenta"
+          ],
+          "expect": "circle",
+          "note": "colour names"
+        },
+        "arrows_Z4": {
+          "cyclic_nn_share": 0.0,
+          "closure_rank": 3,
+          "closure_sim": 0.8467,
+          "adjacent_sim_mean": 0.8508,
+          "mean_sim": 0.8648,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ],
+          "items": [
+            "arrow pointing up",
+            "arrow pointing right",
+            "arrow pointing down",
+            "arrow pointing left"
+          ],
+          "expect": "circle",
+          "note": "4 arrow directions"
+        },
+        "polygons_chain6": {
+          "cyclic_nn_share": 0.1667,
+          "closure_rank": 3,
+          "closure_sim": 0.5251,
+          "adjacent_sim_mean": 0.6279,
+          "mean_sim": 0.5696,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                4,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                4,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                3,
+                4
+              ],
+              [
+                0,
+                4
+              ]
+            ]
+          ],
+          "items": [
+            "triangle",
+            "square",
+            "pentagon",
+            "hexagon",
+            "heptagon",
+            "octagon"
+          ],
+          "expect": "line",
+          "note": "triangle -> octagon"
+        },
+        "sizes_chain5": {
+          "cyclic_nn_share": 0.4,
+          "closure_rank": 3,
+          "closure_sim": 0.5124,
+          "adjacent_sim_mean": 0.6082,
+          "mean_sim": 0.539,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          ],
+          "items": [
+            "tiny",
+            "small",
+            "medium",
+            "large",
+            "huge"
+          ],
+          "expect": "line",
+          "note": "tiny -> huge"
+        },
+        "intensity_chain5": {
+          "cyclic_nn_share": 0.6,
+          "closure_rank": 1,
+          "closure_sim": 0.3389,
+          "adjacent_sim_mean": 0.3813,
+          "mean_sim": 0.3435,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          ],
+          "items": [
+            "none",
+            "slight",
+            "moderate",
+            "strong",
+            "extreme"
+          ],
+          "expect": "line",
+          "note": "0..4 intensity"
+        },
+        "digits_Z10": {
+          "cyclic_nn_share": 0.3,
+          "closure_rank": 2,
+          "closure_sim": 0.4516,
+          "adjacent_sim_mean": 0.7129,
+          "mean_sim": 0.6268,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                9
+              ],
+              [
+                1,
+                9
+              ]
+            ],
+            [
+              1,
+              [
+                2,
+                8
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                3,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                4,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                6,
+                8
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                7,
+                8
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                6,
+                8
+              ],
+              [
+                6,
+                8
+              ]
+            ],
+            [
+              8,
+              [
+                4,
+                6
+              ],
+              [
+                7,
+                9
+              ]
+            ],
+            [
+              9,
+              [
+                6,
+                7
+              ],
+              [
+                0,
+                8
+              ]
+            ]
+          ],
+          "items": [
+            "zero",
+            "one",
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine"
+          ],
+          "expect": "line?",
+          "note": "group by usage, ramp by meaning"
+        },
+        "planets_ord7": {
+          "cyclic_nn_share": 0.0,
+          "closure_rank": 6,
+          "closure_sim": 0.3246,
+          "adjacent_sim_mean": 0.4473,
+          "mean_sim": 0.4312,
+          "nn_detail": [
+            [
+              0,
+              [
+                4,
+                5
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            [
+              1,
+              [
+                4,
+                5
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                1,
+                4
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                4,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ]
+          ],
+          "items": [
+            "mercury",
+            "venus",
+            "earth",
+            "mars",
+            "jupiter",
+            "saturn",
+            "uranus"
+          ],
+          "expect": "line",
+          "note": "ordered, not cyclic"
+        },
+        "seasons_Z4": {
+          "cyclic_nn_share": 0.25,
+          "closure_rank": 1,
+          "closure_sim": 0.6611,
+          "adjacent_sim_mean": 0.5158,
+          "mean_sim": 0.5369,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ],
+          "items": [
+            "spring",
+            "summer",
+            "autumn",
+            "winter"
+          ],
+          "expect": "circle",
+          "note": "N=4"
+        }
+      }
+    },
+    "openai/text-embedding-3-large": {
+      "domains": {
+        "months_Z12": {
+          "cyclic_nn_share": 0.5833,
+          "closure_rank": 3,
+          "closure_sim": 0.6377,
+          "adjacent_sim_mean": 0.6024,
+          "mean_sim": 0.5361,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                11
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                10
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                0,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                5,
+                7
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                6,
+                8
+              ],
+              [
+                6,
+                8
+              ]
+            ],
+            [
+              8,
+              [
+                9,
+                10
+              ],
+              [
+                7,
+                9
+              ]
+            ],
+            [
+              9,
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                10
+              ]
+            ],
+            [
+              10,
+              [
+                9,
+                11
+              ],
+              [
+                9,
+                11
+              ]
+            ],
+            [
+              11,
+              [
+                0,
+                10
+              ],
+              [
+                0,
+                10
+              ]
+            ]
+          ],
+          "items": [
+            "january",
+            "february",
+            "march",
+            "april",
+            "may",
+            "june",
+            "july",
+            "august",
+            "september",
+            "october",
+            "november",
+            "december"
+          ],
+          "expect": "circle",
+          "note": "months of the year"
+        },
+        "weekdays_Z7": {
+          "cyclic_nn_share": 0.2857,
+          "closure_rank": 4,
+          "closure_sim": 0.6662,
+          "adjacent_sim_mean": 0.6841,
+          "mean_sim": 0.6557,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                3,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ]
+          ],
+          "items": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+          ],
+          "expect": "circle",
+          "note": "days of the week"
+        },
+        "compass_Z8": {
+          "cyclic_nn_share": 0.0,
+          "closure_rank": 2,
+          "closure_sim": 0.6547,
+          "adjacent_sim_mean": 0.6012,
+          "mean_sim": 0.5986,
+          "nn_detail": [
+            [
+              0,
+              [
+                4,
+                7
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            [
+              1,
+              [
+                3,
+                7
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                4,
+                6
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                0,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                2,
+                7
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                1,
+                5
+              ],
+              [
+                0,
+                6
+              ]
+            ]
+          ],
+          "items": [
+            "north",
+            "northeast",
+            "east",
+            "southeast",
+            "south",
+            "southwest",
+            "west",
+            "northwest"
+          ],
+          "expect": "circle",
+          "note": "8 compass points"
+        },
+        "hue_Z8": {
+          "cyclic_nn_share": 0.125,
+          "closure_rank": 5,
+          "closure_sim": 0.5558,
+          "adjacent_sim_mean": 0.5364,
+          "mean_sim": 0.5138,
+          "nn_detail": [
+            [
+              0,
+              [
+                5,
+                6
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            [
+              1,
+              [
+                2,
+                6
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                0,
+                6
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                0,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                0,
+                5
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                6
+              ]
+            ]
+          ],
+          "items": [
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "cyan",
+            "blue",
+            "purple",
+            "magenta"
+          ],
+          "expect": "circle",
+          "note": "colour names"
+        },
+        "arrows_Z4": {
+          "cyclic_nn_share": 0.0,
+          "closure_rank": 3,
+          "closure_sim": 0.7933,
+          "adjacent_sim_mean": 0.83,
+          "mean_sim": 0.8237,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ],
+          "items": [
+            "arrow pointing up",
+            "arrow pointing right",
+            "arrow pointing down",
+            "arrow pointing left"
+          ],
+          "expect": "circle",
+          "note": "4 arrow directions"
+        },
+        "polygons_chain6": {
+          "cyclic_nn_share": 0.0,
+          "closure_rank": 4,
+          "closure_sim": 0.4605,
+          "adjacent_sim_mean": 0.5439,
+          "mean_sim": 0.5013,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                3,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                4,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                3,
+                4
+              ],
+              [
+                0,
+                4
+              ]
+            ]
+          ],
+          "items": [
+            "triangle",
+            "square",
+            "pentagon",
+            "hexagon",
+            "heptagon",
+            "octagon"
+          ],
+          "expect": "line",
+          "note": "triangle -> octagon"
+        },
+        "sizes_chain5": {
+          "cyclic_nn_share": 0.4,
+          "closure_rank": 3,
+          "closure_sim": 0.4887,
+          "adjacent_sim_mean": 0.6173,
+          "mean_sim": 0.5352,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          ],
+          "items": [
+            "tiny",
+            "small",
+            "medium",
+            "large",
+            "huge"
+          ],
+          "expect": "line",
+          "note": "tiny -> huge"
+        },
+        "intensity_chain5": {
+          "cyclic_nn_share": 0.0,
+          "closure_rank": 3,
+          "closure_sim": 0.2525,
+          "adjacent_sim_mean": 0.3529,
+          "mean_sim": 0.3387,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              1,
+              [
+                2,
+                4
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                0,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                1,
+                2
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          ],
+          "items": [
+            "none",
+            "slight",
+            "moderate",
+            "strong",
+            "extreme"
+          ],
+          "expect": "line",
+          "note": "0..4 intensity"
+        },
+        "digits_Z10": {
+          "cyclic_nn_share": 0.7,
+          "closure_rank": 5,
+          "closure_sim": 0.4833,
+          "adjacent_sim_mean": 0.7002,
+          "mean_sim": 0.5763,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                9
+              ]
+            ],
+            [
+              1,
+              [
+                2,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                5,
+                7
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                6,
+                8
+              ],
+              [
+                6,
+                8
+              ]
+            ],
+            [
+              8,
+              [
+                7,
+                9
+              ],
+              [
+                7,
+                9
+              ]
+            ],
+            [
+              9,
+              [
+                7,
+                8
+              ],
+              [
+                0,
+                8
+              ]
+            ]
+          ],
+          "items": [
+            "zero",
+            "one",
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine"
+          ],
+          "expect": "line?",
+          "note": "group by usage, ramp by meaning"
+        },
+        "planets_ord7": {
+          "cyclic_nn_share": 0.0,
+          "closure_rank": 4,
+          "closure_sim": 0.4618,
+          "adjacent_sim_mean": 0.4923,
+          "mean_sim": 0.4633,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            [
+              1,
+              [
+                4,
+                5
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                1,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                1,
+                4
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                4,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ]
+          ],
+          "items": [
+            "mercury",
+            "venus",
+            "earth",
+            "mars",
+            "jupiter",
+            "saturn",
+            "uranus"
+          ],
+          "expect": "line",
+          "note": "ordered, not cyclic"
+        },
+        "seasons_Z4": {
+          "cyclic_nn_share": 0.5,
+          "closure_rank": 2,
+          "closure_sim": 0.5656,
+          "adjacent_sim_mean": 0.5902,
+          "mean_sim": 0.5842,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ],
+          "items": [
+            "spring",
+            "summer",
+            "autumn",
+            "winter"
+          ],
+          "expect": "circle",
+          "note": "N=4"
+        }
+      }
+    },
+    "qwen/qwen3-embedding-8b": {
+      "domains": {
+        "months_Z12": {
+          "cyclic_nn_share": 0.5833,
+          "closure_rank": 1,
+          "closure_sim": 0.8577,
+          "adjacent_sim_mean": 0.8415,
+          "mean_sim": 0.7871,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                11
+              ],
+              [
+                1,
+                11
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                11
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                3,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                2,
+                7
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                2,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                6,
+                7
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                5,
+                7
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                6,
+                8
+              ],
+              [
+                6,
+                8
+              ]
+            ],
+            [
+              8,
+              [
+                7,
+                9
+              ],
+              [
+                7,
+                9
+              ]
+            ],
+            [
+              9,
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                10
+              ]
+            ],
+            [
+              10,
+              [
+                9,
+                11
+              ],
+              [
+                9,
+                11
+              ]
+            ],
+            [
+              11,
+              [
+                0,
+                10
+              ],
+              [
+                0,
+                10
+              ]
+            ]
+          ],
+          "items": [
+            "january",
+            "february",
+            "march",
+            "april",
+            "may",
+            "june",
+            "july",
+            "august",
+            "september",
+            "october",
+            "november",
+            "december"
+          ],
+          "expect": "circle",
+          "note": "months of the year"
+        },
+        "weekdays_Z7": {
+          "cyclic_nn_share": 0.5714,
+          "closure_rank": 3,
+          "closure_sim": 0.8096,
+          "adjacent_sim_mean": 0.8635,
+          "mean_sim": 0.8109,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            [
+              1,
+              [
+                2,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                4,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ]
+          ],
+          "items": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+          ],
+          "expect": "circle",
+          "note": "days of the week"
+        },
+        "compass_Z8": {
+          "cyclic_nn_share": 0.375,
+          "closure_rank": 1,
+          "closure_sim": 0.9211,
+          "adjacent_sim_mean": 0.887,
+          "mean_sim": 0.856,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                7
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                7
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                4,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                2,
+                7
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                6
+              ]
+            ]
+          ],
+          "items": [
+            "north",
+            "northeast",
+            "east",
+            "southeast",
+            "south",
+            "southwest",
+            "west",
+            "northwest"
+          ],
+          "expect": "circle",
+          "note": "8 compass points"
+        },
+        "hue_Z8": {
+          "cyclic_nn_share": 0.125,
+          "closure_rank": 6,
+          "closure_sim": 0.766,
+          "adjacent_sim_mean": 0.843,
+          "mean_sim": 0.8017,
+          "nn_detail": [
+            [
+              0,
+              [
+                2,
+                6
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            [
+              1,
+              [
+                2,
+                6
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                5,
+                6
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                4,
+                6
+              ],
+              [
+                0,
+                6
+              ]
+            ]
+          ],
+          "items": [
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "cyan",
+            "blue",
+            "purple",
+            "magenta"
+          ],
+          "expect": "circle",
+          "note": "colour names"
+        },
+        "arrows_Z4": {
+          "cyclic_nn_share": 0.75,
+          "closure_rank": 3,
+          "closure_sim": 0.8447,
+          "adjacent_sim_mean": 0.8655,
+          "mean_sim": 0.855,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ],
+          "items": [
+            "arrow pointing up",
+            "arrow pointing right",
+            "arrow pointing down",
+            "arrow pointing left"
+          ],
+          "expect": "circle",
+          "note": "4 arrow directions"
+        },
+        "polygons_chain6": {
+          "cyclic_nn_share": 0.1667,
+          "closure_rank": 4,
+          "closure_sim": 0.6888,
+          "adjacent_sim_mean": 0.7931,
+          "mean_sim": 0.749,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            [
+              1,
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                4,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                3,
+                4
+              ],
+              [
+                0,
+                4
+              ]
+            ]
+          ],
+          "items": [
+            "triangle",
+            "square",
+            "pentagon",
+            "hexagon",
+            "heptagon",
+            "octagon"
+          ],
+          "expect": "line",
+          "note": "triangle -> octagon"
+        },
+        "sizes_chain5": {
+          "cyclic_nn_share": 0.2,
+          "closure_rank": 3,
+          "closure_sim": 0.7587,
+          "adjacent_sim_mean": 0.8498,
+          "mean_sim": 0.7894,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          ],
+          "items": [
+            "tiny",
+            "small",
+            "medium",
+            "large",
+            "huge"
+          ],
+          "expect": "line",
+          "note": "tiny -> huge"
+        },
+        "intensity_chain5": {
+          "cyclic_nn_share": 0.6,
+          "closure_rank": 4,
+          "closure_sim": 0.7214,
+          "adjacent_sim_mean": 0.7584,
+          "mean_sim": 0.7268,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                0,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          ],
+          "items": [
+            "none",
+            "slight",
+            "moderate",
+            "strong",
+            "extreme"
+          ],
+          "expect": "line",
+          "note": "0..4 intensity"
+        },
+        "digits_Z10": {
+          "cyclic_nn_share": 0.6,
+          "closure_rank": 3,
+          "closure_sim": 0.7808,
+          "adjacent_sim_mean": 0.831,
+          "mean_sim": 0.7924,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                9
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                7,
+                9
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                8,
+                9
+              ],
+              [
+                6,
+                8
+              ]
+            ],
+            [
+              8,
+              [
+                7,
+                9
+              ],
+              [
+                7,
+                9
+              ]
+            ],
+            [
+              9,
+              [
+                7,
+                8
+              ],
+              [
+                0,
+                8
+              ]
+            ]
+          ],
+          "items": [
+            "zero",
+            "one",
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine"
+          ],
+          "expect": "line?",
+          "note": "group by usage, ramp by meaning"
+        },
+        "planets_ord7": {
+          "cyclic_nn_share": 0.1429,
+          "closure_rank": 5,
+          "closure_sim": 0.7267,
+          "adjacent_sim_mean": 0.8223,
+          "mean_sim": 0.7889,
+          "nn_detail": [
+            [
+              0,
+              [
+                3,
+                4
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            [
+              1,
+              [
+                4,
+                5
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                3,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                4,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                5,
+                6
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                4,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ]
+          ],
+          "items": [
+            "mercury",
+            "venus",
+            "earth",
+            "mars",
+            "jupiter",
+            "saturn",
+            "uranus"
+          ],
+          "expect": "line",
+          "note": "ordered, not cyclic"
+        },
+        "seasons_Z4": {
+          "cyclic_nn_share": 0.25,
+          "closure_rank": 3,
+          "closure_sim": 0.629,
+          "adjacent_sim_mean": 0.7573,
+          "mean_sim": 0.7271,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              1,
+              [
+                2,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ],
+          "items": [
+            "spring",
+            "summer",
+            "autumn",
+            "winter"
+          ],
+          "expect": "circle",
+          "note": "N=4"
+        }
+      }
+    },
+    "baai/bge-m3": {
+      "domains": {
+        "months_Z12": {
+          "cyclic_nn_share": 0.5,
+          "closure_rank": 2,
+          "closure_sim": 0.6781,
+          "adjacent_sim_mean": 0.6656,
+          "mean_sim": 0.562,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                11
+              ],
+              [
+                1,
+                11
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                3,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                2,
+                6
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                0,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                0,
+                5
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                6,
+                8
+              ],
+              [
+                6,
+                8
+              ]
+            ],
+            [
+              8,
+              [
+                7,
+                9
+              ],
+              [
+                7,
+                9
+              ]
+            ],
+            [
+              9,
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                10
+              ]
+            ],
+            [
+              10,
+              [
+                9,
+                11
+              ],
+              [
+                9,
+                11
+              ]
+            ],
+            [
+              11,
+              [
+                0,
+                10
+              ],
+              [
+                0,
+                10
+              ]
+            ]
+          ],
+          "items": [
+            "january",
+            "february",
+            "march",
+            "april",
+            "may",
+            "june",
+            "july",
+            "august",
+            "september",
+            "october",
+            "november",
+            "december"
+          ],
+          "expect": "circle",
+          "note": "months of the year"
+        },
+        "weekdays_Z7": {
+          "cyclic_nn_share": 0.1429,
+          "closure_rank": 3,
+          "closure_sim": 0.8284,
+          "adjacent_sim_mean": 0.8832,
+          "mean_sim": 0.8517,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            [
+              1,
+              [
+                2,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                3,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                2,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ]
+          ],
+          "items": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+          ],
+          "expect": "circle",
+          "note": "days of the week"
+        },
+        "compass_Z8": {
+          "cyclic_nn_share": 0.5,
+          "closure_rank": 2,
+          "closure_sim": 0.8287,
+          "adjacent_sim_mean": 0.798,
+          "mean_sim": 0.7165,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                7
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                7
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                4,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                5,
+                7
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                6
+              ]
+            ]
+          ],
+          "items": [
+            "north",
+            "northeast",
+            "east",
+            "southeast",
+            "south",
+            "southwest",
+            "west",
+            "northwest"
+          ],
+          "expect": "circle",
+          "note": "8 compass points"
+        },
+        "hue_Z8": {
+          "cyclic_nn_share": 0.0,
+          "closure_rank": 7,
+          "closure_sim": 0.4751,
+          "adjacent_sim_mean": 0.6047,
+          "mean_sim": 0.5886,
+          "nn_detail": [
+            [
+              0,
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                2,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                1,
+                5
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                6
+              ]
+            ]
+          ],
+          "items": [
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "cyan",
+            "blue",
+            "purple",
+            "magenta"
+          ],
+          "expect": "circle",
+          "note": "colour names"
+        },
+        "arrows_Z4": {
+          "cyclic_nn_share": 0.0,
+          "closure_rank": 3,
+          "closure_sim": 0.8435,
+          "adjacent_sim_mean": 0.8671,
+          "mean_sim": 0.8771,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ],
+          "items": [
+            "arrow pointing up",
+            "arrow pointing right",
+            "arrow pointing down",
+            "arrow pointing left"
+          ],
+          "expect": "circle",
+          "note": "4 arrow directions"
+        },
+        "polygons_chain6": {
+          "cyclic_nn_share": 0.1667,
+          "closure_rank": 3,
+          "closure_sim": 0.5918,
+          "adjacent_sim_mean": 0.7002,
+          "mean_sim": 0.6501,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                4,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                4,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                3,
+                4
+              ],
+              [
+                0,
+                4
+              ]
+            ]
+          ],
+          "items": [
+            "triangle",
+            "square",
+            "pentagon",
+            "hexagon",
+            "heptagon",
+            "octagon"
+          ],
+          "expect": "line",
+          "note": "triangle -> octagon"
+        },
+        "sizes_chain5": {
+          "cyclic_nn_share": 0.2,
+          "closure_rank": 3,
+          "closure_sim": 0.5885,
+          "adjacent_sim_mean": 0.7476,
+          "mean_sim": 0.6626,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          ],
+          "items": [
+            "tiny",
+            "small",
+            "medium",
+            "large",
+            "huge"
+          ],
+          "expect": "line",
+          "note": "tiny -> huge"
+        },
+        "intensity_chain5": {
+          "cyclic_nn_share": 0.2,
+          "closure_rank": 3,
+          "closure_sim": 0.5006,
+          "adjacent_sim_mean": 0.6036,
+          "mean_sim": 0.5634,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                2,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ]
+          ],
+          "items": [
+            "none",
+            "slight",
+            "moderate",
+            "strong",
+            "extreme"
+          ],
+          "expect": "line",
+          "note": "0..4 intensity"
+        },
+        "digits_Z10": {
+          "cyclic_nn_share": 0.6,
+          "closure_rank": 8,
+          "closure_sim": 0.4967,
+          "adjacent_sim_mean": 0.7378,
+          "mean_sim": 0.6583,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                9
+              ]
+            ],
+            [
+              1,
+              [
+                2,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                4,
+                5
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                5,
+                7
+              ],
+              [
+                5,
+                7
+              ]
+            ],
+            [
+              7,
+              [
+                6,
+                8
+              ],
+              [
+                6,
+                8
+              ]
+            ],
+            [
+              8,
+              [
+                7,
+                9
+              ],
+              [
+                7,
+                9
+              ]
+            ],
+            [
+              9,
+              [
+                4,
+                8
+              ],
+              [
+                0,
+                8
+              ]
+            ]
+          ],
+          "items": [
+            "zero",
+            "one",
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine"
+          ],
+          "expect": "line?",
+          "note": "group by usage, ramp by meaning"
+        },
+        "planets_ord7": {
+          "cyclic_nn_share": 0.0,
+          "closure_rank": 4,
+          "closure_sim": 0.6025,
+          "adjacent_sim_mean": 0.5986,
+          "mean_sim": 0.6141,
+          "nn_detail": [
+            [
+              0,
+              [
+                3,
+                4
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            [
+              1,
+              [
+                3,
+                6
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                3,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              4,
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              5,
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            [
+              6,
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                5
+              ]
+            ]
+          ],
+          "items": [
+            "mercury",
+            "venus",
+            "earth",
+            "mars",
+            "jupiter",
+            "saturn",
+            "uranus"
+          ],
+          "expect": "line",
+          "note": "ordered, not cyclic"
+        },
+        "seasons_Z4": {
+          "cyclic_nn_share": 0.75,
+          "closure_rank": 1,
+          "closure_sim": 0.6748,
+          "adjacent_sim_mean": 0.6706,
+          "mean_sim": 0.6605,
+          "nn_detail": [
+            [
+              0,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              1,
+              [
+                2,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              3,
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          ],
+          "items": [
+            "spring",
+            "summer",
+            "autumn",
+            "winter"
+          ],
+          "expect": "circle",
+          "note": "N=4"
+        }
+      }
+    }
+  }
+}

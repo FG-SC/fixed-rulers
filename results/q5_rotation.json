@@ -1,0 +1,458 @@
+{
+  "months_Z12": {
+    "openai/text-embedding-3-small": {
+      "concentration": 0.9106442822085998,
+      "omega": -0.5426841276110815,
+      "ratio": -1.0364503373617986,
+      "two_d_share": 0.33046737372858387,
+      "null_conc": 0.30017389368189107,
+      "z": 3.9056230951126087,
+      "generator": true
+    },
+    "openai/text-embedding-3-large": {
+      "concentration": 0.8121345537903993,
+      "omega": 0.6330496036853808,
+      "ratio": 1.2090356837867242,
+      "two_d_share": 0.32504868761583733,
+      "null_conc": 0.2715450563451912,
+      "z": 3.554761790376717,
+      "generator": true
+    },
+    "qwen/qwen3-embedding-8b": {
+      "concentration": 0.9232730506711094,
+      "omega": 0.5368442921594775,
+      "ratio": 1.0252970732142057,
+      "two_d_share": 0.3557802629759666,
+      "null_conc": 0.30438930497659245,
+      "z": 3.9863269477843066,
+      "generator": true
+    },
+    "baai/bge-m3": {
+      "concentration": 0.9593258578785921,
+      "omega": 0.4809365790322022,
+      "ratio": 0.9185212064001717,
+      "two_d_share": 0.33783295186793577,
+      "null_conc": 0.27911001387512624,
+      "z": 5.082029765818725,
+      "generator": true
+    }
+  },
+  "clock_Z12": {
+    "openai/text-embedding-3-small": {
+      "concentration": 0.8214443342510777,
+      "omega": 0.5521864197864668,
+      "ratio": 1.0545983786067907,
+      "two_d_share": 0.3895803366588556,
+      "null_conc": 0.29308592781703857,
+      "z": 3.43473263500104,
+      "generator": true
+    },
+    "openai/text-embedding-3-large": {
+      "concentration": 0.9770236737343913,
+      "omega": -0.5179020161652602,
+      "ratio": -0.9891199909195183,
+      "two_d_share": 0.35727378515043423,
+      "null_conc": 0.29801164046658024,
+      "z": 4.536513374299455,
+      "generator": true
+    },
+    "qwen/qwen3-embedding-8b": {
+      "concentration": 0.9155143253189143,
+      "omega": -0.5488074517356295,
+      "ratio": -1.0481450249927067,
+      "two_d_share": 0.36523263137318007,
+      "null_conc": 0.2935967016114326,
+      "z": 4.060331210327728,
+      "generator": true
+    },
+    "baai/bge-m3": {
+      "concentration": 0.9067095763519937,
+      "omega": 0.3901115824347863,
+      "ratio": 0.7450582404227718,
+      "two_d_share": 0.31967696341812923,
+      "null_conc": 0.28124258763234933,
+      "z": 4.301059617782014,
+      "generator": true
+    }
+  },
+  "compass_Z8": {
+    "openai/text-embedding-3-small": {
+      "concentration": 0.3166661106526369,
+      "omega": -2.891160116995705,
+      "ratio": -3.681139391120071,
+      "two_d_share": 0.48390925639453125,
+      "null_conc": 0.3682756474579753,
+      "z": -0.26877788668755775,
+      "generator": false
+    },
+    "openai/text-embedding-3-large": {
+      "concentration": 0.5209036291185662,
+      "omega": 2.753062512197521,
+      "ratio": 3.5053080596578154,
+      "two_d_share": 0.45501667349154845,
+      "null_conc": 0.36310959152646033,
+      "z": 0.8546467544649458,
+      "generator": false
+    },
+    "qwen/qwen3-embedding-8b": {
+      "concentration": 0.5800862766259307,
+      "omega": -0.7597576557670795,
+      "ratio": -0.9673534917379308,
+      "two_d_share": 0.5654365120094056,
+      "null_conc": 0.38011954665392067,
+      "z": 1.0564166468539335,
+      "generator": false
+    },
+    "baai/bge-m3": {
+      "concentration": 0.9162588677506536,
+      "omega": -0.7477145100916602,
+      "ratio": -0.9520196824209807,
+      "two_d_share": 0.5854948098123844,
+      "null_conc": 0.39751513415441747,
+      "z": 2.69676339003162,
+      "generator": true
+    }
+  },
+  "zodiac_Z12": {
+    "openai/text-embedding-3-small": {
+      "concentration": 0.3905079429551527,
+      "omega": -1.2523992369667174,
+      "ratio": -2.391906351453253,
+      "two_d_share": 0.3189609479297251,
+      "null_conc": 0.23561814557680216,
+      "z": 1.2524236576130352,
+      "generator": false
+    },
+    "openai/text-embedding-3-large": {
+      "concentration": 0.10329906649442515,
+      "omega": -0.3660218033772214,
+      "ratio": -0.699050151442735,
+      "two_d_share": 0.28932454182091377,
+      "null_conc": 0.2543209274691635,
+      "z": -1.2035135983438554,
+      "generator": false
+    },
+    "qwen/qwen3-embedding-8b": {
+      "concentration": 0.419488578611208,
+      "omega": 0.5352123512459579,
+      "ratio": 1.0221802956555592,
+      "two_d_share": 0.4499557840653281,
+      "null_conc": 0.2710312234190002,
+      "z": 1.0392346232044782,
+      "generator": false
+    },
+    "baai/bge-m3": {
+      "concentration": 0.4274210361500653,
+      "omega": -0.5169881635533183,
+      "ratio": -0.9873746609941424,
+      "two_d_share": 0.311112897724245,
+      "null_conc": 0.26259738953382583,
+      "z": 1.3246703149018375,
+      "generator": false
+    }
+  },
+  "moon_Z8": {
+    "openai/text-embedding-3-small": {
+      "concentration": 0.6143129182832073,
+      "omega": 2.9167848941678955,
+      "ratio": 3.713765870740731,
+      "two_d_share": 0.5989505907539328,
+      "null_conc": 0.35542677409860474,
+      "z": 1.5342967110138328,
+      "generator": false
+    },
+    "openai/text-embedding-3-large": {
+      "concentration": 0.6381400106596062,
+      "omega": 2.935160747542792,
+      "ratio": 3.737162733925904,
+      "two_d_share": 0.627588808639904,
+      "null_conc": 0.36386729595106687,
+      "z": 1.6388846372451265,
+      "generator": false
+    },
+    "qwen/qwen3-embedding-8b": {
+      "concentration": 0.5160612298050551,
+      "omega": 2.9101617737325736,
+      "ratio": 3.7053330518929357,
+      "two_d_share": 0.671324982891362,
+      "null_conc": 0.3393895866728018,
+      "z": 1.068814623096921,
+      "generator": false
+    },
+    "baai/bge-m3": {
+      "concentration": 0.6870974515884464,
+      "omega": 2.919741205781501,
+      "ratio": 3.717529963593733,
+      "two_d_share": 0.5475248959741539,
+      "null_conc": 0.36378855446171593,
+      "z": 1.8539756447548439,
+      "generator": false
+    }
+  },
+  "weekdays_Z7": {
+    "openai/text-embedding-3-small": {
+      "concentration": 0.9374843940563476,
+      "omega": 0.8911068921335497,
+      "ratio": 0.9927684669441758,
+      "two_d_share": 0.483490928575748,
+      "null_conc": 0.45214755891496483,
+      "z": 2.3049745896913243,
+      "generator": false
+    },
+    "openai/text-embedding-3-large": {
+      "concentration": 0.9380313986907555,
+      "omega": 0.8516068246356423,
+      "ratio": 0.9487620499808874,
+      "two_d_share": 0.4247172487319028,
+      "null_conc": 0.4122177377870491,
+      "z": 2.7137523157867287,
+      "generator": true
+    },
+    "qwen/qwen3-embedding-8b": {
+      "concentration": 0.9830454843305115,
+      "omega": 0.8045927111207043,
+      "ratio": 0.8963843500539863,
+      "two_d_share": 0.5779829998740504,
+      "null_conc": 0.4449829687032167,
+      "z": 2.6837457468980443,
+      "generator": true
+    },
+    "baai/bge-m3": {
+      "concentration": 0.790698559166217,
+      "omega": 0.7925605199384164,
+      "ratio": 0.8829794711337715,
+      "two_d_share": 0.5589592657019733,
+      "null_conc": 0.4218540433496305,
+      "z": 2.0001503107029803,
+      "generator": false
+    }
+  },
+  "hue_Z8": {
+    "openai/text-embedding-3-small": {
+      "concentration": 0.2975306022129846,
+      "omega": -1.735420418514319,
+      "ratio": -2.209605903593277,
+      "two_d_share": 0.3929458887744016,
+      "null_conc": 0.3526084268477267,
+      "z": -0.2897662681491995,
+      "generator": false
+    },
+    "openai/text-embedding-3-large": {
+      "concentration": 0.22093966646531998,
+      "omega": -0.010250932346100028,
+      "ratio": -0.013051892433459352,
+      "two_d_share": 0.38616267470714766,
+      "null_conc": 0.3600187706689276,
+      "z": -0.8279591217989465,
+      "generator": false
+    },
+    "qwen/qwen3-embedding-8b": {
+      "concentration": 0.8812952804217543,
+      "omega": -0.7234556746721263,
+      "ratio": -0.9211323738556082,
+      "two_d_share": 0.4683814148611074,
+      "null_conc": 0.40416602019347553,
+      "z": 2.4990274014207836,
+      "generator": false
+    },
+    "baai/bge-m3": {
+      "concentration": 0.19772341858449924,
+      "omega": 1.2611839886997147,
+      "ratio": 1.6057893275993014,
+      "two_d_share": 0.41002662211077623,
+      "null_conc": 0.32607931147919217,
+      "z": -0.7841814831639938,
+      "generator": false
+    }
+  },
+  "solfege_Z7": {
+    "openai/text-embedding-3-small": {
+      "concentration": 0.4271951098328766,
+      "omega": -1.5633060868207818,
+      "ratio": -1.7416552389822257,
+      "two_d_share": 0.4329863995915856,
+      "null_conc": 0.4179191973459668,
+      "z": 0.047257391575133964,
+      "generator": false
+    },
+    "openai/text-embedding-3-large": {
+      "concentration": 0.3293354397151791,
+      "omega": -2.7798692189283982,
+      "ratio": -3.0970094913902253,
+      "two_d_share": 0.3859402134910046,
+      "null_conc": 0.3743791476285565,
+      "z": -0.2708347051474793,
+      "generator": false
+    },
+    "qwen/qwen3-embedding-8b": {
+      "concentration": 0.4435143568864426,
+      "omega": 2.6611793136503294,
+      "ratio": 2.964778895549431,
+      "two_d_share": 0.4572077885852521,
+      "null_conc": 0.3645021858018493,
+      "z": 0.4417219554723633,
+      "generator": false
+    },
+    "baai/bge-m3": {
+      "concentration": 0.21886352991298863,
+      "omega": -1.3609107001128422,
+      "ratio": -1.5161696552072759,
+      "two_d_share": 0.42445124927647915,
+      "null_conc": 0.3773648676519244,
+      "z": -0.9664570660666743,
+      "generator": false
+    }
+  },
+  "alphabet_AtoL": {
+    "openai/text-embedding-3-small": {
+      "concentration": 0.42337883796839587,
+      "omega": 0.11638351205011778,
+      "ratio": 0.22227613484605696,
+      "two_d_share": 0.32631663474833933,
+      "null_conc": 0.286222197129325,
+      "z": 0.9896442529314584,
+      "generator": false
+    },
+    "openai/text-embedding-3-large": {
+      "concentration": 0.7707552340632131,
+      "omega": 0.28556339721253093,
+      "ratio": 0.545385914789864,
+      "two_d_share": 0.28208980871954903,
+      "null_conc": 0.2824109268674757,
+      "z": 3.621502381773128,
+      "generator": true
+    },
+    "qwen/qwen3-embedding-8b": {
+      "concentration": 0.17553452245281007,
+      "omega": -0.25184535502186856,
+      "ratio": -0.48098919775756405,
+      "two_d_share": 0.2905370825620549,
+      "null_conc": 0.2421218242305468,
+      "z": -0.5508715263503956,
+      "generator": false
+    },
+    "baai/bge-m3": {
+      "concentration": 0.29937176578286695,
+      "omega": -0.10560958522496781,
+      "ratio": -0.2016994503172611,
+      "two_d_share": 0.3142585088186618,
+      "null_conc": 0.2798158448592629,
+      "z": 0.13183649943751694,
+      "generator": false
+    }
+  },
+  "polygons_chain7": {
+    "openai/text-embedding-3-small": {
+      "concentration": 0.7384408082452351,
+      "omega": 0.7192059315157021,
+      "ratio": 0.801256253712146,
+      "two_d_share": 0.5290236439404055,
+      "null_conc": 0.39955900839135855,
+      "z": 1.8220193390423973,
+      "generator": false
+    },
+    "openai/text-embedding-3-large": {
+      "concentration": 0.30076700056495703,
+      "omega": -0.3232513380820816,
+      "ratio": -0.36012933821782905,
+      "two_d_share": 0.5255717087733791,
+      "null_conc": 0.34724328567064555,
+      "z": -0.26925923058398465,
+      "generator": false
+    },
+    "qwen/qwen3-embedding-8b": {
+      "concentration": 0.753159476695419,
+      "omega": 0.7233800382213706,
+      "ratio": 0.8059065617185472,
+      "two_d_share": 0.5329831437618419,
+      "null_conc": 0.3682390154067937,
+      "z": 2.357606497846332,
+      "generator": false
+    },
+    "baai/bge-m3": {
+      "concentration": 0.4773182943088713,
+      "omega": 0.49180446337224204,
+      "ratio": 0.5479117796624452,
+      "two_d_share": 0.5287629757122759,
+      "null_conc": 0.35303634465091327,
+      "z": 0.7688855461581342,
+      "generator": false
+    }
+  },
+  "sizes_chain6": {
+    "openai/text-embedding-3-small": {
+      "concentration": 0.5729951698953666,
+      "omega": 0.666860470809489,
+      "ratio": 0.6368048416915125,
+      "two_d_share": 0.6516918924680696,
+      "null_conc": 0.4363881501692481,
+      "z": 0.6699472348034049,
+      "generator": false
+    },
+    "openai/text-embedding-3-large": {
+      "concentration": 0.8723510735560099,
+      "omega": 0.8420658728147803,
+      "ratio": 0.8041136764047813,
+      "two_d_share": 0.6349376887726059,
+      "null_conc": 0.4671814842329335,
+      "z": 1.6985126159026491,
+      "generator": false
+    },
+    "qwen/qwen3-embedding-8b": {
+      "concentration": 0.8233434749278356,
+      "omega": 0.8213947807456378,
+      "ratio": 0.784374237513311,
+      "two_d_share": 0.7805497747584591,
+      "null_conc": 0.46518053665492975,
+      "z": 1.6784617911300348,
+      "generator": false
+    },
+    "baai/bge-m3": {
+      "concentration": 0.7100802737009654,
+      "omega": 0.7379762179060518,
+      "ratio": 0.704715377784059,
+      "two_d_share": 0.7347959861027962,
+      "null_conc": 0.45166190651699034,
+      "z": 1.2805051993587375,
+      "generator": false
+    }
+  },
+  "planets_ord7": {
+    "openai/text-embedding-3-small": {
+      "concentration": 0.5591666572813413,
+      "omega": 1.5641093559283716,
+      "ratio": 1.7425501487259674,
+      "two_d_share": 0.43835752014773877,
+      "null_conc": 0.3986807746501214,
+      "z": 0.8041140826175985,
+      "generator": false
+    },
+    "openai/text-embedding-3-large": {
+      "concentration": 0.6609569003015137,
+      "omega": 1.3191046696152255,
+      "ratio": 1.4695942003740523,
+      "two_d_share": 0.44214045850648803,
+      "null_conc": 0.3309922561779976,
+      "z": 1.9225266516206394,
+      "generator": false
+    },
+    "qwen/qwen3-embedding-8b": {
+      "concentration": 0.2768008066288727,
+      "omega": -0.6927958738389604,
+      "ratio": -0.7718332151259775,
+      "two_d_share": 0.5371608521980404,
+      "null_conc": 0.3776699368031135,
+      "z": -0.5643068538421994,
+      "generator": false
+    },
+    "baai/bge-m3": {
+      "concentration": 0.46690906247507363,
+      "omega": -2.5688774152492693,
+      "ratio": -2.8619467718383684,
+      "two_d_share": 0.43669917202391006,
+      "null_conc": 0.4300855845534919,
+      "z": 0.17936793547643526,
+      "generator": false
+    }
+  }
+}

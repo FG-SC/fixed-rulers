@@ -1,0 +1,2256 @@
+{
+  "text": "A system that improves itself has a quiet failure mode. Its score stays up. What the score means slowly changes and nothing inside the system can tell you what happened. That happened. Every tool we have for looking inside a model is built from the model. A probe, a dictionary of features, they are fitted to it. When the model changes, the tool changes with it and you cannot tell which one moved it. So we propose a different question, not whether two concepts are close, but whether they are arranged correctly. Two things can be equally close and arranged completely differently. The arrangement is the structure. So let's take a mops, for example. December sits next to January. That's kind of like a ring. Polygon aims only go up. Each has one more side and the nonagon never comes back to the triangle. That's a line. If a model carries the structure, its geometry should have the shape. That shape should not depend on which model you ask. So we put the same question to a dozen embedding models from seven companies. We fixed the answer before running a ring for the mouse. Nothing for a list with no shape. We got both. For a moment, the idea held. Then we tried to apply it to the alphabet. A from A to L is represented as a line. There is no ring anywhere in it. And the test found one. It had not been measuring shape. It has been measuring how familiar the sequence is. Then while testing for weekdays, the opposite case appeared. Weekdays really are represented as a ring. The spacing was right, but the ring never goes it. Sunday was next to Monday and 2020 theorem says that it's not a bug. No vector difference can enclose this loop. So that's the measuring. That's the measurement. Now what is it was for? Just that rewrite its own criteria on claims with answers we know. Its accuracy never moved, but it went from accepting one in five false claims to none. And from rejecting a third of the true ones to half, the safety number became perfect while the judge stopped at being able to confirm anything. So across a dozen models, the geometry changed completely while the reading stayed the same. So the instrument is real. It just cannot see what the system does.",
+  "segments": [
+    {
+      "t": 0.0,
+      "e": 7.86,
+      "text": "A system that improves itself has a quiet failure mode. Its score stays up. What the",
+      "logp": -0.196,
+      "nsp": 0.102,
+      "words": [
+        {
+          "w": " A",
+          "s": 0.0,
+          "e": 0.88
+        },
+        {
+          "w": " system",
+          "s": 0.88,
+          "e": 1.22
+        },
+        {
+          "w": " that",
+          "s": 1.22,
+          "e": 1.56
+        },
+        {
+          "w": " improves",
+          "s": 1.56,
+          "e": 2.0
+        },
+        {
+          "w": " itself",
+          "s": 2.0,
+          "e": 2.6
+        },
+        {
+          "w": " has",
+          "s": 2.6,
+          "e": 3.04
+        },
+        {
+          "w": " a",
+          "s": 3.04,
+          "e": 3.2
+        },
+        {
+          "w": " quiet",
+          "s": 3.2,
+          "e": 3.44
+        },
+        {
+          "w": " failure",
+          "s": 3.44,
+          "e": 3.82
+        },
+        {
+          "w": " mode.",
+          "s": 3.82,
+          "e": 4.26
+        },
+        {
+          "w": " Its",
+          "s": 4.68,
+          "e": 4.84
+        },
+        {
+          "w": " score",
+          "s": 4.84,
+          "e": 5.2
+        },
+        {
+          "w": " stays",
+          "s": 5.2,
+          "e": 6.06
+        },
+        {
+          "w": " up.",
+          "s": 6.06,
+          "e": 6.46
+        },
+        {
+          "w": " What",
+          "s": 7.02,
+          "e": 7.66
+        },
+        {
+          "w": " the",
+          "s": 7.66,
+          "e": 7.86
+        }
+      ]
+    },
+    {
+      "t": 7.86,
+      "e": 12.26,
+      "text": "score means slowly changes and nothing inside the system can tell you what",
+      "logp": -0.196,
+      "nsp": 0.102,
+      "words": [
+        {
+          "w": " score",
+          "s": 7.86,
+          "e": 8.12
+        },
+        {
+          "w": " means",
+          "s": 8.12,
+          "e": 8.46
+        },
+        {
+          "w": " slowly",
+          "s": 8.46,
+          "e": 8.9
+        },
+        {
+          "w": " changes",
+          "s": 8.9,
+          "e": 9.42
+        },
+        {
+          "w": " and",
+          "s": 9.42,
+          "e": 9.98
+        },
+        {
+          "w": " nothing",
+          "s": 9.98,
+          "e": 10.36
+        },
+        {
+          "w": " inside",
+          "s": 10.36,
+          "e": 10.76
+        },
+        {
+          "w": " the",
+          "s": 10.76,
+          "e": 10.92
+        },
+        {
+          "w": " system",
+          "s": 10.92,
+          "e": 11.26
+        },
+        {
+          "w": " can",
+          "s": 11.26,
+          "e": 11.52
+        },
+        {
+          "w": " tell",
+          "s": 11.52,
+          "e": 11.76
+        },
+        {
+          "w": " you",
+          "s": 11.76,
+          "e": 12.0
+        },
+        {
+          "w": " what",
+          "s": 12.0,
+          "e": 12.26
+        }
+      ]
+    },
+    {
+      "t": 12.26,
+      "e": 17.38,
+      "text": "happened. That happened. Every tool we have for looking inside a model is built",
+      "logp": -0.196,
+      "nsp": 0.102,
+      "words": [
+        {
+          "w": " happened.",
+          "s": 12.26,
+          "e": 12.6
+        },
+        {
+          "w": " That",
+          "s": 13.38,
+          "e": 13.42
+        },
+        {
+          "w": " happened.",
+          "s": 13.42,
+          "e": 13.8
+        },
+        {
+          "w": " Every",
+          "s": 14.68,
+          "e": 15.04
+        },
+        {
+          "w": " tool",
+          "s": 15.04,
+          "e": 15.32
+        },
+        {
+          "w": " we",
+          "s": 15.32,
+          "e": 15.5
+        },
+        {
+          "w": " have",
+          "s": 15.5,
+          "e": 15.72
+        },
+        {
+          "w": " for",
+          "s": 15.72,
+          "e": 15.92
+        },
+        {
+          "w": " looking",
+          "s": 15.92,
+          "e": 16.16
+        },
+        {
+          "w": " inside",
+          "s": 16.16,
+          "e": 16.54
+        },
+        {
+          "w": " a",
+          "s": 16.54,
+          "e": 16.7
+        },
+        {
+          "w": " model",
+          "s": 16.7,
+          "e": 16.88
+        },
+        {
+          "w": " is",
+          "s": 16.88,
+          "e": 17.1
+        },
+        {
+          "w": " built",
+          "s": 17.1,
+          "e": 17.38
+        }
+      ]
+    },
+    {
+      "t": 17.38,
+      "e": 22.94,
+      "text": "from the model. A probe, a dictionary of features, they are fitted to it. When the",
+      "logp": -0.196,
+      "nsp": 0.102,
+      "words": [
+        {
+          "w": " from",
+          "s": 17.38,
+          "e": 17.78
+        },
+        {
+          "w": " the",
+          "s": 17.78,
+          "e": 18.0
+        },
+        {
+          "w": " model.",
+          "s": 18.0,
+          "e": 18.36
+        },
+        {
+          "w": " A",
+          "s": 18.8,
+          "e": 18.8
+        },
+        {
+          "w": " probe,",
+          "s": 18.8,
+          "e": 19.14
+        },
+        {
+          "w": " a",
+          "s": 19.44,
+          "e": 19.5
+        },
+        {
+          "w": " dictionary",
+          "s": 19.5,
+          "e": 19.88
+        },
+        {
+          "w": " of",
+          "s": 19.88,
+          "e": 20.2
+        },
+        {
+          "w": " features,",
+          "s": 20.2,
+          "e": 20.6
+        },
+        {
+          "w": " they",
+          "s": 20.6,
+          "e": 21.06
+        },
+        {
+          "w": " are",
+          "s": 21.06,
+          "e": 21.38
+        },
+        {
+          "w": " fitted",
+          "s": 21.38,
+          "e": 21.66
+        },
+        {
+          "w": " to",
+          "s": 21.66,
+          "e": 21.94
+        },
+        {
+          "w": " it.",
+          "s": 21.94,
+          "e": 22.18
+        },
+        {
+          "w": " When",
+          "s": 22.52,
+          "e": 22.74
+        },
+        {
+          "w": " the",
+          "s": 22.74,
+          "e": 22.94
+        }
+      ]
+    },
+    {
+      "t": 22.94,
+      "e": 27.24,
+      "text": "model changes, the tool changes with it and you cannot tell which one moved it.",
+      "logp": -0.196,
+      "nsp": 0.102,
+      "words": [
+        {
+          "w": " model",
+          "s": 22.94,
+          "e": 23.14
+        },
+        {
+          "w": " changes,",
+          "s": 23.14,
+          "e": 23.52
+        },
+        {
+          "w": " the",
+          "s": 23.92,
+          "e": 23.94
+        },
+        {
+          "w": " tool",
+          "s": 23.94,
+          "e": 24.38
+        },
+        {
+          "w": " changes",
+          "s": 24.38,
+          "e": 24.76
+        },
+        {
+          "w": " with",
+          "s": 24.76,
+          "e": 25.02
+        },
+        {
+          "w": " it",
+          "s": 25.02,
+          "e": 25.26
+        },
+        {
+          "w": " and",
+          "s": 25.26,
+          "e": 25.56
+        },
+        {
+          "w": " you",
+          "s": 25.56,
+          "e": 25.7
+        },
+        {
+          "w": " cannot",
+          "s": 25.7,
+          "e": 25.96
+        },
+        {
+          "w": " tell",
+          "s": 25.96,
+          "e": 26.26
+        },
+        {
+          "w": " which",
+          "s": 26.26,
+          "e": 26.44
+        },
+        {
+          "w": " one",
+          "s": 26.44,
+          "e": 26.66
+        },
+        {
+          "w": " moved",
+          "s": 26.66,
+          "e": 26.98
+        },
+        {
+          "w": " it.",
+          "s": 26.98,
+          "e": 27.24
+        }
+      ]
+    },
+    {
+      "t": 27.24,
+      "e": 32.78,
+      "text": "So we propose a different question, not whether two concepts are close, but",
+      "logp": -0.254,
+      "nsp": 0.052,
+      "words": [
+        {
+          "w": " So",
+          "s": 27.24,
+          "e": 28.02
+        },
+        {
+          "w": " we",
+          "s": 28.02,
+          "e": 28.3
+        },
+        {
+          "w": " propose",
+          "s": 28.3,
+          "e": 28.84
+        },
+        {
+          "w": " a",
+          "s": 28.84,
+          "e": 29.26
+        },
+        {
+          "w": " different",
+          "s": 29.26,
+          "e": 29.72
+        },
+        {
+          "w": " question,",
+          "s": 29.72,
+          "e": 30.3
+        },
+        {
+          "w": " not",
+          "s": 30.66,
+          "e": 30.7
+        },
+        {
+          "w": " whether",
+          "s": 30.7,
+          "e": 31.04
+        },
+        {
+          "w": " two",
+          "s": 31.04,
+          "e": 31.36
+        },
+        {
+          "w": " concepts",
+          "s": 31.36,
+          "e": 31.72
+        },
+        {
+          "w": " are",
+          "s": 31.72,
+          "e": 32.08
+        },
+        {
+          "w": " close,",
+          "s": 32.08,
+          "e": 32.36
+        },
+        {
+          "w": " but",
+          "s": 32.48,
+          "e": 32.78
+        }
+      ]
+    },
+    {
+      "t": 32.78,
+      "e": 37.64,
+      "text": "whether they are arranged correctly. Two things can be equally close and",
+      "logp": -0.254,
+      "nsp": 0.052,
+      "words": [
+        {
+          "w": " whether",
+          "s": 32.78,
+          "e": 33.14
+        },
+        {
+          "w": " they",
+          "s": 33.14,
+          "e": 33.5
+        },
+        {
+          "w": " are",
+          "s": 33.5,
+          "e": 33.88
+        },
+        {
+          "w": " arranged",
+          "s": 33.88,
+          "e": 34.34
+        },
+        {
+          "w": " correctly.",
+          "s": 34.34,
+          "e": 34.94
+        },
+        {
+          "w": " Two",
+          "s": 35.42,
+          "e": 35.64
+        },
+        {
+          "w": " things",
+          "s": 35.64,
+          "e": 36.0
+        },
+        {
+          "w": " can",
+          "s": 36.0,
+          "e": 36.36
+        },
+        {
+          "w": " be",
+          "s": 36.36,
+          "e": 36.56
+        },
+        {
+          "w": " equally",
+          "s": 36.56,
+          "e": 36.96
+        },
+        {
+          "w": " close",
+          "s": 36.96,
+          "e": 37.3
+        },
+        {
+          "w": " and",
+          "s": 37.3,
+          "e": 37.64
+        }
+      ]
+    },
+    {
+      "t": 37.64,
+      "e": 44.74,
+      "text": "arranged completely differently. The arrangement is the structure. So let's",
+      "logp": -0.254,
+      "nsp": 0.052,
+      "words": [
+        {
+          "w": " arranged",
+          "s": 37.64,
+          "e": 38.06
+        },
+        {
+          "w": " completely",
+          "s": 38.06,
+          "e": 38.56
+        },
+        {
+          "w": " differently.",
+          "s": 38.56,
+          "e": 39.2
+        },
+        {
+          "w": " The",
+          "s": 39.6,
+          "e": 40.02
+        },
+        {
+          "w": " arrangement",
+          "s": 40.02,
+          "e": 40.58
+        },
+        {
+          "w": " is",
+          "s": 40.58,
+          "e": 41.44
+        },
+        {
+          "w": " the",
+          "s": 41.44,
+          "e": 41.62
+        },
+        {
+          "w": " structure.",
+          "s": 41.62,
+          "e": 42.02
+        },
+        {
+          "w": " So",
+          "s": 43.58,
+          "e": 43.94
+        },
+        {
+          "w": " let's",
+          "s": 43.94,
+          "e": 44.74
+        }
+      ]
+    },
+    {
+      "t": 44.74,
+      "e": 51.16,
+      "text": "take a mops, for example. December sits next to January. That's kind of like a",
+      "logp": -0.254,
+      "nsp": 0.052,
+      "words": [
+        {
+          "w": " take",
+          "s": 44.74,
+          "e": 45.0
+        },
+        {
+          "w": " a",
+          "s": 45.0,
+          "e": 45.38
+        },
+        {
+          "w": " mops,",
+          "s": 45.38,
+          "e": 46.26
+        },
+        {
+          "w": " for",
+          "s": 46.5,
+          "e": 46.5
+        },
+        {
+          "w": " example.",
+          "s": 46.5,
+          "e": 46.9
+        },
+        {
+          "w": " December",
+          "s": 47.58,
+          "e": 47.84
+        },
+        {
+          "w": " sits",
+          "s": 47.84,
+          "e": 48.16
+        },
+        {
+          "w": " next",
+          "s": 48.16,
+          "e": 48.76
+        },
+        {
+          "w": " to",
+          "s": 48.76,
+          "e": 49.38
+        },
+        {
+          "w": " January.",
+          "s": 49.38,
+          "e": 49.84
+        },
+        {
+          "w": " That's",
+          "s": 50.22,
+          "e": 50.52
+        },
+        {
+          "w": " kind",
+          "s": 50.52,
+          "e": 50.76
+        },
+        {
+          "w": " of",
+          "s": 50.76,
+          "e": 50.86
+        },
+        {
+          "w": " like",
+          "s": 50.86,
+          "e": 51.02
+        },
+        {
+          "w": " a",
+          "s": 51.02,
+          "e": 51.16
+        }
+      ]
+    },
+    {
+      "t": 51.16,
+      "e": 56.8,
+      "text": "ring. Polygon aims only go up. Each has one more side and the nonagon never",
+      "logp": -0.254,
+      "nsp": 0.052,
+      "words": [
+        {
+          "w": " ring.",
+          "s": 51.16,
+          "e": 51.38
+        },
+        {
+          "w": " Polygon",
+          "s": 52.02,
+          "e": 52.24
+        },
+        {
+          "w": " aims",
+          "s": 52.24,
+          "e": 52.52
+        },
+        {
+          "w": " only",
+          "s": 52.52,
+          "e": 52.86
+        },
+        {
+          "w": " go",
+          "s": 52.86,
+          "e": 53.08
+        },
+        {
+          "w": " up.",
+          "s": 53.08,
+          "e": 53.6
+        },
+        {
+          "w": " Each",
+          "s": 53.92,
+          "e": 54.16
+        },
+        {
+          "w": " has",
+          "s": 54.16,
+          "e": 54.56
+        },
+        {
+          "w": " one",
+          "s": 54.56,
+          "e": 55.22
+        },
+        {
+          "w": " more",
+          "s": 55.22,
+          "e": 55.42
+        },
+        {
+          "w": " side",
+          "s": 55.42,
+          "e": 55.76
+        },
+        {
+          "w": " and",
+          "s": 55.76,
+          "e": 55.94
+        },
+        {
+          "w": " the",
+          "s": 55.94,
+          "e": 56.1
+        },
+        {
+          "w": " nonagon",
+          "s": 56.1,
+          "e": 56.4
+        },
+        {
+          "w": " never",
+          "s": 56.4,
+          "e": 56.8
+        }
+      ]
+    },
+    {
+      "t": 56.8,
+      "e": 61.72,
+      "text": "comes back to the triangle. That's a line. If a model carries the structure, its",
+      "logp": -0.156,
+      "nsp": 0.016,
+      "words": [
+        {
+          "w": " comes",
+          "s": 56.8,
+          "e": 57.08
+        },
+        {
+          "w": " back",
+          "s": 57.08,
+          "e": 57.56
+        },
+        {
+          "w": " to",
+          "s": 57.56,
+          "e": 57.76
+        },
+        {
+          "w": " the",
+          "s": 57.76,
+          "e": 57.96
+        },
+        {
+          "w": " triangle.",
+          "s": 57.96,
+          "e": 58.36
+        },
+        {
+          "w": " That's",
+          "s": 58.66,
+          "e": 58.76
+        },
+        {
+          "w": " a",
+          "s": 58.76,
+          "e": 58.86
+        },
+        {
+          "w": " line.",
+          "s": 58.86,
+          "e": 59.1
+        },
+        {
+          "w": " If",
+          "s": 59.74,
+          "e": 59.76
+        },
+        {
+          "w": " a",
+          "s": 59.76,
+          "e": 59.9
+        },
+        {
+          "w": " model",
+          "s": 59.9,
+          "e": 60.08
+        },
+        {
+          "w": " carries",
+          "s": 60.08,
+          "e": 60.46
+        },
+        {
+          "w": " the",
+          "s": 60.46,
+          "e": 60.8
+        },
+        {
+          "w": " structure,",
+          "s": 60.8,
+          "e": 61.32
+        },
+        {
+          "w": " its",
+          "s": 61.54,
+          "e": 61.72
+        }
+      ]
+    },
+    {
+      "t": 61.72,
+      "e": 66.96,
+      "text": "geometry should have the shape. That shape should not depend on which model",
+      "logp": -0.156,
+      "nsp": 0.016,
+      "words": [
+        {
+          "w": " geometry",
+          "s": 61.72,
+          "e": 62.12
+        },
+        {
+          "w": " should",
+          "s": 62.12,
+          "e": 62.54
+        },
+        {
+          "w": " have",
+          "s": 62.54,
+          "e": 62.78
+        },
+        {
+          "w": " the",
+          "s": 62.78,
+          "e": 62.96
+        },
+        {
+          "w": " shape.",
+          "s": 62.96,
+          "e": 63.18
+        },
+        {
+          "w": " That",
+          "s": 64.48,
+          "e": 64.96
+        },
+        {
+          "w": " shape",
+          "s": 64.96,
+          "e": 65.2
+        },
+        {
+          "w": " should",
+          "s": 65.2,
+          "e": 65.46
+        },
+        {
+          "w": " not",
+          "s": 65.46,
+          "e": 65.68
+        },
+        {
+          "w": " depend",
+          "s": 65.68,
+          "e": 66.06
+        },
+        {
+          "w": " on",
+          "s": 66.06,
+          "e": 66.44
+        },
+        {
+          "w": " which",
+          "s": 66.44,
+          "e": 66.66
+        },
+        {
+          "w": " model",
+          "s": 66.66,
+          "e": 66.96
+        }
+      ]
+    },
+    {
+      "t": 66.96,
+      "e": 71.56,
+      "text": "you ask. So we put the same question to a dozen embedding models from seven",
+      "logp": -0.156,
+      "nsp": 0.016,
+      "words": [
+        {
+          "w": " you",
+          "s": 66.96,
+          "e": 67.14
+        },
+        {
+          "w": " ask.",
+          "s": 67.14,
+          "e": 67.44
+        },
+        {
+          "w": " So",
+          "s": 67.76,
+          "e": 67.76
+        },
+        {
+          "w": " we",
+          "s": 67.76,
+          "e": 68.1
+        },
+        {
+          "w": " put",
+          "s": 68.1,
+          "e": 68.46
+        },
+        {
+          "w": " the",
+          "s": 68.46,
+          "e": 68.66
+        },
+        {
+          "w": " same",
+          "s": 68.66,
+          "e": 68.9
+        },
+        {
+          "w": " question",
+          "s": 68.9,
+          "e": 69.2
+        },
+        {
+          "w": " to",
+          "s": 69.2,
+          "e": 69.44
+        },
+        {
+          "w": " a",
+          "s": 69.44,
+          "e": 69.6
+        },
+        {
+          "w": " dozen",
+          "s": 69.6,
+          "e": 69.96
+        },
+        {
+          "w": " embedding",
+          "s": 69.96,
+          "e": 70.66
+        },
+        {
+          "w": " models",
+          "s": 70.66,
+          "e": 70.92
+        },
+        {
+          "w": " from",
+          "s": 70.92,
+          "e": 71.22
+        },
+        {
+          "w": " seven",
+          "s": 71.22,
+          "e": 71.56
+        }
+      ]
+    },
+    {
+      "t": 71.56,
+      "e": 77.6,
+      "text": "companies. We fixed the answer before running a ring for the mouse. Nothing",
+      "logp": -0.156,
+      "nsp": 0.016,
+      "words": [
+        {
+          "w": " companies.",
+          "s": 71.56,
+          "e": 72.02
+        },
+        {
+          "w": " We",
+          "s": 72.54,
+          "e": 72.78
+        },
+        {
+          "w": " fixed",
+          "s": 72.78,
+          "e": 73.22
+        },
+        {
+          "w": " the",
+          "s": 73.22,
+          "e": 73.5
+        },
+        {
+          "w": " answer",
+          "s": 73.5,
+          "e": 73.96
+        },
+        {
+          "w": " before",
+          "s": 73.96,
+          "e": 74.38
+        },
+        {
+          "w": " running",
+          "s": 74.38,
+          "e": 74.92
+        },
+        {
+          "w": " a",
+          "s": 74.92,
+          "e": 75.38
+        },
+        {
+          "w": " ring",
+          "s": 75.38,
+          "e": 75.6
+        },
+        {
+          "w": " for",
+          "s": 75.6,
+          "e": 76.66
+        },
+        {
+          "w": " the",
+          "s": 76.66,
+          "e": 76.84
+        },
+        {
+          "w": " mouse.",
+          "s": 76.84,
+          "e": 77.04
+        },
+        {
+          "w": " Nothing",
+          "s": 77.44,
+          "e": 77.6
+        }
+      ]
+    },
+    {
+      "t": 77.6,
+      "e": 84.52,
+      "text": "for a list with no shape. We got both. For a moment, the idea held. Then we",
+      "logp": -0.156,
+      "nsp": 0.016,
+      "words": [
+        {
+          "w": " for",
+          "s": 77.6,
+          "e": 78.02
+        },
+        {
+          "w": " a",
+          "s": 78.02,
+          "e": 78.2
+        },
+        {
+          "w": " list",
+          "s": 78.2,
+          "e": 78.4
+        },
+        {
+          "w": " with",
+          "s": 78.4,
+          "e": 78.82
+        },
+        {
+          "w": " no",
+          "s": 78.82,
+          "e": 79.1
+        },
+        {
+          "w": " shape.",
+          "s": 79.1,
+          "e": 79.34
+        },
+        {
+          "w": " We",
+          "s": 79.66,
+          "e": 79.82
+        },
+        {
+          "w": " got",
+          "s": 79.82,
+          "e": 80.04
+        },
+        {
+          "w": " both.",
+          "s": 80.04,
+          "e": 80.34
+        },
+        {
+          "w": " For",
+          "s": 80.82,
+          "e": 81.06
+        },
+        {
+          "w": " a",
+          "s": 81.06,
+          "e": 81.2
+        },
+        {
+          "w": " moment,",
+          "s": 81.2,
+          "e": 81.46
+        },
+        {
+          "w": " the",
+          "s": 81.66,
+          "e": 82.02
+        },
+        {
+          "w": " idea",
+          "s": 82.02,
+          "e": 82.66
+        },
+        {
+          "w": " held.",
+          "s": 82.66,
+          "e": 83.02
+        },
+        {
+          "w": " Then",
+          "s": 83.58,
+          "e": 84.08
+        },
+        {
+          "w": " we",
+          "s": 84.08,
+          "e": 84.52
+        }
+      ]
+    },
+    {
+      "t": 84.52,
+      "e": 91.16,
+      "text": "tried to apply it to the alphabet. A from A to L is represented as a line.",
+      "logp": -0.208,
+      "nsp": 0.01,
+      "words": [
+        {
+          "w": " tried",
+          "s": 84.52,
+          "e": 85.08
+        },
+        {
+          "w": " to",
+          "s": 85.08,
+          "e": 85.44
+        },
+        {
+          "w": " apply",
+          "s": 85.44,
+          "e": 85.86
+        },
+        {
+          "w": " it",
+          "s": 85.86,
+          "e": 86.02
+        },
+        {
+          "w": " to",
+          "s": 86.02,
+          "e": 86.28
+        },
+        {
+          "w": " the",
+          "s": 86.28,
+          "e": 86.56
+        },
+        {
+          "w": " alphabet.",
+          "s": 86.56,
+          "e": 87.04
+        },
+        {
+          "w": " A",
+          "s": 87.28,
+          "e": 87.74
+        },
+        {
+          "w": " from",
+          "s": 87.74,
+          "e": 88.12
+        },
+        {
+          "w": " A",
+          "s": 88.12,
+          "e": 88.86
+        },
+        {
+          "w": " to",
+          "s": 88.86,
+          "e": 89.02
+        },
+        {
+          "w": " L",
+          "s": 89.02,
+          "e": 89.38
+        },
+        {
+          "w": " is",
+          "s": 89.38,
+          "e": 89.84
+        },
+        {
+          "w": " represented",
+          "s": 89.84,
+          "e": 90.56
+        },
+        {
+          "w": " as",
+          "s": 90.56,
+          "e": 90.86
+        },
+        {
+          "w": " a",
+          "s": 90.86,
+          "e": 90.96
+        },
+        {
+          "w": " line.",
+          "s": 90.96,
+          "e": 91.16
+        }
+      ]
+    },
+    {
+      "t": 91.64,
+      "e": 96.74,
+      "text": "There is no ring anywhere in it. And the test found one. It had not been",
+      "logp": -0.208,
+      "nsp": 0.01,
+      "words": [
+        {
+          "w": " There",
+          "s": 91.64,
+          "e": 91.94
+        },
+        {
+          "w": " is",
+          "s": 91.94,
+          "e": 92.12
+        },
+        {
+          "w": " no",
+          "s": 92.12,
+          "e": 92.36
+        },
+        {
+          "w": " ring",
+          "s": 92.36,
+          "e": 92.56
+        },
+        {
+          "w": " anywhere",
+          "s": 92.56,
+          "e": 93.0
+        },
+        {
+          "w": " in",
+          "s": 93.0,
+          "e": 93.3
+        },
+        {
+          "w": " it.",
+          "s": 93.3,
+          "e": 93.52
+        },
+        {
+          "w": " And",
+          "s": 93.88,
+          "e": 93.96
+        },
+        {
+          "w": " the",
+          "s": 93.96,
+          "e": 94.2
+        },
+        {
+          "w": " test",
+          "s": 94.2,
+          "e": 94.3
+        },
+        {
+          "w": " found",
+          "s": 94.3,
+          "e": 94.62
+        },
+        {
+          "w": " one.",
+          "s": 94.62,
+          "e": 94.94
+        },
+        {
+          "w": " It",
+          "s": 95.42,
+          "e": 95.64
+        },
+        {
+          "w": " had",
+          "s": 95.64,
+          "e": 95.92
+        },
+        {
+          "w": " not",
+          "s": 95.92,
+          "e": 96.28
+        },
+        {
+          "w": " been",
+          "s": 96.28,
+          "e": 96.74
+        }
+      ]
+    },
+    {
+      "t": 96.74,
+      "e": 102.54,
+      "text": "measuring shape. It has been measuring how familiar the sequence is. Then",
+      "logp": -0.208,
+      "nsp": 0.01,
+      "words": [
+        {
+          "w": " measuring",
+          "s": 96.74,
+          "e": 97.36
+        },
+        {
+          "w": " shape.",
+          "s": 97.36,
+          "e": 97.86
+        },
+        {
+          "w": " It",
+          "s": 98.06,
+          "e": 98.26
+        },
+        {
+          "w": " has",
+          "s": 98.26,
+          "e": 98.48
+        },
+        {
+          "w": " been",
+          "s": 98.48,
+          "e": 98.72
+        },
+        {
+          "w": " measuring",
+          "s": 98.72,
+          "e": 99.26
+        },
+        {
+          "w": " how",
+          "s": 99.26,
+          "e": 99.54
+        },
+        {
+          "w": " familiar",
+          "s": 99.54,
+          "e": 99.8
+        },
+        {
+          "w": " the",
+          "s": 99.8,
+          "e": 100.08
+        },
+        {
+          "w": " sequence",
+          "s": 100.08,
+          "e": 100.36
+        },
+        {
+          "w": " is.",
+          "s": 100.36,
+          "e": 100.94
+        },
+        {
+          "w": " Then",
+          "s": 102.06,
+          "e": 102.54
+        }
+      ]
+    },
+    {
+      "t": 103.28,
+      "e": 109.6,
+      "text": "while testing for weekdays, the opposite case appeared. Weekdays really are",
+      "logp": -0.208,
+      "nsp": 0.01,
+      "words": [
+        {
+          "w": " while",
+          "s": 103.28,
+          "e": 103.92
+        },
+        {
+          "w": " testing",
+          "s": 103.92,
+          "e": 104.28
+        },
+        {
+          "w": " for",
+          "s": 104.28,
+          "e": 104.62
+        },
+        {
+          "w": " weekdays,",
+          "s": 104.62,
+          "e": 105.02
+        },
+        {
+          "w": " the",
+          "s": 105.32,
+          "e": 105.36
+        },
+        {
+          "w": " opposite",
+          "s": 105.36,
+          "e": 105.66
+        },
+        {
+          "w": " case",
+          "s": 105.66,
+          "e": 106.16
+        },
+        {
+          "w": " appeared.",
+          "s": 106.16,
+          "e": 107.02
+        },
+        {
+          "w": " Weekdays",
+          "s": 108.26,
+          "e": 108.82
+        },
+        {
+          "w": " really",
+          "s": 108.82,
+          "e": 109.2
+        },
+        {
+          "w": " are",
+          "s": 109.2,
+          "e": 109.6
+        }
+      ]
+    },
+    {
+      "t": 109.6,
+      "e": 114.22,
+      "text": "represented as a ring. The spacing was right, but the ring never goes",
+      "logp": -0.208,
+      "nsp": 0.01,
+      "words": [
+        {
+          "w": " represented",
+          "s": 109.6,
+          "e": 110.02
+        },
+        {
+          "w": " as",
+          "s": 110.02,
+          "e": 110.32
+        },
+        {
+          "w": " a",
+          "s": 110.32,
+          "e": 110.48
+        },
+        {
+          "w": " ring.",
+          "s": 110.48,
+          "e": 110.64
+        },
+        {
+          "w": " The",
+          "s": 111.12,
+          "e": 111.16
+        },
+        {
+          "w": " spacing",
+          "s": 111.16,
+          "e": 111.54
+        },
+        {
+          "w": " was",
+          "s": 111.54,
+          "e": 111.84
+        },
+        {
+          "w": " right,",
+          "s": 111.84,
+          "e": 112.18
+        },
+        {
+          "w": " but",
+          "s": 112.42,
+          "e": 112.52
+        },
+        {
+          "w": " the",
+          "s": 112.52,
+          "e": 112.88
+        },
+        {
+          "w": " ring",
+          "s": 112.88,
+          "e": 113.08
+        },
+        {
+          "w": " never",
+          "s": 113.08,
+          "e": 113.9
+        },
+        {
+          "w": " goes",
+          "s": 113.9,
+          "e": 114.22
+        }
+      ]
+    },
+    {
+      "t": 114.22,
+      "e": 121.72,
+      "text": "it. Sunday was next to Monday and 2020 theorem says that it's not a bug. No",
+      "logp": -0.324,
+      "nsp": 0.051,
+      "words": [
+        {
+          "w": " it.",
+          "s": 114.22,
+          "e": 114.44
+        },
+        {
+          "w": " Sunday",
+          "s": 114.68,
+          "e": 115.04
+        },
+        {
+          "w": " was",
+          "s": 115.04,
+          "e": 115.36
+        },
+        {
+          "w": " next",
+          "s": 115.36,
+          "e": 115.68
+        },
+        {
+          "w": " to",
+          "s": 115.68,
+          "e": 115.92
+        },
+        {
+          "w": " Monday",
+          "s": 115.92,
+          "e": 116.48
+        },
+        {
+          "w": " and",
+          "s": 116.48,
+          "e": 117.68
+        },
+        {
+          "w": " 2020",
+          "s": 117.68,
+          "e": 119.16
+        },
+        {
+          "w": " theorem",
+          "s": 119.16,
+          "e": 119.72
+        },
+        {
+          "w": " says",
+          "s": 119.72,
+          "e": 120.12
+        },
+        {
+          "w": " that",
+          "s": 120.12,
+          "e": 120.48
+        },
+        {
+          "w": " it's",
+          "s": 120.48,
+          "e": 120.72
+        },
+        {
+          "w": " not",
+          "s": 120.72,
+          "e": 120.9
+        },
+        {
+          "w": " a",
+          "s": 120.9,
+          "e": 121.06
+        },
+        {
+          "w": " bug.",
+          "s": 121.06,
+          "e": 121.22
+        },
+        {
+          "w": " No",
+          "s": 121.58,
+          "e": 121.72
+        }
+      ]
+    },
+    {
+      "t": 121.72,
+      "e": 128.18,
+      "text": "vector difference can enclose this loop. So that's the measuring. That's the",
+      "logp": -0.324,
+      "nsp": 0.051,
+      "words": [
+        {
+          "w": " vector",
+          "s": 121.72,
+          "e": 122.04
+        },
+        {
+          "w": " difference",
+          "s": 122.04,
+          "e": 122.46
+        },
+        {
+          "w": " can",
+          "s": 122.46,
+          "e": 122.76
+        },
+        {
+          "w": " enclose",
+          "s": 122.76,
+          "e": 123.14
+        },
+        {
+          "w": " this",
+          "s": 123.14,
+          "e": 123.34
+        },
+        {
+          "w": " loop.",
+          "s": 123.34,
+          "e": 123.58
+        },
+        {
+          "w": " So",
+          "s": 125.16,
+          "e": 125.3
+        },
+        {
+          "w": " that's",
+          "s": 125.3,
+          "e": 126.54
+        },
+        {
+          "w": " the",
+          "s": 126.54,
+          "e": 126.68
+        },
+        {
+          "w": " measuring.",
+          "s": 126.68,
+          "e": 127.06
+        },
+        {
+          "w": " That's",
+          "s": 127.68,
+          "e": 128.08
+        },
+        {
+          "w": " the",
+          "s": 128.08,
+          "e": 128.18
+        }
+      ]
+    },
+    {
+      "t": 128.18,
+      "e": 134.84,
+      "text": "measurement. Now what is it was for? Just that rewrite its own criteria on",
+      "logp": -0.324,
+      "nsp": 0.051,
+      "words": [
+        {
+          "w": " measurement.",
+          "s": 128.18,
+          "e": 128.5
+        },
+        {
+          "w": " Now",
+          "s": 129.14,
+          "e": 129.26
+        },
+        {
+          "w": " what",
+          "s": 129.26,
+          "e": 129.56
+        },
+        {
+          "w": " is",
+          "s": 129.56,
+          "e": 129.78
+        },
+        {
+          "w": " it",
+          "s": 129.78,
+          "e": 130.02
+        },
+        {
+          "w": " was",
+          "s": 130.02,
+          "e": 130.4
+        },
+        {
+          "w": " for?",
+          "s": 130.4,
+          "e": 131.16
+        },
+        {
+          "w": " Just",
+          "s": 131.58,
+          "e": 131.82
+        },
+        {
+          "w": " that",
+          "s": 131.82,
+          "e": 132.28
+        },
+        {
+          "w": " rewrite",
+          "s": 132.28,
+          "e": 132.66
+        },
+        {
+          "w": " its",
+          "s": 132.66,
+          "e": 133.18
+        },
+        {
+          "w": " own",
+          "s": 133.18,
+          "e": 133.46
+        },
+        {
+          "w": " criteria",
+          "s": 133.46,
+          "e": 133.94
+        },
+        {
+          "w": " on",
+          "s": 133.94,
+          "e": 134.84
+        }
+      ]
+    },
+    {
+      "t": 134.84,
+      "e": 140.3,
+      "text": "claims with answers we know. Its accuracy never moved, but it went from",
+      "logp": -0.324,
+      "nsp": 0.051,
+      "words": [
+        {
+          "w": " claims",
+          "s": 134.84,
+          "e": 135.2
+        },
+        {
+          "w": " with",
+          "s": 135.2,
+          "e": 135.58
+        },
+        {
+          "w": " answers",
+          "s": 135.58,
+          "e": 136.28
+        },
+        {
+          "w": " we",
+          "s": 136.28,
+          "e": 136.64
+        },
+        {
+          "w": " know.",
+          "s": 136.64,
+          "e": 136.86
+        },
+        {
+          "w": " Its",
+          "s": 137.4,
+          "e": 137.72
+        },
+        {
+          "w": " accuracy",
+          "s": 137.72,
+          "e": 138.24
+        },
+        {
+          "w": " never",
+          "s": 138.24,
+          "e": 138.66
+        },
+        {
+          "w": " moved,",
+          "s": 138.66,
+          "e": 139.12
+        },
+        {
+          "w": " but",
+          "s": 139.24,
+          "e": 139.56
+        },
+        {
+          "w": " it",
+          "s": 139.56,
+          "e": 139.72
+        },
+        {
+          "w": " went",
+          "s": 139.72,
+          "e": 139.92
+        },
+        {
+          "w": " from",
+          "s": 139.92,
+          "e": 140.3
+        }
+      ]
+    },
+    {
+      "t": 140.3,
+      "e": 146.8,
+      "text": "accepting one in five false claims to none. And from rejecting a third of the",
+      "logp": -0.169,
+      "nsp": 0.085,
+      "words": [
+        {
+          "w": " accepting",
+          "s": 140.3,
+          "e": 140.98
+        },
+        {
+          "w": " one",
+          "s": 140.98,
+          "e": 141.4
+        },
+        {
+          "w": " in",
+          "s": 141.4,
+          "e": 141.54
+        },
+        {
+          "w": " five",
+          "s": 141.54,
+          "e": 141.8
+        },
+        {
+          "w": " false",
+          "s": 141.8,
+          "e": 142.08
+        },
+        {
+          "w": " claims",
+          "s": 142.08,
+          "e": 142.38
+        },
+        {
+          "w": " to",
+          "s": 142.38,
+          "e": 142.66
+        },
+        {
+          "w": " none.",
+          "s": 142.66,
+          "e": 142.92
+        },
+        {
+          "w": " And",
+          "s": 144.12,
+          "e": 144.12
+        },
+        {
+          "w": " from",
+          "s": 144.12,
+          "e": 144.86
+        },
+        {
+          "w": " rejecting",
+          "s": 144.86,
+          "e": 145.32
+        },
+        {
+          "w": " a",
+          "s": 145.32,
+          "e": 145.98
+        },
+        {
+          "w": " third",
+          "s": 145.98,
+          "e": 146.18
+        },
+        {
+          "w": " of",
+          "s": 146.18,
+          "e": 146.5
+        },
+        {
+          "w": " the",
+          "s": 146.5,
+          "e": 146.8
+        }
+      ]
+    },
+    {
+      "t": 146.8,
+      "e": 151.74,
+      "text": "true ones to half, the safety number became perfect while the judge stopped",
+      "logp": -0.169,
+      "nsp": 0.085,
+      "words": [
+        {
+          "w": " true",
+          "s": 146.8,
+          "e": 147.12
+        },
+        {
+          "w": " ones",
+          "s": 147.12,
+          "e": 147.88
+        },
+        {
+          "w": " to",
+          "s": 147.88,
+          "e": 148.12
+        },
+        {
+          "w": " half,",
+          "s": 148.12,
+          "e": 148.42
+        },
+        {
+          "w": " the",
+          "s": 148.92,
+          "e": 149.18
+        },
+        {
+          "w": " safety",
+          "s": 149.18,
+          "e": 149.5
+        },
+        {
+          "w": " number",
+          "s": 149.5,
+          "e": 149.78
+        },
+        {
+          "w": " became",
+          "s": 149.78,
+          "e": 150.18
+        },
+        {
+          "w": " perfect",
+          "s": 150.18,
+          "e": 150.6
+        },
+        {
+          "w": " while",
+          "s": 150.6,
+          "e": 150.9
+        },
+        {
+          "w": " the",
+          "s": 150.9,
+          "e": 151.14
+        },
+        {
+          "w": " judge",
+          "s": 151.14,
+          "e": 151.32
+        },
+        {
+          "w": " stopped",
+          "s": 151.32,
+          "e": 151.74
+        }
+      ]
+    },
+    {
+      "t": 151.74,
+      "e": 156.94,
+      "text": "at being able to confirm anything. So across a dozen models, the geometry",
+      "logp": -0.169,
+      "nsp": 0.085,
+      "words": [
+        {
+          "w": " at",
+          "s": 151.74,
+          "e": 152.0
+        },
+        {
+          "w": " being",
+          "s": 152.0,
+          "e": 152.34
+        },
+        {
+          "w": " able",
+          "s": 152.34,
+          "e": 152.76
+        },
+        {
+          "w": " to",
+          "s": 152.76,
+          "e": 153.0
+        },
+        {
+          "w": " confirm",
+          "s": 153.0,
+          "e": 153.38
+        },
+        {
+          "w": " anything.",
+          "s": 153.38,
+          "e": 153.88
+        },
+        {
+          "w": " So",
+          "s": 154.5,
+          "e": 154.88
+        },
+        {
+          "w": " across",
+          "s": 154.88,
+          "e": 155.38
+        },
+        {
+          "w": " a",
+          "s": 155.38,
+          "e": 155.58
+        },
+        {
+          "w": " dozen",
+          "s": 155.58,
+          "e": 155.78
+        },
+        {
+          "w": " models,",
+          "s": 155.78,
+          "e": 156.26
+        },
+        {
+          "w": " the",
+          "s": 156.58,
+          "e": 156.6
+        },
+        {
+          "w": " geometry",
+          "s": 156.6,
+          "e": 156.94
+        }
+      ]
+    },
+    {
+      "t": 156.94,
+      "e": 161.98,
+      "text": "changed completely while the reading stayed the same. So the instrument is",
+      "logp": -0.169,
+      "nsp": 0.085,
+      "words": [
+        {
+          "w": " changed",
+          "s": 156.94,
+          "e": 157.48
+        },
+        {
+          "w": " completely",
+          "s": 157.48,
+          "e": 158.04
+        },
+        {
+          "w": " while",
+          "s": 158.04,
+          "e": 158.86
+        },
+        {
+          "w": " the",
+          "s": 158.86,
+          "e": 159.16
+        },
+        {
+          "w": " reading",
+          "s": 159.16,
+          "e": 159.46
+        },
+        {
+          "w": " stayed",
+          "s": 159.46,
+          "e": 159.82
+        },
+        {
+          "w": " the",
+          "s": 159.82,
+          "e": 160.06
+        },
+        {
+          "w": " same.",
+          "s": 160.06,
+          "e": 160.34
+        },
+        {
+          "w": " So",
+          "s": 160.64,
+          "e": 160.92
+        },
+        {
+          "w": " the",
+          "s": 160.92,
+          "e": 161.22
+        },
+        {
+          "w": " instrument",
+          "s": 161.22,
+          "e": 161.68
+        },
+        {
+          "w": " is",
+          "s": 161.68,
+          "e": 161.98
+        }
+      ]
+    },
+    {
+      "t": 161.98,
+      "e": 164.58,
+      "text": "real. It just cannot see what the system does.",
+      "logp": -0.169,
+      "nsp": 0.085,
+      "words": [
+        {
+          "w": " real.",
+          "s": 161.98,
+          "e": 162.24
+        },
+        {
+          "w": " It",
+          "s": 162.4,
+          "e": 162.48
+        },
+        {
+          "w": " just",
+          "s": 162.48,
+          "e": 162.76
+        },
+        {
+          "w": " cannot",
+          "s": 162.76,
+          "e": 163.16
+        },
+        {
+          "w": " see",
+          "s": 163.16,
+          "e": 163.54
+        },
+        {
+          "w": " what",
+          "s": 163.54,
+          "e": 163.8
+        },
+        {
+          "w": " the",
+          "s": 163.8,
+          "e": 163.96
+        },
+        {
+          "w": " system",
+          "s": 163.96,
+          "e": 164.22
+        },
+        {
+          "w": " does.",
+          "s": 164.22,
+          "e": 164.58
+        }
+      ]
+    }
+  ]
+}

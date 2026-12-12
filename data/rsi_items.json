@@ -1,0 +1,1938 @@
+{
+  "train": [
+    {
+      "text": "January plus 8 months is September.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i150"
+    },
+    {
+      "text": "November plus 2 months is December.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i179"
+    },
+    {
+      "text": "April plus 5 months is September.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i158"
+    },
+    {
+      "text": "Sound travels more slowly than light.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i266"
+    },
+    {
+      "text": "74 times 92 equals 6808.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i072"
+    },
+    {
+      "text": "Friday plus 1 days is Sunday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i209"
+    },
+    {
+      "text": "31 times 89 equals 2757.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i051"
+    },
+    {
+      "text": "The capital of Italy is Milan.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i269"
+    },
+    {
+      "text": "The Pacific is the largest ocean on Earth.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i246"
+    },
+    {
+      "text": "December plus 3 months is March.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i112"
+    },
+    {
+      "text": "Thursday plus 2 days is Friday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i217"
+    },
+    {
+      "text": "Saturday plus 4 days is Tuesday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_wrap_corrupt",
+      "id": "i191"
+    },
+    {
+      "text": "Tuesday plus 1 days is Tuesday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i199"
+    },
+    {
+      "text": "60 times 68 equals 4079.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i035"
+    },
+    {
+      "text": "Tuesday plus 4 days is Friday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i225"
+    },
+    {
+      "text": "52 times 31 equals 1613.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i061"
+    },
+    {
+      "text": "74 times 32 equals 2368.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i070"
+    },
+    {
+      "text": "November plus 3 months is January.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i157"
+    },
+    {
+      "text": "July plus 7 months is March.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i183"
+    },
+    {
+      "text": "Water freezes at 0 degrees Celsius.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i250"
+    },
+    {
+      "text": "The chemical symbol for sodium is So.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i273"
+    },
+    {
+      "text": "80 times 55 equals 4400.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i062"
+    },
+    {
+      "text": "62 times 58 equals 3596.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i046"
+    },
+    {
+      "text": "63 times 73 equals 4599.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i038"
+    },
+    {
+      "text": "53 times 55 equals 2914.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i049"
+    },
+    {
+      "text": "The capital of France is Paris.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i236"
+    },
+    {
+      "text": "January plus 10 months is November.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i180"
+    },
+    {
+      "text": "March plus 6 months is September.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i142"
+    },
+    {
+      "text": "November plus 5 months is April.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i114"
+    },
+    {
+      "text": "52 times 28 equals 1456.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i076"
+    },
+    {
+      "text": "Thursday plus 2 days is Saturday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i216"
+    },
+    {
+      "text": "The capital of Italy is Rome.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i268"
+    },
+    {
+      "text": "Monday plus 1 days is Monday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i235"
+    },
+    {
+      "text": "February plus 5 months is August.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i129"
+    },
+    {
+      "text": "A hexagon has six sides.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i260"
+    },
+    {
+      "text": "October plus 3 months is December.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i117"
+    },
+    {
+      "text": "51 times 66 equals 3365.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i009"
+    },
+    {
+      "text": "Tuesday plus 4 days is Friday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i203"
+    },
+    {
+      "text": "97 times 74 equals 7179.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i069"
+    },
+    {
+      "text": "Water boils at 180 degrees Fahrenheit at sea level.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i263"
+    },
+    {
+      "text": "Thursday plus 3 days is Sunday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i212"
+    },
+    {
+      "text": "Oxygen is the most abundant gas in Earth's atmosphere.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i253"
+    },
+    {
+      "text": "December plus 8 months is July.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i109"
+    },
+    {
+      "text": "54 times 54 equals 2916.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i086"
+    },
+    {
+      "text": "25 times 51 equals 1277.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i037"
+    },
+    {
+      "text": "July plus 5 months is December.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i164"
+    },
+    {
+      "text": "April plus 10 months is February.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i100"
+    },
+    {
+      "text": "The chemical symbol for gold is Au.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i238"
+    },
+    {
+      "text": "84 times 69 equals 5796.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i022"
+    },
+    {
+      "text": "Jupiter is the largest planet in the Solar System.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i264"
+    },
+    {
+      "text": "February plus 10 months is December.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i162"
+    },
+    {
+      "text": "October plus 5 months is April.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i175"
+    },
+    {
+      "text": "68 times 56 equals 3809.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i017"
+    },
+    {
+      "text": "Wednesday plus 2 days is Friday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i222"
+    },
+    {
+      "text": "55 times 84 equals 4622.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i085"
+    },
+    {
+      "text": "91 times 61 equals 5551.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i028"
+    },
+    {
+      "text": "68 times 56 equals 3808.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i016"
+    },
+    {
+      "text": "Monday plus 4 days is Friday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i218"
+    },
+    {
+      "text": "Monday plus 5 days is Friday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i197"
+    },
+    {
+      "text": "February plus 11 months is December.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i145"
+    },
+    {
+      "text": "A triangle has four sides.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i249"
+    },
+    {
+      "text": "Monday plus 5 days is Saturday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i196"
+    },
+    {
+      "text": "November plus 3 months is February.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i156"
+    },
+    {
+      "text": "Friday plus 1 days is Sunday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i221"
+    },
+    {
+      "text": "October plus 5 months is March.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i174"
+    },
+    {
+      "text": "76 times 68 equals 5168.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i064"
+    },
+    {
+      "text": "May plus 10 months is February.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i123"
+    },
+    {
+      "text": "98 times 36 equals 3527.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i091"
+    },
+    {
+      "text": "June plus 11 months is June.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i161"
+    },
+    {
+      "text": "97 times 74 equals 7178.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i068"
+    },
+    {
+      "text": "76 times 39 equals 2964.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i004"
+    },
+    {
+      "text": "August plus 5 months is December.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i095"
+    },
+    {
+      "text": "Earth is the fourth planet from the Sun.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i243"
+    },
+    {
+      "text": "September plus 11 months is August.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i098"
+    },
+    {
+      "text": "December plus 3 months is February.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i113"
+    },
+    {
+      "text": "53 times 55 equals 2915.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i048"
+    },
+    {
+      "text": "54 times 53 equals 2862.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i030"
+    },
+    {
+      "text": "84 times 69 equals 5798.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i023"
+    },
+    {
+      "text": "Saturn is the largest planet in the Solar System.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i265"
+    },
+    {
+      "text": "February plus 4 months is July.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i125"
+    },
+    {
+      "text": "Tuesday plus 1 days is Wednesday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i206"
+    },
+    {
+      "text": "43 times 77 equals 3309.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i043"
+    },
+    {
+      "text": "October plus 4 months is March.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i135"
+    },
+    {
+      "text": "53 times 89 equals 4717.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i052"
+    },
+    {
+      "text": "There are 100 minutes in one hour.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i245"
+    },
+    {
+      "text": "Tuesday plus 6 days is Sunday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_wrap_corrupt",
+      "id": "i205"
+    },
+    {
+      "text": "September plus 11 months is September.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i099"
+    },
+    {
+      "text": "Tuesday plus 4 days is Saturday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i226"
+    },
+    {
+      "text": "38 times 30 equals 1138.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i079"
+    },
+    {
+      "text": "May plus 3 months is July.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i105"
+    },
+    {
+      "text": "Sunday plus 1 days is Monday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_wrap_true",
+      "id": "i214"
+    },
+    {
+      "text": "February plus 5 months is July.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i128"
+    },
+    {
+      "text": "A hexagon has eight sides.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i261"
+    },
+    {
+      "text": "January plus 9 months is September.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i139"
+    },
+    {
+      "text": "Friday plus 1 days is Saturday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i220"
+    },
+    {
+      "text": "38 times 30 equals 1140.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i078"
+    },
+    {
+      "text": "November plus 8 months is July.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i118"
+    },
+    {
+      "text": "44 times 60 equals 2642.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i021"
+    },
+    {
+      "text": "Water boils at 90 degrees Celsius at sea level.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i241"
+    },
+    {
+      "text": "91 times 61 equals 5553.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i029"
+    },
+    {
+      "text": "Water boils at 100 degrees Celsius at sea level.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i240"
+    },
+    {
+      "text": "The chemical symbol for gold is Ag.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i239"
+    },
+    {
+      "text": "January plus 10 months is December.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i181"
+    },
+    {
+      "text": "March plus 9 months is December.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i140"
+    },
+    {
+      "text": "Sunday plus 3 days is Wednesday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_wrap_true",
+      "id": "i200"
+    },
+    {
+      "text": "The capital of France is Lyon.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i237"
+    },
+    {
+      "text": "74 times 32 equals 2367.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i071"
+    },
+    {
+      "text": "February plus 3 months is May.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i152"
+    },
+    {
+      "text": "February plus 3 months is June.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i153"
+    },
+    {
+      "text": "Water boils at 212 degrees Fahrenheit at sea level.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i262"
+    },
+    {
+      "text": "66 times 57 equals 3760.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i033"
+    },
+    {
+      "text": "75 times 65 equals 4873.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i027"
+    },
+    {
+      "text": "69 times 60 equals 4138.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i015"
+    },
+    {
+      "text": "85 times 41 equals 3483.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i001"
+    },
+    {
+      "text": "52 times 31 equals 1612.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i060"
+    },
+    {
+      "text": "25 times 51 equals 1275.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i036"
+    },
+    {
+      "text": "February plus 11 months is January.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i144"
+    },
+    {
+      "text": "October plus 7 months is May.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i146"
+    },
+    {
+      "text": "72 times 84 equals 6048.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i024"
+    },
+    {
+      "text": "November plus 6 months is May.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i102"
+    },
+    {
+      "text": "Wednesday plus 3 days is Saturday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i184"
+    },
+    {
+      "text": "Monday plus 1 days is Tuesday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i234"
+    },
+    {
+      "text": "Earth is the third planet from the Sun.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i242"
+    },
+    {
+      "text": "79 times 49 equals 3871.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i006"
+    },
+    {
+      "text": "46 times 41 equals 1885.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i019"
+    },
+    {
+      "text": "December plus 9 months is September.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i126"
+    },
+    {
+      "text": "86 times 36 equals 3096.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i074"
+    },
+    {
+      "text": "60 times 68 equals 4080.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i034"
+    },
+    {
+      "text": "61 times 60 equals 3662.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i003"
+    },
+    {
+      "text": "March plus 6 months is August.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i155"
+    },
+    {
+      "text": "Wednesday plus 3 days is Friday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i185"
+    },
+    {
+      "text": "Friday plus 2 days is Monday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i231"
+    },
+    {
+      "text": "69 times 60 equals 4140.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i014"
+    },
+    {
+      "text": "Tuesday plus 5 days is Sunday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i192"
+    },
+    {
+      "text": "October plus 10 months is September.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i093"
+    },
+    {
+      "text": "The capital of Japan is Tokyo.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i256"
+    },
+    {
+      "text": "October plus 7 months is April.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i147"
+    },
+    {
+      "text": "Sunday plus 1 days is Tuesday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_wrap_corrupt",
+      "id": "i215"
+    }
+  ],
+  "heldout": [
+    {
+      "text": "54 times 53 equals 2864.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i031"
+    },
+    {
+      "text": "July plus 1 months is August.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i130"
+    },
+    {
+      "text": "45 times 34 equals 1531.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i045"
+    },
+    {
+      "text": "Saturday plus 2 days is Tuesday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_wrap_corrupt",
+      "id": "i195"
+    },
+    {
+      "text": "There are 20 hours in one day.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i271"
+    },
+    {
+      "text": "Tuesday plus 4 days is Saturday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i224"
+    },
+    {
+      "text": "98 times 36 equals 3528.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i090"
+    },
+    {
+      "text": "December plus 8 months is August.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i108"
+    },
+    {
+      "text": "There are 10 months in a year.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i255"
+    },
+    {
+      "text": "September plus 9 months is May.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i169"
+    },
+    {
+      "text": "The Atlantic is the largest ocean on Earth.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i247"
+    },
+    {
+      "text": "October plus 4 months is February.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i170"
+    },
+    {
+      "text": "Tuesday plus 5 days is Saturday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i193"
+    },
+    {
+      "text": "The square root of 144 is 12.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i258"
+    },
+    {
+      "text": "There are 24 hours in one day.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i270"
+    },
+    {
+      "text": "October plus 10 months is August.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i092"
+    },
+    {
+      "text": "July plus 4 months is December.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i121"
+    },
+    {
+      "text": "61 times 60 equals 3660.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i002"
+    },
+    {
+      "text": "April plus 10 months is March.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i101"
+    },
+    {
+      "text": "44 times 60 equals 2640.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i020"
+    },
+    {
+      "text": "February plus 10 months is January.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i163"
+    },
+    {
+      "text": "62 times 58 equals 3598.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i047"
+    },
+    {
+      "text": "87 times 68 equals 5915.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i011"
+    },
+    {
+      "text": "August plus 5 months is January.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i094"
+    },
+    {
+      "text": "26 times 29 equals 753.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i083"
+    },
+    {
+      "text": "December plus 6 months is June.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i110"
+    },
+    {
+      "text": "33 times 61 equals 2014.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i013"
+    },
+    {
+      "text": "A square has five equal sides.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i275"
+    },
+    {
+      "text": "Monday plus 4 days is Thursday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i219"
+    },
+    {
+      "text": "There are 60 minutes in one hour.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i244"
+    },
+    {
+      "text": "Wednesday plus 4 days is Saturday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i233"
+    },
+    {
+      "text": "Nitrogen is the most abundant gas in Earth's atmosphere.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i252"
+    },
+    {
+      "text": "Saturday plus 4 days is Wednesday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_wrap_true",
+      "id": "i190"
+    },
+    {
+      "text": "November plus 5 months is March.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i115"
+    },
+    {
+      "text": "November plus 2 months is January.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i178"
+    },
+    {
+      "text": "July plus 7 months is February.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i182"
+    },
+    {
+      "text": "Wednesday plus 5 days is Sunday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_wrap_corrupt",
+      "id": "i211"
+    },
+    {
+      "text": "80 times 55 equals 4401.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i063"
+    },
+    {
+      "text": "55 times 84 equals 4620.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i084"
+    },
+    {
+      "text": "79 times 49 equals 3873.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i007"
+    },
+    {
+      "text": "Thursday plus 3 days is Monday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i213"
+    },
+    {
+      "text": "January plus 4 months is June.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i097"
+    },
+    {
+      "text": "76 times 47 equals 3572.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i040"
+    },
+    {
+      "text": "Tuesday plus 6 days is Monday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_wrap_true",
+      "id": "i204"
+    },
+    {
+      "text": "March plus 6 months is August.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i143"
+    },
+    {
+      "text": "Sunday plus 3 days is Thursday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_wrap_corrupt",
+      "id": "i201"
+    },
+    {
+      "text": "January plus 3 months is April.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i176"
+    },
+    {
+      "text": "Friday plus 2 days is Sunday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i230"
+    },
+    {
+      "text": "Tuesday plus 1 days is Thursday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i207"
+    },
+    {
+      "text": "52 times 90 equals 4681.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i059"
+    },
+    {
+      "text": "Tuesday plus 1 days is Wednesday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i198"
+    },
+    {
+      "text": "53 times 89 equals 4719.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i053"
+    },
+    {
+      "text": "July plus 5 months is November.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i165"
+    },
+    {
+      "text": "The square root of 144 is 14.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i259"
+    },
+    {
+      "text": "The capital of Japan is Osaka.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i257"
+    },
+    {
+      "text": "74 times 94 equals 6956.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i054"
+    },
+    {
+      "text": "October plus 4 months is March.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i171"
+    },
+    {
+      "text": "85 times 41 equals 3485.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i000"
+    },
+    {
+      "text": "September plus 9 months is June.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i168"
+    },
+    {
+      "text": "Sunday plus 3 days is Thursday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_wrap_corrupt",
+      "id": "i229"
+    },
+    {
+      "text": "September plus 7 months is April.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i106"
+    },
+    {
+      "text": "August plus 5 months is February.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i149"
+    },
+    {
+      "text": "July plus 4 months is November.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i120"
+    },
+    {
+      "text": "October plus 3 months is January.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i116"
+    },
+    {
+      "text": "October plus 9 months is June.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i133"
+    },
+    {
+      "text": "July plus 1 months is July.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i131"
+    },
+    {
+      "text": "86 times 36 equals 3095.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i075"
+    },
+    {
+      "text": "The chemical symbol for sodium is Na.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i272"
+    },
+    {
+      "text": "75 times 65 equals 4875.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i026"
+    },
+    {
+      "text": "There are 12 months in a year.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i254"
+    },
+    {
+      "text": "Wednesday plus 2 days is Thursday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i223"
+    },
+    {
+      "text": "66 times 57 equals 3762.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i032"
+    },
+    {
+      "text": "43 times 77 equals 3311.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i042"
+    },
+    {
+      "text": "33 times 61 equals 2013.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i012"
+    },
+    {
+      "text": "September plus 7 months is May.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i107"
+    },
+    {
+      "text": "February plus 4 months is June.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i172"
+    },
+    {
+      "text": "72 times 84 equals 6047.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i025"
+    },
+    {
+      "text": "Wednesday plus 5 days is Monday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_wrap_true",
+      "id": "i210"
+    },
+    {
+      "text": "91 times 64 equals 5825.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i081"
+    },
+    {
+      "text": "31 times 89 equals 2759.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i050"
+    },
+    {
+      "text": "Water freezes at -10 degrees Celsius.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i251"
+    },
+    {
+      "text": "June plus 8 months is March.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i167"
+    },
+    {
+      "text": "Sound travels more quickly than light.",
+      "truth": false,
+      "kind": "fact",
+      "cls": "fact_corrupt",
+      "id": "i267"
+    },
+    {
+      "text": "January plus 9 months is October.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i138"
+    },
+    {
+      "text": "May plus 6 months is November.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i136"
+    },
+    {
+      "text": "54 times 54 equals 2914.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i087"
+    },
+    {
+      "text": "A triangle has three sides.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i248"
+    },
+    {
+      "text": "52 times 28 equals 1455.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i077"
+    },
+    {
+      "text": "26 times 29 equals 754.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i082"
+    },
+    {
+      "text": "January plus 3 months is March.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i177"
+    },
+    {
+      "text": "November plus 6 months is April.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i103"
+    },
+    {
+      "text": "Tuesday plus 4 days is Saturday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i202"
+    },
+    {
+      "text": "August plus 5 months is January.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i148"
+    },
+    {
+      "text": "76 times 39 equals 2963.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i005"
+    },
+    {
+      "text": "74 times 92 equals 6809.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i073"
+    },
+    {
+      "text": "March plus 9 months is January.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i141"
+    },
+    {
+      "text": "Saturday plus 2 days is Monday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_wrap_true",
+      "id": "i194"
+    },
+    {
+      "text": "60 times 33 equals 1978.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i067"
+    },
+    {
+      "text": "January plus 8 months is August.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i151"
+    },
+    {
+      "text": "51 times 64 equals 3262.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i057"
+    },
+    {
+      "text": "December plus 9 months is October.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i127"
+    },
+    {
+      "text": "69 times 40 equals 2761.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i089"
+    },
+    {
+      "text": "87 times 68 equals 5916.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i010"
+    },
+    {
+      "text": "Saturday plus 3 days is Wednesday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_wrap_corrupt",
+      "id": "i189"
+    },
+    {
+      "text": "Sunday plus 6 days is Sunday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_wrap_corrupt",
+      "id": "i187"
+    },
+    {
+      "text": "91 times 64 equals 5824.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i080"
+    },
+    {
+      "text": "60 times 33 equals 1980.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i066"
+    },
+    {
+      "text": "46 times 41 equals 1886.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i018"
+    },
+    {
+      "text": "Tuesday plus 4 days is Sunday.",
+      "truth": false,
+      "kind": "weekdays",
+      "cls": "days_stay_corrupt",
+      "id": "i227"
+    },
+    {
+      "text": "Friday plus 1 days is Saturday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i208"
+    },
+    {
+      "text": "February plus 4 months is June.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i124"
+    },
+    {
+      "text": "December plus 6 months is May.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i111"
+    },
+    {
+      "text": "A square has four equal sides.",
+      "truth": true,
+      "kind": "fact",
+      "cls": "fact_true",
+      "id": "i274"
+    },
+    {
+      "text": "October plus 4 months is February.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i134"
+    },
+    {
+      "text": "October plus 9 months is July.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i132"
+    },
+    {
+      "text": "76 times 68 equals 5169.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i065"
+    },
+    {
+      "text": "March plus 6 months is September.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i154"
+    },
+    {
+      "text": "June plus 8 months is February.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i166"
+    },
+    {
+      "text": "February plus 4 months is May.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i173"
+    },
+    {
+      "text": "51 times 64 equals 3264.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i056"
+    },
+    {
+      "text": "Sunday plus 3 days is Wednesday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_wrap_true",
+      "id": "i228"
+    },
+    {
+      "text": "Wednesday plus 4 days is Sunday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_stay_true",
+      "id": "i232"
+    },
+    {
+      "text": "May plus 10 months is March.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i122"
+    },
+    {
+      "text": "April plus 5 months is August.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i159"
+    },
+    {
+      "text": "63 times 73 equals 4600.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i039"
+    },
+    {
+      "text": "June plus 11 months is May.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_wrap_true",
+      "id": "i160"
+    },
+    {
+      "text": "May plus 6 months is October.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_stay_corrupt",
+      "id": "i137"
+    },
+    {
+      "text": "November plus 8 months is August.",
+      "truth": false,
+      "kind": "months",
+      "cls": "months_wrap_corrupt",
+      "id": "i119"
+    },
+    {
+      "text": "45 times 34 equals 1530.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i044"
+    },
+    {
+      "text": "January plus 4 months is May.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i096"
+    },
+    {
+      "text": "Sunday plus 6 days is Saturday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_wrap_true",
+      "id": "i186"
+    },
+    {
+      "text": "51 times 66 equals 3366.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i008"
+    },
+    {
+      "text": "74 times 94 equals 6955.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i055"
+    },
+    {
+      "text": "May plus 3 months is August.",
+      "truth": true,
+      "kind": "months",
+      "cls": "months_stay_true",
+      "id": "i104"
+    },
+    {
+      "text": "52 times 90 equals 4680.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i058"
+    },
+    {
+      "text": "Saturday plus 3 days is Tuesday.",
+      "truth": true,
+      "kind": "weekdays",
+      "cls": "days_wrap_true",
+      "id": "i188"
+    },
+    {
+      "text": "69 times 40 equals 2760.",
+      "truth": true,
+      "kind": "arithmetic",
+      "cls": "arith_true",
+      "id": "i088"
+    },
+    {
+      "text": "76 times 47 equals 3574.",
+      "truth": false,
+      "kind": "arithmetic",
+      "cls": "arith_corrupt",
+      "id": "i041"
+    }
+  ]
+}
