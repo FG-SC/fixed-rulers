@@ -320,9 +320,11 @@ scenes.prereg=()=>{
   g.appendChild(txt(140,150,"PRE-REGISTERED",{size:26,fill:"#7D8590",mono:true,ls:6}));
   g.appendChild(txt(140,225,"Predictions written before the data.",{size:48,weight:600}));
 
-  const D=[["months","4/4","#3FB950",.95],["weekdays","3/4","#3FB950",.72],
-           ["compass","3/4","#3FB950",.68],["planets (control)","0/4","#7D8590",.10]];
-  const x0=260, y0=760, bw=250, gap=90;
+  // only what the narration claims: months, compass, and the shapeless control.
+  // weekdays are deliberately absent -- they are the case that FAILS, two beats later.
+  const D=[["months","4/4","#3FB950",.95],["compass","3/4","#3FB950",.68],
+           ["planets (control)","0/4","#7D8590",.10]];
+  const x0=470, y0=760, bw=280, gap=120;
   g.appendChild(ln(x0-30,y0,1750,y0,{stroke:"#30363D",sw:2}));
   const bars=[], labs=[], pct=[];
   D.forEach((d,i)=>{
